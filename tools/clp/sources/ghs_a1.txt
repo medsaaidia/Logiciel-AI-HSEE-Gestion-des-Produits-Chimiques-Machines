@@ -1,0 +1,3335 @@
+
+<<<P251>>>
+ 
+- 245 - 
+4.1.5.1.2 Decision logic 4.1.2 for mixtures (additivity formula) 
+ 
+ Apply the additivity formula: 
+ 
+ 
+n 50
+i
+50
+i
+im
+C ) E ( L
+C
+C ) E ( L
+C
+ 
+where: 
+Ci  = concentration of ingredi ent i (weight percentage) 
+L(E)C
+i50 = (mg/l) LC 50 or EC50 for ingredient i 
+n =  number of ingredients, and i is running from 1 to n 
+L(E)C
+m50 = L(E)C 50 of the part of the mixture with test data 
+Value to mixture  
+decision logic 4.1.1 
+Copyright@United Nations, 2019. All rights reserved
+<<<P252>>>
+ 
+- 246 - 
+4.1.5.2 Long-term (chronic) aquatic hazard classification 
+4.1.5.2.1 Decision logic 4.1.3 (a) for substances 
+Footnotes 5, 6, 7, 8 
+ 
+ 
+ 
+ 
+ 
+                                                      
+5 Data are preferably to be derived using internationally harmonized test methods (e.g. OECD Test Guidelines or 
+equivalent) according to the principles of good laboratory practices (GLP), but data from other test methods such as 
+national methods may also be used where they are considered as equivalent (see 4.1.1.2.2 and A9.3.2 of Annex 9). 
+6 See Figure 4.1.1.  
+7 Follow the flowchart in both ways and choose the most stringent classification outcome. 
+8 Note that the system also introduces a “safety net” cla ssification (referred to as Category: Chronic 4) for use when 
+the data available do not a llow classification under the formal criteria but there are neverthel ess some grounds for 
+concern.  
+No 
+Are there adequate chronic toxicity data 
+available for all three trophic levels?5, 6 Yes 
+ 
+ 
+ 
+Go to decision logic 4.1.3 (b)  
+Are there adequate chronic toxicity data 
+available for one or two trophic levels?5, 6 
+Yes 7 
+Yes 7 
+Are there adequate acute toxicity data available for those 
+trophic levels for which chronic toxicity data are 
+lacking?5, 6 
+Yes Go to decision logic 4.1.3 (c)  
+No 
+Are there nevertheless some  
+grounds for concern?8 
+Chronic 4 
+No symbol 
+No signal word 
+Yes 
+No 
+Copyright@United Nations, 2019. All rights reserved
+<<<P253>>>
+ 
+- 247 - 
+4.1.5.2.2 Decision logic 4.1.3 (b) for substances (when adequate chronic toxicity data are available for all 
+three trophic levels)5 
+ 
+                                                      
+5 Data are preferably to be derived using internationally harmonized test methods (e.g. OECD Test Guidelines or 
+equivalent) according to the principles of good laboratory practices (GLP), but data from other test methods such as 
+national methods may also be used where they are considered as equivalent (see 4.1.1.2.2 and A9.3.2 of Annex 9). 
+Is the substance 
+rapidly 
+degradable? 
+No 
+or 
+unknown 
+NOEC ≤ 0.01 mg/l? No NOEC ≤ 0.1 mg/l? No NOEC ≤ 1 mg/l? 
+Yes 
+Chronic 1 
+ 
+Warning 
+Assign M factor 
+according to  
+table 4.1.5 
+ 
+ 
+ 
+Yes 
+Chronic 2 
+ 
+No signal word 
+ 
+ 
+ 
+Yes 
+Chronic 3 
+No symbol 
+No signal word Yes 
+ 
+No 
+Not classified  
+for long-term (chronic) hazard 
+Yes 
+NOEC ≤ 0.1 mg/l? 
+NOEC ≤ 1 mg/l? 
+No 
+ 
+ 
+No 
+Yes 
+Copyright@United Nations, 2019. All rights reserved
+<<<P254>>>
+ 
+- 248 - 
+4.1.5.2.3 Decision logic 4.1.3 (c) for substances (when adequate chronic toxicity data not are available for all 
+three trophic levels)5 
+ 
+ 
+                                                      
+5 Data are preferably to be derived using internationally harmonized test methods (e.g. OECD Test Guidelines or 
+equivalent) according to the principles of good laboratory practices (GLP), but data from other test methods such as 
+national methods may also be used where they are considered as equivalent (see 4.1.1.2.2 and A9.3.2 of Annex 9). 
+No 
+or 
+unknown No No 
+Is the substance 
+rapidly degradable? L(E)C50 ≤ 1 mg/l? L(E)C50 ≤ 10 mg/l? L(E)C50 ≤ 100 mg/l? 
+Yes 
+Chronic 1 
+ 
+Warning 
+Assign M factor 
+according to  
+table 4.1.5 
+ 
+ 
+ 
+ 
+Yes 
+Chronic 2 
+ 
+No signal word 
+ 
+ 
+ 
+ 
+Yes 
+Chronic 3 
+No symbol 
+No signal word 
+Yes 
+No 
+Not classified for 
+long-term (chronic) 
+hazard  
+No 
+ 
+No 
+ 
+Yes 
+L(E)C50 ≤ 10 mg/l and 
+BCF ≥ 500 
+(or if absent log Kow ≥ 4 )? 
+L(E)C50 ≤ 1 mg/l and 
+BCF ≥ 500 
+(or if absent log Kow ≥ 4 )? 
+No 
+Yes 
+L(E)C50 ≤ 100 mg/l and 
+BCF ≥ 500 
+(or if absent log Kow ≥ 4 )? 
+Yes 
+Copyright@United Nations, 2019. All rights reserved
+<<<P255>>>
+ 
+- 249 - 
+4.1.5.2.4 Decision logic 4.1.4 for mixtures  
+Footnotes 9, 10, 11 
+Footnotes 9, 10, 11 
+ 
+                                                      
+9 Degradability and bioaccumulation tests for mixtures are not used as they are usually difficult to interpret, and 
+such tests may be meaningful only for single substances. The mixture is therefore by default regarded as non-rapidly 
+degradable. However, if the available information allows the conclusion  that all relevant ingredients of the mixture are 
+rapidly degradable the mixture can, for classification purposes, be regarded as rapidly degradable. 
+10 In the event that no useable information on acute and/or chronic aquatic toxicity is available for one or more 
+relevant ingredients, it is concluded that the mixture cannot be attributed (a) definitive hazard category(ies). In this 
+situation the mixture should be classified based on the known ingredients only, with the additional statement that: “× % 
+of the mixture consists of ingredient(s) of unknown haza rds to the aquatic environmen t”. The competent authority can 
+decide to specify that the additional statement be communicated on the label or on the SDS or both, or to leave the 
+choice of where to place the statement to the manufacturer/supplier. 
+11 When adequate toxicity data are available for more than one ingredient in the mixture, the combined toxicity of 
+those ingredients may be calculated using the additivity formulas (a) or (b) in 4.1.3.5.2, depending on the nature of the 
+toxicity data. The calculated toxicity may be used to assign that portion of the mixture a short-term (acute) or long-term 
+(chronic) hazard category which is then subsequently used  in applying the summation method. (It is preferable to 
+calculate the toxicity of this part of the mixture using for each ingredient a toxicity value that relate to the same 
+taxonomic group (e.g. fish, crustacea or algae) and then to use the highest toxicity (lowest value) obtained (i.e. use the 
+most sensitive of the three groups) (see 4.1.3.5.3)). 
+Are there adequate chronic toxicity data available for 
+the mixture as a whole? Yes 
+Follow decision logic 4.1.3 for non-
+rapidly degradable substances  
+(see 4.1.5.2.1) and  
+classify the mixture for  
+long-term (chronic) hazard9 
+Yes 
+Are there sufficient data available on the individual 
+ingredients and similar tested mixtures to adequately 
+characterize the hazard of the mixture? 
+No 
+Apply bridging principles  
+(see 4.1.3.4) and  
+classify the mixture for  
+long-term (chronic) hazard 
+Are there adequate acute classification and/or toxicity data 
+available for some or all relevant ingredients?10 Yes 
+Apply summation method 
+(see 4.1.3.5.5) using the concentrations  
+(in %) of ingredients classified as 
+chronic, or if absent, acute, and 
+classify the mixture for long-term 
+(chronic) hazard11 
+Classification not possible due to lack 
+of sufficient data 
+No 
+ 
+ 
+No 
+Copyright@United Nations, 2019. All rights reserved
+<<<P256>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P257>>>
+ 
+- 251 - 
+CHAPTER 4.2 
+HAZARDOUS TO THE OZONE LAYER 
+4.2.1 Definitions 
+ Ozone Depleting Potential (ODP)  is an integrative quantity, distin ct for each halocarbon source  
+species, that represents the extent of ozone depletion in the s tratosphere expected from the halocarbon on a mass-for-
+mass basis relative to CFC-11. The formal definition of ODP is the ratio of integrated perturbations to total ozone, for a 
+differential mass emission of a particular compound relative to an equal emission of CFC-11. 
+ Montreal Protocol  i s  t h e  M o n t r e a l  P r o t o c o l  o n  S u bstances that Deplete the Ozone Layer as either 
+adjusted and/or amended by the Parties to the Protocol.  
+4.2.2 Classification criteria 1 
+ A substance or mixture shall be classified as Category 1 accor ding to the following table: 
+Table 4.2.1:  Criteria for substances and mixtures hazardous to the ozone layer 
+Category Criteria 
+1 
+Any of the controlled substances listed in Annexes to the Montreal Protocol; or 
+Any mixture containing at least one ingredient listed in the Annexes to the Montreal Protocol, at 
+a concentration ≥ 0.1% 
+4.2.3 Hazard communication 
+ General and specific considera tions concerning labelling requi rements are provided in Hazard 
+Communication: Labelling (Chapter 1.4). Annex 1 contains summary tables about classification and labelling. Annex 3 
+contains examples of precautionary  statements and pictograms wh ich can be used where allowed by the competent 
+authority. 
+Table 4.2.2:  Label elements for substances and mixtures hazardous to the ozone layer 
+ Category 1 
+Symbol Exclamation mark 
+Signal word Warning 
+Hazard statement Harms public health and the environment by destroying ozone in the upper atmosphere 
+ 
+                                                      
+1 The criteria in this chapter are intended to be applied to substances and mixtures. Equipment, articles or 
+appliances (such as refrigeration or air conditioning equipment) containing substances hazardous to the ozone layer 
+are beyond the scope of these criteria. Consistent with 1.1.2.5 (a)(iii) regarding pharmaceutical products, GHS 
+classification and labelling criteria do not apply to medical inhalers at the point of intentional intake. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P258>>>
+ 
+- 252 - 
+4.2.4 Decision logic for substan ces and mixtures hazardous to the ozone layer 
+ The decision logic which follows is not part of the harmonized  classification system but is provided 
+here as additional guidance. It i s strongly recommended that th e person responsible for classification study the criteria 
+before and during use of the decision logic. 
+  Decision logic 4.2.1  
+ 
+ 
+Substance: Is the substance listed in the Annexes to the 
+Montreal Protocol? No Classification not possible 
+Mixture: Does the mixture contain ≥ 0.1% of at least 
+one ingredient listed in the Annexes to the Montreal 
+Protocol? 
+Category 1 
+ 
+Warning 
+Yes 
+Classification  
+not possible 
+ 
+ 
+ 
+ 
+Yes 
+ 
+ 
+ 
+ 
+ 
+No 
+Copyright@United Nations, 2019. All rights reserved
+<<<P259>>>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEXES 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P260>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P261>>>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEX 1 
+ 
+CLASSIFICATION AND LABELLING  
+SUMMARY TABLES 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P262>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P263>>>
+ 
+- 257 - 
+ANNEX 1 
+CLASSIFICATION AND LABELLING SUMMARY TABLES 
+ 
+NOTE:   The codification of hazard statements is further explained in Annex 3 (Section 1). The hazard statement codes 
+are intended to be used for reference purposes only. They are not part of the hazard statement text and should not be 
+used to replace it. 
+A1.1 Explosives (see Chapter 2.1 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class Hazard 
+category 
+Pictogram 
+Signal word Hazard statement 
+GHS UN Model Regulationsa 
+Explosives 
+Unstable 
+explosive 
+ 
+(Transport not 
+allowed) 
+Danger 
+Unstable explosive H200 
+Division 1.1 
+  
+Explosive;  
+mass explosion hazard H201 
+Division 1.2 
+  
+Explosive; severe 
+projection hazard H202 
+Division 1.3 
+  
+Explosive; fire, blast or 
+projection hazard H203 
+Division 1.4 
+  
+Warning Fire or projection hazard H204 
+Division 1.5 No pictogram 
+ 
+Danger May mass explode in fire H205 
+Division 1.6 No pictogram 
+ 
+No signal 
+word No hazard statement None 
+a (*) Place for compatibility group. 
+The pictogram for Divisions 1.1, 1.2 and 1. 3 is also assigned to substances which hav e an explosive subsidiary risk, but withou t 
+the indication of the division number and the compatibility group (see also “Self-reactive substances and mixtures” and 
+“Organic peroxides”). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P264>>>
+ 
+- 258 - 
+A1.2 Flammable gases (see Chapter 2.2 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class 
+Hazard category Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Flammable 
+gases  
+1A 
+Flammable gas 
+ 
+  
+Danger Extremely flammable gas H220 
+Pyrophoric gas 
+ 
+  
+Danger 
+Extremely flammable gas H220 
+May ignite spontaneously 
+if exposed to air H232 
+Chemically 
+unstable gas 
+A 
+ 
+  
+Danger 
+Extremely flammable gas H220 
+May react explosively 
+even in the absence of air H230 
+B 
+ 
+  
+Danger 
+Extremely flammable gas H220 
+May react explosively 
+even in the absence of air 
+at elevated pressure and/or 
+temperature 
+H231 
+1B 
+ 
+  
+Danger Flammable gas H221 
+2 No pictogram Not required Warning Flammable gas H221 
+a Under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the symbol, number and border line 
+may be shown in black instead of white. The background colour stays red in both cases. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P265>>>
+ 
+- 259 - 
+A1.3 Aerosols  and chemicals under pressure (see Chapter 2.3 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal word Hazard statement GHS UN Model Regulationsa 
+Aerosols 
+(section 
+2.3.1) 
+1 
+ 
+  
+Danger 
+Extremely flammable aerosol H222 
+Pressurized container: may burst if 
+heated H229 
+2 
+ 
+  
+Warning 
+Flammable aerosol H223 
+Pressurized container: may burst if 
+heated H229 
+3 No pictogram 
+ 
+Warning Pressurized container: may burst if heated H229 
+Chemicals 
+under 
+pressure 
+(section 
+2.3.2) 
+1  
+ 
+ Danger Extremely flammable chemical under pressure: may explode if heated H282 
+2  
+ 
+ Warning Flammable chemical under pressure: may explode if heated H283 
+3 
+ 
+  
+Warning Chemical under pressure: may explode if heated H284 
+a Under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the symbol, number and border line 
+may be shown in black or white. The background colour is red for categories 1 and 2 and green for category 3. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P266>>>
+ 
+- 260 - 
+A1.4 Oxidizing gases (see Chapter 2.4 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+code 
+Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Oxidizing 
+gases 1 
+ 
+  
+Danger May cause or intensify fire; oxidizer H270 
+A1.5 Gases under pressure (see Chapter 2.5 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Gases 
+under 
+pressure 
+Compressed 
+gas 
+ 
+  
+Warning Contains gas under pressure; may explode if heated H280 
+Liquefied gas 
+ 
+  
+Warning Contains gas under pressure; may explode if heated H280 
+Refrigerated 
+liquefied gas 
+ 
+  
+Warning Contains refrigerated gas; may cause cryogenic burns or injury H281 
+Dissolved gas 
+ 
+  
+Warning Contains gas under pressure; may explode if heated H280 
+a Under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the symbol, number and border line 
+may be shown in white instead of black. The background colour stays green in both cases. This  pictogram is not required for 
+toxic or flammable gases (see also note “a” to tables A1.18 and A1.2). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P267>>>
+ 
+- 261 - 
+A1.6 Flammable liquids (see Chapter 2.6 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Flammable 
+liquids 
+1 
+ 
+  
+Danger Extremely flammable liquid and vapour H224 
+2 
+ 
+  
+Danger Highly flammable liquid and vapour H225 
+3 
+ 
+  
+Warning Flammable liquid and vapour H226 
+4 No pictogram Not required Warning Combustible liquid H227 
+a Under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the symbol, number and border line 
+may be shown in black instead of white. The background colour stays red in both cases. 
+A1.7 Flammable solids (see Chapter 2.7 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Flammable 
+solids 
+1 
+ 
+  
+Danger Flammable solid H228 
+2 
+ 
+  
+Warning Flammable solid H228 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P268>>>
+ 
+- 262 - 
+A1.8 Self-reactive substances and mixtures (see Chapter 2.8 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal word Hazard statement 
+GHS UN Model Regulationsa 
+Self-
+reactive 
+substances 
+and 
+mixtures 
+Type A 
+ 
+(Transport may not 
+be allowed)b Danger Heating may cause an explosion H240 
+Type B 
+ 
+ Danger Heating may cause a fire or explosion H241 
+Types C 
+and D 
+ 
+  
+Danger Heating may cause a fire H242 
+Types E 
+and F 
+ 
+  
+Warning Heating may cause a fire H242 
+Type G No pictogram Not required No signal word No hazard statement None 
+a For Type B, under the UN Recommendations on the Transport of Dangerous Goods, Model Regu lations, special provision 181 
+may apply (Exemption of explosive label with competent authority approval. See Chapter 3.3 of the UN Model Regulations for 
+more details).  
+b May not be acceptable for transport in the packaging in which it is tested (See Chapt er 2.5, par. 2.5.3.2.2 of the UN Model 
+Regulations). 
+A1.9 Pyrophoric liquids (see Chapter 2.9 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+code Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Pyrophoric 
+liquids 1 
+ 
+  
+Danger Catches fire spontaneously if exposed to air H250 
+Copyright@United Nations, 2019. All rights reserved
+<<<P269>>>
+ 
+- 263 - 
+A1.10 Pyrophoric solids (see Chapter 2.10 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+code 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Pyrophoric 
+solids 1 
+ 
+  
+Danger Catches fire spontaneously if exposed to air H250 
+A1.11 Self-heating substances and mixtures (see Chapter 2.11 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Self-
+heating 
+substances 
+and 
+mixtures 
+1 
+ 
+  
+Danger Self-heating; may catch fire H251 
+2 
+ 
+  
+Warning Self-heating in large quantities; may catch fire H252 
+A1.12 Substances and mixtures, which in contact with water, emit flammable gases  
+(see Chapter 2.12 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Substances 
+and 
+mixtures, 
+which in 
+contact 
+with water, 
+emit 
+flammable 
+gases 
+1 
+ 
+  
+Danger In contact with water releases flammable gases which may ignite spontaneously H260 
+2 
+ 
+  
+Danger In contact with water releases flammable gases H261 
+3 
+ 
+  
+Warning In contact with water releases flammable gases H261 
+a Under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the symbol, number and border line 
+may be shown in black instead of white. The background colour stays blue in both cases. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P270>>>
+ 
+- 264 - 
+A1.13 Oxidizing liquids (see Chapter 2.13 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Oxidizing 
+liquids 
+1 
+ 
+  
+Danger May cause fire or explosion; strong oxidizer H271 
+2 
+ 
+  
+Danger May intensify fire; oxidizer H272 
+3 
+ 
+  
+Warning May intensify fire; oxidizer H272 
+ 
+ 
+A1.14 Oxidizing solids (see Chapter 2.14 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Oxidizing 
+solids 
+1 
+ 
+  
+Danger May cause fire or explosion; strong oxidizer H271 
+2 
+ 
+  
+Danger May intensify fire; oxidizer H272 
+3 
+ 
+  
+Warning May intensify fire; oxidizer H272 
+Copyright@United Nations, 2019. All rights reserved
+<<<P271>>>
+ 
+- 265 - 
+A1.15 Organic peroxides (see Chapter 2.15 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal word Hazard statement 
+GHS UN Model Regulationsa 
+Organic 
+peroxides 
+Type A 
+ 
+(Transport may not 
+be allowed)b Danger Heating may cause an explosion H240 
+Type B 
+ 
+  
+Danger Heating may cause a fire or explosion H241 
+Types C 
+and D 
+ 
+  
+Danger Heating may cause a fire H242 
+Types E 
+and F 
+ 
+  
+Warning Heating may cause a fire H242 
+Type G No pictogram Not required No signal word No hazard statement None 
+a For Type B, under the UN Recommendations on the Transport of Dangerous Goods, Model Regu lations, special provision 181 
+may apply (Exemption of explosive label with competent authority approval. See Chapter 3.3 of UN Model Regulations for more 
+details).  
+b May not be acceptable for transpor t in the packaging in which it is tested (See Chapter 2.5, par. 2.5.3.2.2 of the UN Model 
+Regulations). 
+ 
+A1.16 Corrosive to metals (see Chapter 2.16 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+code Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Corrosive 
+to metals 1 
+ 
+  
+Warning May be corrosive to metals H290 
+Copyright@United Nations, 2019. All rights reserved
+<<<P272>>>
+ 
+- 266 - 
+A1.17 Desensitized explosives (see Chapter 2.17 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal word Hazard statement 
+GHS UN Model Regulationsa 
+Desensitized 
+explosives 
+1 
+ 
+Not applicable Danger 
+Fire, blast projection 
+hazard; increased risk of 
+explosion if desensitizing 
+agent is reduced 
+H206 
+2 
+ 
+Not applicable Danger 
+Fire or projection hazard; 
+increased risk of explosion 
+if desensitizing agent is 
+reduced 
+H207 
+3 
+ 
+Not applicable Warning 
+Fire or projection hazard; 
+increased risk of explosion 
+if desensitizing agent is 
+reduced 
+H207 
+4 
+ 
+Not applicable Warning 
+Fire hazard; increased risk 
+of explosion if 
+desensitizing agent is 
+reduced 
+H208 
+a Classification and labelling of desensitized explosives are addre ssed in transport regulations in a different way. In transport , 
+solid desensitized explosives are classi fied in Division 4.1 (flammable solid s) and shall bear a Division 4.1 label 
+(see Chapter 2.4, section 2.4.2.4 of the UN Recommendations on the Transport of Dangerous Goods, Model Regulations). Liquid 
+desensitized explosives are classified in Class 3 (flammable li quids) for transport purposes and shall bear a Class 3 label 
+(see, Chapter 2.3, section 2.3.1.4 of the Model Regulations). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P273>>>
+ 
+- 267 - 
+A1.18 Acute toxicity (see Chapter 3.1 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Acute 
+toxicity 
+1 
+Oral 
+ 
+  
+Danger 
+Fatal if swallowed H300 
+Dermal Fatal in contact with skin H310 
+Inhalation Fatal if inhaled H330 
+2 
+Oral 
+ 
+  
+Danger 
+Fatal if swallowed H300 
+Dermal Fatal in contact with skin H310 
+Inhalation Fatal if inhaled H330 
+3 
+Oral 
+ 
+  
+Danger 
+Toxic if swallowed H301 
+Dermal Toxic in contact with skin H311 
+Inhalation Toxic if inhaled H331 
+4 
+Oral 
+ 
+Not required Warning 
+Harmful if swallowed H302 
+Dermal Harmful in contact with skin H312 
+Inhalation Harmful if inhaled H332 
+5 
+Oral 
+No 
+pictogram Not required Warning 
+May be harmful if swallowed H303 
+Dermal May be harmful in contact with skin H313 
+Inhalation May be harmful if inhaled H333 
+a For gases, under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, repl ace the number “6” 
+in the bottom corner of the pictogram by “2”. 
+A1.19 Skin corrosion/irritation (see Chapter 3.2 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Skin 
+corrosion/irritation 
+1 
+1A, 1B, 1Ca 
+ 
+  
+Danger Causes severe skin burns and eye damage H314 
+2 
+ 
+ 
+Not required Warning Causes skin irritation H315 
+3b No pictogram Not required Warning Causes mild skin irritation H316 
+a Sub-categories may be applied where data are sufficient and where required by a competent authority. 
+b Applies to some authorities. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P274>>>
+ 
+- 268 - 
+A1.20 Serious eye damage/eye irritation (see Chapter 3.3 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Serious eye 
+damage/eye 
+irritation 
+1 
+ 
+ 
+Not required Danger Causes serious eye damage H318 
+2/2A 
+ 
+ 
+Not required Warning Causes serious eye irritation H319 
+2B 
+ 
+No 
+pictogram Not required Warning Causes eye irritation H320 
+A1.21 Respiratory sensitizer (see Chapter 3.4 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Respiratory  
+sensitization 
+1 
+ 
+ 
+Not required Danger May cause allergy or asthma symptoms or breathing difficulties if inhaled H334 
+1Aa 
+ 
+ 
+Not required Danger May cause allergy or asthma symptoms or breathing difficulties if inhaled H334 
+1Ba 
+ 
+ 
+Not required Danger May cause allergy or asthma symptoms or breathing difficulties if inhaled H334 
+a Sub-categories may be applied where data are sufficient and where required by a competent authority. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P275>>>
+ 
+- 269 - 
+A1.22 Skin sensitizer (see Chapter 3.4 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Skin  
+sensitization 
+1 
+ 
+Not required Warning May cause an allergic skin reaction H317 
+1Aa 
+ 
+Not required Warning May cause an allergic skin reaction H317 
+1Ba 
+ 
+Not required Warning May cause an allergic skin reaction H317 
+a Sub-categories may be applied where data are sufficient and where required by a competent authority. 
+A1.23 Germ cell mutagenicity (see Chapter 3.5 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Germ cell 
+mutagenicity 
+1, 1A, 1B 
+ 
+Not required Danger 
+May cause genetic defects (state route of 
+exposure if it is conclusively proven that 
+no other routes of exposure cause the 
+hazard) 
+H340 
+2 
+ 
+Not required Warning 
+Suspected of causing genetic defects 
+(state route of exposure if it is 
+conclusively proven that no other routes 
+of exposure cause the hazard) 
+H341 
+A1.24 Carcinogenicity (see Chapter 3.6 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Carcinogenicity 
+1, 1A, 1B 
+ 
+Not required Danger 
+May cause cancer (state route of 
+exposure if it is conclusively proven 
+that no other routes of exposure 
+cause the hazard) 
+H350 
+2 
+ 
+Not required Warning 
+Suspected of causing cancer (state 
+route of exposure if it is conclusively 
+proven that no other routes of 
+exposure cause the hazard) 
+H351 
+Copyright@United Nations, 2019. All rights reserved
+<<<P276>>>
+ 
+- 270 - 
+A1.25 Toxic to reproduction (see Chapter 3.7 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Reproductive 
+toxicity 
+1, 1A, 1B 
+ 
+Not required Danger 
+May damage fertility or the unborn 
+child (state specific effect if known) 
+(state route of exposure if it is 
+conclusively proven that no other 
+routes of exposure cause the hazard) 
+H360 
+2 
+ 
+Not required Warning 
+Suspected of damaging fertility or 
+the unborn child (state specific effect 
+if known) (state route of exposure if 
+it is conclusively proven that no 
+other routes of exposure cause the 
+hazard) 
+H361 
+Additional 
+category for 
+effects on or 
+via lactation 
+No 
+pictogram Not required No signal word May cause harm to breast-fed children H362 
+A1.26 Specific target o rgan toxicity following single exposure (see Chapter 3.8 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Specific 
+target 
+organ 
+toxicity – 
+single 
+exposure 
+1 
+ 
+Not required Danger 
+Causes damage to organs (or state all 
+organs affected, if known) (state route of 
+exposure if it is conclusively proven that no 
+other routes of exposure cause the hazard) 
+H370 
+2 
+ 
+Not required Warning 
+May cause damage to organs (or state all 
+organs affected, if known) (state route of 
+exposure if it is conclusively proven that no 
+other routes of exposure cause the hazard) 
+H371 
+3 
+ 
+Not required Warning 
+May cause respiratory irritation H335 
+or  
+May cause drowsiness or dizziness H336 
+Copyright@United Nations, 2019. All rights reserved
+<<<P277>>>
+ 
+- 271 - 
+A1.27 Specific target o rgan toxicity following repeated exposure (see Chapter 3.9 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Specific 
+target 
+organ 
+toxicity – 
+repeated 
+exposure 
+1 
+ 
+Not required Danger 
+Causes damage to organs (state all organs 
+affected, if known) through prolonged or 
+repeated exposure (state route of exposure if 
+it is conclusively proven that no other routes 
+of exposure cause the hazard) 
+H372 
+2 
+ 
+Not required Warning 
+May cause damage to organs (state all 
+organs affected, if known) through 
+prolonged or repeated exposure(state route 
+of exposure if it is conclusively proven that 
+no other routes of exposure cause the 
+hazard) 
+H373 
+A1.28 Aspiration hazard (See chapter 3.10 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Aspiration 
+hazard 
+1 
+ 
+Not required Danger May be fatal if swallowed and enters airways H304 
+2 
+ 
+Not required Warning May be harmful if swallowed and enters airways H305 
+A1.29 (a) Hazardous to the aquat ic environment, short-term (acute) (see Chapter 4.1 for classification criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Hazardous to 
+the aquatic 
+environment, 
+short-term 
+(Acute) 
+Acute 1 
+ 
+  
+Warning Very toxic to aquatic life H400 
+Acute 2 No pictogram Not required No signal word Toxic to aquatic life H401 
+Acute 3 No pictogram Not required No signal word Harmful to aquatic life H402 
+a For Category 1, under the UN Recommendations on the Transport of Dangerous Goods, Model Regulations, the pictogram is not 
+required if the substance presents any othe r hazards covered by UN Model Regulations. If no other hazard is presented, this 
+pictogram is required as a mark in addition to the UN Model Regulations Class 9 label.  
+Copyright@United Nations, 2019. All rights reserved
+<<<P278>>>
+ 
+- 272 - 
+A1.29 (b)  Hazardous to the aqua tic environment, long-term (chronic) (see Chapter 4.1 for classification 
+criteria) 
+Classification Labelling Hazard 
+statement 
+codes 
+Hazard class Hazard category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulationsa 
+Hazardous to 
+the aquatic 
+environment, 
+long-term 
+(Chronic) 
+Chronic 1 
+ 
+  
+Warning Very toxic to aquatic life with long lasting effects H410 
+Chronic 2 
+ 
+  
+No signal 
+word 
+Toxic to aquatic life with long lasting 
+effects H411 
+Chronic 3 No pictogram Not required No signal word Harmful to aquatic life with long lasting effects H412 
+Chronic 4 No pictogram Not required No signal word May cause long lasting harmful effects to aquatic life H413 
+a For categories 1 and 2, under the UN Recommendations on  the Transport of Dangerous Goods, Model Regulations, the 
+pictogram is not required if the substance presents any other hazards covered by UN Model Regulations. If no other hazard is 
+presented, this pictogram is required as a mark in addition to the UN Model Regulations Class 9 label. 
+A1.30  Hazard to the ozone layer (see Chapter 4.2 for classific ation criteria) 
+Classification Labelling Hazard 
+statement 
+code Hazard 
+class 
+Hazard 
+category 
+Pictogram 
+Signal 
+word Hazard statement GHS UN Model Regulations 
+Hazardous 
+to the ozone 
+layer 
+1 
+ 
+Not required Warning 
+Harms public health and the environment 
+by destroying ozone in the upper 
+atmosphere 
+H420 
+Copyright@United Nations, 2019. All rights reserved
+<<<P279>>>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEX 2 
+ 
+(Reserved)
+Copyright@United Nations, 2019. All rights reserved
+<<<P280>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P281>>>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEX 3 
+ 
+CODIFICATION OF HAZARD 
+STATEMENTS, CODIFICATION AND 
+USE OF PRECAUTIONARY 
+STATEMENTS, CODIFICATION OF 
+HAZARD PICTOGRAMS AND 
+EXAMPLES OF PRECAUTIONARY 
+PICTOGRAMS 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P282>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P283>>>
+ 
+- 277 - 
+ANNEX 3 
+Section 1 
+CODIFICATION OF HAZARD STATEMENTS 
+A3.1.1 Introduction 
+A3.1.1.1 Hazard statement means a statement assigned to a hazard class and category that  describes the nature 
+of the hazards of a hazardous product, including, where appropriate, the degree of hazard. 
+A3.1.1.2 This section contains the recommended codes assigned t o each of the hazard statements applicable to 
+the hazard categories under the GHS. 
+A3.1.1.3 The hazard statement code s are intended to be used for  reference purposes. They are not part of the 
+hazard statement text and should not be used to replace it.  
+A3.1.2 Codification of  hazard statements 
+A3.1.2.1 Hazard statements are assigned a unique alphanumerical code whi ch consists of one letter and three 
+numbers, as follows: 
+(a) the letter “H” (for  “hazard statement”); 
+(b) a number designating the type  of hazard to which the hazard statement is assigned according to 
+the numbering of the different parts of the GHS, as follows: 
+ “2” for physical hazards; 
+ “3” for health hazards; 
+ “4” for environmental hazards; 
+(c) two numbers corresponding to the sequential numbering of hazards arising from the intrinsic 
+properties of the substance or mixture, such as explosivity (co des from 200 to 210), 
+flammability (codes from 220 to 230), etc. 
+A3.1.2.2 The codes to be used f or designating hazard statements are listed, in numerical order, in Table A3.1.1 
+for physical hazards, Ta ble A3.1.2 for health hazards and Table  A3.1.3 for environmental hazards.  Each table is 
+divided into 4 columns containing the following information: 
+Column (1) The hazar d statement code; 
+Column (2) The hazar d statement text; 
+ The text in bold should appear on the label, except as otherwi se specified.  The 
+information in italics should al so appear as part of the hazard  statement when the 
+information is known.  
+ For example: “ causes damages to organs (or state all organs affected, if known) 
+through prolonged or repeated exposure (state route of exposure if it is conclusively 
+proven that no other routes of exposure cause the hazard)”. 
+Column (3) Hazard class, with a r eference to the chapter of the  GHS where information about the 
+hazard class may be found. 
+Column (4) The hazard category or categories within a hazard class for which the use of a hazard 
+statement is applicable. 
+A3.1.2.3 In add ition to individual hazard statements, a number of combined hazard statements are given in 
+Table A3.1.2.   The alphanumerical codes for the combined statements are constructed from the codes for the individual 
+statements that are combined, conjoined with the plus (“+”) sig n.  For example, H300 + H310 indicates that the text to 
+appear on the label is “Fatal if swallowed or in contact with skin”. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P284>>>
+ 
+- 278 - 
+A3.1.2.4 All assigned hazard statements should appear on the la bel unless otherwise specified in 1.4.10.5.3.3. 
+The competent authority may speci fy the order in which they appear. Also, where a combined hazard statement is 
+indicated for two or more hazard statements, the competent auth ority may specify whether the combined hazard 
+statement or the corresponding i ndividual statements should app ear on the label, or may leave the choice to the 
+manufacturer/supplier. 
+Table A3.1.1:  Hazard statement codes for physical hazards 
+Code Physical hazard statements H azard class  (GHS chapter) Haz ard  
+category 
+(1) (2) (3) (4) 
+H200 Unstable explosive Explosives (chapter 2.1) Unstable explosive 
+H201 Explosive; mass explosion hazard Explosives (chapter 2.1) Division 1.1 
+H202 Explosive; severe projection hazard Explosives (chapter 2.1) Division 1.2 
+H203 Explosive; fire, blast or projection hazard Explosives (chapter 2.1) Division 1.3 
+H204 Fire or projection hazard Explosives (chapter 2.1) Division 1.4 
+H205 May mass explode in fire Explosives (chapter 2.1) Division 1.5 
+H206 Fire, blast or projection hazard; increased 
+risk of explosion if desensitizing agent is 
+reduced 
+Desensitized explosives  
+(chapter 2.17) 
+1 
+H207 Fire or projection hazard; increased risk of 
+explosion if desensitizing agent is reduced 
+Desensitized explosives  
+(chapter 2.17) 
+2, 3 
+H208 Fire hazard; increased risk of explosion if 
+desensitizing agent is reduced 
+Desensitized explosives  
+(chapter 2.17) 
+4 
+    
+H220 Extremely flammable gas Flammable gases (chapter 2.2) 1A 
+H221 Flammable gas Flammable gases (chapter 2.2) 1B, 2 
+H222 Extremely flammable aerosol Aerosols (chapter 2.3) 1 
+H223 Flammable aerosol Aerosols (chapter 2.3) 2 
+H224 Extremely flammable liquid and vapour Flammable liquids (chapter 2.6) 1 
+H225 Highly flammable liquid and vapour Flammable liquids (chapter 2.6) 2 
+H226 Flammable liquid and vapour Flammable liquids (chapter 2.6) 3 
+H227 Combustible liquid Flammable liquids (chapter 2.6) 4 
+H228 Flammable solid Flammable solids (chapter 2.7) 1, 2 
+H229 Pressurized container: may burst if heated Aerosols (chapter 2.3) 1, 2, 3 
+    
+H230 May react explosively even in the absence of 
+air 
+Flammable gases  
+(chapter 2.2) 
+1A, 
+chemically unstable 
+gas A 
+H231 May react explosively even in the absence of 
+air at elevated pressure and/or temperature 
+Flammable gases  
+(chapter 2.2) 
+1A, 
+chemically unstable 
+gas B 
+H232 May ignite spontaneously if exposed to air Flammable gases (chapter 2.2) 1A, pyrophoric gas 
+    
+H240 Heating may cause an explosion Self-reactive substances and 
+mixtures (chapter 2.8); and Organic 
+peroxides (chapter 2.15) 
+Type A 
+H241 Heating may cause a fire or explosion Self-reactive substances and 
+mixtures (chapter 2.8); and Organic 
+peroxides (chapter 2.15) 
+Type B 
+Copyright@United Nations, 2019. All rights reserved
+<<<P285>>>
+ 
+- 279 - 
+Code Physical hazard statements Hazard class  (GHS chapter) Haz ard  
+category 
+(1) (2) (3) (4) 
+H242 Heating may cause a fire Self-reactive substances and 
+mixtures (chapter 2.8); and Organic 
+peroxides (chapter 2.15) 
+Types 
+C, D, E, F 
+    
+H250 Catches fire spontaneously if exposed to air Pyrophoric liquids (chapter 2.9); 
+Pyrophoric solids (chapter 2.10) 
+1 
+H251 Self-heating; may catch fire Self-heating substances and 
+mixtures (chapter 2.11) 
+1 
+H252 Self-heating in large quantities; may catch fire Self-heating substances and 
+mixtures (chapter 2.11) 
+2 
+    
+H260 In contact with water releases flammable 
+gases which may ignite spontaneously 
+Substances and mixtures which, in 
+contact with water, emit flammable 
+gases (chapter 2.12) 
+1 
+H261 In contact with water releases flammable gas Substances and mixtures which, in 
+contact with water, emit flammable 
+gases (chapter 2.12) 
+2, 3 
+    
+H270 May cause or intensify fire; oxidizer Oxidizing gases (chapter 2.4) 1 
+H271 May cause fire or explosion; strong oxidizer Oxidizing liquids (chapter 2.13);  
+Oxidizing solids (chapter 2.14) 
+1 
+H272 May intensify fire; oxidizer Oxidizing liquids (chapter 2.13);  
+Oxidizing solids (chapter 2.14) 
+2, 3 
+    
+H280 Contains gas under pressure; may explode if 
+heated 
+Gases under pressure (chapter 2.5) Compressed gas 
+Liquefied gas 
+Dissolved gas 
+H281 Contains refrigerated gas; may cause 
+cryogenic burns or injury 
+Gases under pressure (chapter 2.5) Refrigerated  
+liquefied gas 
+H282 Extremely flammable chemical under 
+pressure: May explode if heated 
+Chemicals under pressure 
+(chapter 2.3) 
+1 
+H283 Flammable chemical under pressure: May 
+explode if heated 
+Chemicals under pressure 
+(chapter 2.3) 
+2 
+H284 Chemical under pressure: May explode if 
+heated 
+Chemicals under pressure 
+(chapter 2.3) 
+3 
+    
+H290 May be corrosive to metals Corrosive to metals (chapter 2.16) 1 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P286>>>
+ 
+- 280 - 
+Table A3.1.2:  Hazard statement codes for health hazards 
+Code Health hazard statements Ha zard class (GHS chapter) Hazard  
+category 
+(1) (2) (3) (4) 
+H300 Fatal if swallowed Acute toxicity, oral (chapter 3.1) 1, 2 
+H301 Toxic if swallowed Acute toxicity, oral (chapter 3.1) 3 
+H302 Harmful if swallowed Acute toxicity, oral (chapter 3.1) 4 
+H303 May be harmful if swallowed Acute toxicity, oral (chapter 3.1) 5 
+H304 May be fatal if swallowed and enters airways Aspiration hazard (chapter 3.10) 1 
+H305 May be harmful if swallowed and enters airways Aspiration hazard (chapter 3.10) 2 
+    
+H310 Fatal in contact with skin Acute toxicity, dermal (chapter 3.1) 1, 2 
+H311 Toxic in contact with skin Acute toxicity, dermal (chapter 3.1) 3 
+H312 Harmful in contact with skin Acute toxicity, dermal (chapter 3.1) 4 
+H313 May be harmful in contact with skin Acute toxicity, dermal (chapter 3.1) 5 
+H314 Causes severe skin burns and eye damage Skin corrosion/irritation (chapter 3.2) 1, 1A, 1B, 
+1C 
+H315 Causes skin irritation Skin corrosion/irritation (chapter 3.2) 2 
+H316 Causes mild skin irritation Skin corrosion/irritation (chapter 3.2) 3 
+H317 May cause an allergic skin reaction Sensitisation, skin (chapter 3.4) 1, 1A, 1B 
+H318 Causes serious eye damage Serious eye damage/eye irritation 
+(chapter 3.3) 
+1 
+H319 Causes serious eye irritation Serious eye damage/eye irritation 
+(chapter 3.3) 
+2/2A 
+H320 Causes eye irritation Serious eye damage/eye irritation 
+(chapter 3.3) 
+2B 
+    
+H330 Fatal if inhaled Acute toxicity, inhalation (chapter 3.1) 1, 2 
+H331 Toxic if inhaled Acute toxicity, inhalation (chapter 3.1) 3 
+H332 Harmful if inhaled Acute toxicity, inhalation (chapter 3.1) 4 
+H333 May be harmful if inhaled Acute toxicity, inhalation (chapter 3.1) 5 
+H334 May cause allergy or asthma symptoms or 
+breathing difficulties if inhaled 
+Sensitisation, respiratory (chapter 3.4) 1, 1A, 1B 
+H335 May cause respiratory irritation Specific target organ toxicity, single 
+exposure; Respiratory tract irritation 
+(chapter 3.8); 
+3 
+H336 May cause drowsiness or dizziness  Specific target organ toxicity, single 
+exposure; Narcotic effects 
+(chapter 3.8) 
+3 
+    
+H340 May cause genetic defects (state route of exposure if 
+it is conclusively proven that no other routes of 
+exposure cause the hazard) 
+Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B 
+H341 Suspected of causing genetic defects (state route of 
+exposure if it is conclusively proven that no other 
+routes of exposure cause the hazard) 
+Germ cell mutagenicity (chapter 3.5) 2 
+    
+H350 May cause cancer (state route of exposure if it is 
+conclusively proven that no other routes of exposure 
+cause the hazard) 
+Carcinogenicity (chapter 3.6) 1, 1A, 1B 
+Copyright@United Nations, 2019. All rights reserved
+<<<P287>>>
+ 
+- 281 - 
+Code Health hazard statements Hazard class (GHS chapter) Hazard  
+category 
+(1) (2) (3) (4) 
+H351 Suspected of causing cancer (state route of exposure 
+if it is conclusively proven that no other routes of 
+exposure cause the hazard) 
+Carcinogenicity (chapter 3.6) 2 
+    
+H360 May damage fertility or the unborn child (state 
+specific effect if known)(state route of exposure if it is 
+conclusively proven that no other routes of exposure 
+cause the hazard) 
+Reproductive toxicity (chapter 3.7) 1, 1A, 1B 
+H361 Suspected of damaging fertility or the unborn 
+child (state specific effect if known)(state route of 
+exposure if it is conclusively proven that no other 
+routes of exposure cause the hazard) 
+Reproductive toxicity (chapter 3.7) 2 
+H362 May cause harm to breast-fed children Reproductive toxicity, effects on or via 
+lactation (chapter 3.7) 
+Additional 
+category 
+    
+H370 Causes damage to organs (or state all organs 
+affected, if known) (state route of exposure if it is 
+conclusively proven that no other routes of exposure 
+cause the hazard) 
+Specific target organ toxicity, single 
+exposure (chapter 3.8) 
+1 
+H371 May cause damage to organs (or state all organs 
+affected, if known)(state route of exposure if it is 
+conclusively proven that no other routes of exposure 
+cause the hazard) 
+Specific target organ toxicity, single 
+exposure (chapter 3.8) 2 
+H372 Causes damage to organs ( state all organs affected, 
+if known) through prolonged or repeated exposure 
+(state route of exposure if it is conclusively proven 
+that no other routes of exposure cause the hazard) 
+Specific target organ toxicity, repeated 
+exposure (chapter 3.9) 1 
+H373 May cause damage to organs ( state all organs 
+affected, if known) through prolonged or repeated 
+exposure (state route of exposure if it is conclusively 
+proven that no other routes of exposure cause the 
+hazard) 
+Specific target organ toxicity, repeated 
+exposure (chapter 3.9) 
+2 
+    
+H300 
++ 
+H310 
+Fatal if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and 
+acute toxicity dermal (chapter 3.1) 
+1, 2  
+H300 
++ 
+H330 
+Fatal if swallowed or if inhaled Acute toxicity, oral (chapter 3.1) and 
+acute toxicity, inhalation (chapter 3.1) 
+1, 2  
+H310 
++ 
+H330 
+Fatal in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) 
+and acute toxicity, inhalation  
+(chapter 3.1) 
+1, 2 
+H300 
++ 
+H310 
++ 
+H330 
+Fatal if swallowed, in contact with skin or if 
+inhaled 
+Acute toxicity, oral (chapter 3.1), acute 
+toxicity, dermal (chapter 3.1) and acute 
+toxicity, inhalation (chapter 3.1) 
+1, 2 
+    
+H301 
++ 
+H311 
+Toxic if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and 
+acute toxicity dermal (chapter 3.1) 
+3 
+Copyright@United Nations, 2019. All rights reserved
+<<<P288>>>
+ 
+- 282 - 
+Code Health hazard statements Hazard class (GHS chapter) Hazard  
+category 
+(1) (2) (3) (4) 
+H301 
++ 
+H331 
+Toxic if swallowed or if inhaled Acute toxicity, oral (chapter 3.1) and 
+acute toxicity, inhalation (chapter 3.1) 
+3 
+H311 
++ 
+H331 
+Toxic in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) 
+and acute toxicity, inhalation  
+(chapter 3.1) 
+3 
+H301 
++ 
+H311 
++ 
+H331 
+Toxic if swallowed, in contact with skin or if 
+inhaled 
+Acute toxicity, oral (chapter 3.1), acute 
+toxicity, dermal (chapter 3.1) and acute 
+toxicity, inhalation (chapter 3.1) 
+3 
+    
+H302 
++ 
+H312 
+Harmful if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and 
+acute toxicity dermal (chapter 3.1) 
+4 
+H302 
++ 
+H332 
+Harmful if swallowed or if inhaled Acute toxicity, oral (chapter 3.1) and 
+acute toxicity, inhalation (chapter 3.1) 
+4 
+H312 
++ 
+H332 
+Harmful in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) 
+and acute toxicity, inhalation  
+(chapter 3.1) 
+4 
+H302 
++ 
+H312 
++ 
+H332 
+Harmful if swallowed, in contact with skin or if 
+inhaled 
+Acute toxicity, oral (chapter 3.1), acute 
+toxicity, dermal (chapter 3.1) and acute 
+toxicity, inhalation (chapter 3.1) 
+4 
+H303 
++ 
+H313 
+May be harmful if swallowed or in contact with 
+skin 
+Acute toxicity, oral (chapter 3.1) and 
+acute toxicity dermal (chapter 3.1) 
+5 
+H303 
++ 
+H333 
+May be harmful if swallowed or if inhaled Acute toxicity, oral (chapter 3.1) and 
+acute toxicity, inhalation (chapter 3.1) 
+5 
+H313 
++ 
+H333 
+May be harmful in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) 
+and acute toxicity, inhalation  
+(chapter 3.1) 
+5 
+H303 
++ 
+H313 
++ 
+H333 
+May be harmful if swallowed, in contact with skin 
+or if inhaled 
+Acute toxicity, oral (chapter 3.1), acute 
+toxicity, dermal (chapter 3.1) and acute 
+toxicity, inhalation (chapter 3.1) 
+5 
+    
+H315 
++ 
+H320 
+Causes skin and eye irritation Skin corrosion/irritation (chapter 3.2) 
+and serious eye damage/eye irritation 
+(chapter 3.3) 
+2 (skin)/2B 
+(eye) 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P289>>>
+ 
+- 283 - 
+Table A3.1.3:  Hazard statement codes for environmental hazards 
+Code Environmental hazard statemen ts Hazard class (GHS chapter)  Hazard 
+category 
+(1) (2) (3) (4) 
+H400 Very toxic to aquatic life Hazardous to the aquatic environment, 
+acute hazard (chapter 4.1) 1 
+H401 Toxic to aquatic life Hazardous to the aquatic environment, 
+acute hazard (chapter 4.1) 2 
+H402 Harmful to aquatic life Hazardous to the aquatic environment, 
+acute hazard (chapter 4.1) 3 
+    
+H410 Very toxic to aquatic life with long lasting effects Hazardous to the aquatic environment, 
+long-term hazard (chapter 4.1) 1 
+H411 Toxic to aquatic life with long lasting effects Hazardous to the aquatic environment, 
+long-term hazard (chapter 4.1) 2 
+H412 Harmful to aquatic life with long lasting effects Hazardous to the aquatic environment, 
+long-term hazard (chapter 4.1) 3 
+H413 May cause long lasting harmful effects to 
+aquatic life 
+Hazardous to the aquatic environment, 
+long-term hazard (chapter 4.1) 4 
+    
+H420 Harms public health and the environment by 
+destroying ozone in the upper atmosphere 
+Hazardous to the ozone layer  
+(chapter 4.2) 1 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P290>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P291>>>
+ 
+- 285 - 
+ANNEX 3 
+Section 2 
+CODIFICATION AND USE OF PRECAUTIONARY STATEMENTS 
+A3.2.1 Introduction 
+A3.2.1.1  A precautionary statement is a phrase (and/or pictogram) which describes recommended meas ures 
+that should be taken to minimize or prevent adverse effects resulting from exposures to a h azardous product, or its 
+improper storage or handling of a hazardous product (see 1.4.10.5.2 (c)). 
+A3.2.1.2  For the purposes of the GHS, there are five types of precautionary statements: general, prevention, 
+response (in case of accidental spillage or exposure, emergency response and first-aid), storage and disposal.   
+A3.2.1.3 This section provides guidance on the selection and use of precautionary statements for each GHS 
+hazard class and category. It will be subject to further refine ment and development over time though the overall 
+approach set out below will remain. 
+A3.2.1.4 Precautionary  statements should, as an important part of hazard communication, appear on GHS 
+labels, generally along with the GHS hazard communication eleme nts (pictograms, signal words and hazard 
+statements). Additional supplemental information, such as direc tions for use, may also be provided at the discretion of 
+the manufacturer/supplier and/or competent authority (see Chapt e r  1 . 2  a n d  1 . 4 . 6 . 3 ) .  F o r  some specific chemicals, 
+supplementary first aid, treatment measures or specific antidot es or cleansing materials may be required. Poisons 
+Centres and/or medical practitioners or specialist advice should be sought in such situations and included on labels. 
+A3.2.1.5 The starting point fo r assigning precautionary statements is the hazard classification of the substance 
+or mixture. The system of classifying hazards in the GHS is bas ed on the intrinsic proper ties of the substances or 
+mixtures involved (see 1.3.2.2.1). In some systems, however, la belling may not be required for chronic hazards on 
+consumer product if information shows that the respective risks  can be excluded under cond itions of normal handling, 
+normal use or foreseeable misuse (see Annex 5). If certain haza rd statements are not required then the corresponding 
+precautionary statements are also not necessary (see A5.1.1). 
+A3.2.1.6 The guidance for assigning the statements in this sect ion has been developed t o provide the essential 
+minimum precautionary statements that are linked to relevant GHS hazard classification criteria and type of hazard..  
+A3.2.1.7 Precautionary stateme nts from existing classification systems were used to the maximum extent as the 
+basis for the development of this Section. These existing systems have included the IPCS International Chemical Safety 
+Card (ICSC) Compilers Guide, the American National Standards (A NSI Z129.1), the EU cla ssification and labelling 
+directives, the Emergency Response Guidebook (ERG 2004), and th e Pesticide Label Review Manual of the 
+Environmental Protection Agency (EPA) of the United States of America. 
+A3.2.1.8 The understanding and following of precautionary label  information, specific safety guidelines, and 
+the safety data sheet for each su bstance or mixture before use are part of occupational health and safety procedures. 
+Consistent use of precautionary statements will reinforce safe handling procedures and will enable the key concepts and 
+approaches to be emphasized in workplace training and education activities. 
+A3.2.1.9 In order to correctly implement precautionary measures  concerning prevention, response, storage and 
+disposal, it is also necessary to have information on the compo sition of the substance or mixture at hand, so that 
+information shown on the contai ner, label and safety data sheet  can be taken into account when asking for further 
+specialist advice. 
+A3.2.1.10 To protect people w ith different reading abilities, i t might be useful to include both precautionary 
+pictograms and precautionary statements in order to convey info rmation in more than one way (see 1.4.4.1 (a)). It 
+should be noted, however, that the protective effect of pictograms is limited and the examples in this annex do not cover 
+all precautionary aspects to be addressed. While pictograms can  be useful, they can be misinterpreted and are not a 
+substitute for training. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P292>>>
+ 
+- 286 - 
+A3.2.2  Codifica tion of precautionary statements 
+A3.2.2.1  Precautionary statements are assigned a unique alphan umerical code which consists of one letter and 
+three numbers as follows: 
+(a) a letter “P” (for “pr ecautionary statement”) 
+(b) one number designating the ty pe of precautionary statement as follows: 
+– “1” for general precautionary statements; 
+– “2” for prevention pr ecautionary statements; 
+– “3” for response pr ecautionary statements; 
+– “4” for storage precautionary statements; 
+– “5” for disposal precautionary statements; 
+(c) two numbers (corresponding to the sequential numbering of p recautionary statements) 
+A3.2.2.2 The precautionary state ment codes are intended to be used for reference purposes. They are not part of 
+the precautionary statement text and should not be used to replace it. 
+A3.2.2.3 The codes to be used for designating precautionary sta tements are listed, in numerical order, in 
+Table A3.2.1 for general precautionary statements, Table A3.2.2 for prevention precautionary statements, Table A3.2.3 
+for response precautionary statements, Table A3.2.4 for storage precautionary statements and Table A3.2.5 for disposal 
+precautionary statements. 
+A3.2.3 Structure of the prec autionary statement tables 
+A3.2.3.1 Each precautionary state ment table is divided into 5 columns containing the following information: 
+Column (1) The precautionary statement code; 
+Column (2) The precautionary statement text; 
+Column (3) The hazard class and the route of exposure, where re levant, for which the use of a 
+precautionary statement is recommended together with a referenc e to the 
+ chapter of the GHS where information about the hazard class may be found. 
+Column (4) The hazard category or  categories within a hazard cl ass for which the use of a 
+precautionary statement is applicable. 
+Column (5) Where app licable, conditions relating to the use of a precautionary statement; 
+A3.2.4  Use of precautionary statements 
+A3.2.4.1 Tables A3.2.1  to A3.2.5 show the core part of the precautionary statements in bold print .  This is 
+the text, except as otherwise specified, that should appear on the label.  Derogations fro m the recommended labelling 
+statements are at the discretion of competent authorities (see A3.2.5). 
+A3.2.4.2 When a forward slash or diagonal mark “/” appears in a  precautionary statement text, it indicates that 
+a choice has to be made between the phrases they separate. In s uch cases, the manufacturer or supplier can choose, or 
+the competent authorities may pres cribe one or more  appropriat e phrase(s). For example P280 “ Wear protective 
+gloves/protective clothing/eye protection/face protection/hearing protection/…" could read “ wear eye protection” 
+or “wear eye and face protection”. 
+A3.2.4.3 When three full stops “ …” appears in a precautionary sta tement text, they indicate that  all applicable 
+conditions are not listed. For example in P241 “ Use explosion-proof [electrical/ventilating/lighting/...] equip ment”, 
+the use of “...” indicates that other equipment may need to be specified. Further details of the information to be provided 
+may be found in column (5) of the tables. In such cases the man ufacturer or supplier can c hoose, or the competent 
+authorities may prescribe the other conditions to be specified. 
+A3.2.4.4 Where square brackets [...] appear around some text in  a precautionary statement, this indicates that 
+the text in square brackets is  not appropriate in every case an d should be used only in certain circumstances.  In these 
+cases, conditions for use explaining when the text should be us ed are given in column (5) of the tables.  For example, 
+Copyright@United Nations, 2019. All rights reserved
+<<<P293>>>
+ 
+- 287 - 
+P284 states: “ [In case of inadequate ventilation] wear respiratory protection .”   This statement is given with the 
+condition for use “– text in square brackets may be used if additional information is provided with the chemical at the 
+point of use that explains what type of ventilation would be adequate for safe use ”.  The application of the condition for 
+use should be interpreted as fo llows:  If additional informatio n is provided with the chemical explaining what type of 
+ventilation would be ade quate for safe use, the text in square brackets may be used.  In this case, the statement would 
+read: “In case of inadequate ventilation wear respiratory protection.”  However, if the chemical is supplied without 
+such information, the text in square brackets should not be use d, and the precautionary statement should read: “ Wear 
+respiratory protection.” 
+A3.2.4.5 In cases whe re additional information is required, or information either has to be or may be specified, 
+this is indicated by a relevant entry in column (5) in plain text. 
+A3.2.4.6 When text in italics  is used in the tables, this indicates specific conditions appl ying to the use or 
+allocation of the precautionary statement.  This may relate to conditions attaching to eith e r  t h e  g e n e r a l  u s e  o f  a  
+precautionary statement or its us e for a particular hazard clas s and/or hazard category. For example, P241 “ Use 
+explosion-proof [electrical/ventilating/lighting/...] equipment”, only applies for flammable solids “ if dust clouds can 
+occur”. Text in italics that starts with “ – if” or “– specify” is an explanatory conditional note for the application of the  
+precautionary statements and is not intended to appear on the label. 
+A3.2.4.7 Where precautionary sta tements become obsolete, ‘delet ed’ is inserted under the existing code in 
+column 1 of the tables in this Section to avoid potential confusion between codes used in different editions of the GHS. 
+A3.2.5 Flexibility in the use  of precautionary statements 
+A3.2.5.1 Omission of precautionary statements where the advice is not relevant 
+A3.2.5.1.1 Subject to any requir ements of competent authorities , those responsible for labelling may decide to 
+omit other precautionary statements for a hazard class and cate gory where the information is clearly not appropriate or 
+is adequately addressed by other information on the label, taki ng into account the nature of the user (e.g. consumer, 
+employers and workers), the quantity supplied, and the intended and foreseeable circumstances of use. Where a decision 
+is made to omit a precautionary s tatement the manufacturer or s upplier of the substance or mixture should be able to 
+demonstrate that the precautionary statement is not appropriate for the intended and foreseeable use, including potential 
+emergency situations. 
+A3.2.5.2 Combination or consolidation of precautionary statements 
+A3.2.5.2.1 To facilitate translation into the languages of user s, precautionary statements have been broken down 
+into individual sentences or parts of sentences in the tables in this section (see Tables A3.2.1 to A3.2.5). In a number of 
+instances the text that appears on a GHS label requires that these be added back together.  This is indicated in this annex 
+by codes conjoined with a plus sign  “+”.  For example P305 + P351 + P338 indicates that the text to appear on the label 
+is “IF IN EYES:  Rinse cautiously with water for several minutes.  Remove contact lenses, i f present and easy to 
+do.  Continue rinsing ”. These combined precautionary statements can also be found at  t h e  e n d  o f  e a c h  o f  t h e  
+precautionary statement tables in  this section.  Translation of  only the single precautionary statements is required, as 
+this will enable the compilation of the combined precautionary statements. 
+A3.2.5.2.2 Flexibility in the app lication of individual, combinations or consolidations of precautionary statements 
+is encouraged to save label space and improve readability. The tables in this Section and the matrix in Section 3 of 
+Annex 3 include a number of comb ined precautionary statements.  However, these are only examples and those 
+responsible for labelling should further combine and consolidat e phrases where this contributes to clarity and 
+comprehensibility of label information. 
+A3.2.5.2.3 Combination of precautionary statements can also be useful for different types of hazard where the 
+precautionary behaviour is similar. Examples are P370 + P372+ P3 8 0  +  P 3 7 3  “In case of fire: Explosion risk . 
+Evacuate area. DO NOT fight fi re when fire reaches explosives ” and P210 + P403 “ K e e p  aw ay  f r om  h e at ,  h ot  
+surfaces, sparks, open flames and other ignition sources. No smoking. Store in a well-ventilated place”. 
+A3.2.5.3 Variations of text not affecting the safety message  
+A3.2.5.3.1 Subject to any requirements of competent authorities , the precautionary statements that appear on 
+labels or in safety data sheets may incorporate minor textual v ariations from those set out in the GHS where these 
+variations assist in communicating safety information and the s afety advice is not diluted or compromised. These may 
+Copyright@United Nations, 2019. All rights reserved
+<<<P294>>>
+ 
+- 288 - 
+include spelling variations, synonyms or other equivalent terms appropriate to the region where the product is supplied 
+and used.  
+A3.2.5.3.2 In all cases, clear p lain language is essential to c onvey information on precautionary behaviour. 
+Furthermore, to ensure clarity of safety messages any variation s should be applied consistently on the label and in the 
+safety data sheet.  
+A3.2.5.4 Application of precautionary statements concerning medical response 
+A3.2.5.4.1 Where a substance or mixture is classified for a num ber of health hazards, this may trigger multiple 
+precautionary statements relating to medical response. In general, the following principles should be applied: 
+(a) Always combine medical response statements with at least on e route of exposure or symptom 
+(“IF” statement). However, this does not apply to P319 “Get medical help if you feel unwell” 
+for specific target organ toxic ity repeated exposure, or to P317 “ Get medical help ” for gases 
+under pressure (refrigerated liquefied gas) which are not combi ned with a separate “IF” 
+statement. Relevant “IF” stateme nts describing symptoms (e.g. P 332, P333, P337, P342) 
+should be included in full; 
+(b) Where the same medical resp onse statement is triggered for different routes of exposure, then 
+the exposure routes should be combined. If the same response st atement is triggered with three 
+or more routes of exposure then P308, “IF exposed or concerned:”, may be used instead.  If a 
+route of exposure is triggered multiple times it should only be included once; 
+(c) Where different medical resp onse statements are triggered for the same route of exposure, then 
+P316 “ Get emergency medical help immediately ” should have priority over P317 “ Get 
+medical help ”; and P317 should have priority over P319 “ Get medical help if you feel 
+unwell”.  P318, “ If exposed or concerned get medical advice ”, should always appear if 
+triggered. To improve clarity a nd readability when more than on e medical statement appears, 
+supplemental text such as ‘additionally’ or ‘also’ should be inserted; 
+(d) Where different medical response statements are triggered f or different routes of exposure, all 
+the relevant precautionary statements for medical response should appear. 
+For example: 
+1. Where P301 and P304 “ IF SWALLOWED:”, “IF INHALED:” and P302 “ IF ON SKIN: ” 
+(for acute toxicity oral 2, inhalation 1 and skin corrosion res pectively) are triggered with P316 
+“Get emergency medical help immediately ”, then P301 + P304 + P302 + P316, “ IF 
+SWALLOWED, INHALED O R ON SKIN: Get emergency medical help immed iately” 
+should appear. Alternatively, “ IF SWALLOWED, INHALED OR ON SKIN: ” may be 
+replaced by P308, “IF exposed or concerned:”. 
+2. Where P301 “ IF SWALLOWED:” (for both aspiration hazard and for acute toxicity oral 4) is  
+triggered with P316 “ Get emergency medical help immediately ” and P317 “ Get medical 
+help” respectively, then P301 + P316 “ IF SWALLOWED: Get emergency medical help 
+immediately” should appear. Where the classification also includes germ ce ll mutagenicity, 
+carcinogenicity or reproductive toxicity triggering P318 “ If exposed or concerned, get 
+medical advice ”, then “ IF SWALLOWED: Get emergency medical help immediately. 
+Additionally, if exposed or concerned, get medical advice” should appear. 
+3. Where P304, P301, P302 and P333 “ IF INHALED: ”, “ IF SWALLOWED: ”, “ IF ON 
+SKIN:” and “If skin irritation or rash occurs:” (for acute toxicity inhalation 2, acute toxicity 
+oral 4 and skin sensitisation re spectively) are triggered with P316 “Get emergency medical 
+help immediately ” ,  a n d  P 3 1 7  “Get medical help ”, then “ IF INHALED: Get emergency 
+medical help immediately ” and “ IF SWALLOWED or if skin irritation or rash occurs: 
+Get medical help” should appear. 
+4. Where P302 and P305 “ IF ON SKIN: ” and “ IF IN EYES: ” (for acute toxicity dermal 2 and 
+eye irritation respectively)  a r e  t r i g g e r e d  w i t h  P 3 1 6  “Get emergency medical help 
+immediately”, P317 “Get medical help” and P319 “Get medical help if you feel unwell” (for 
+specific target organ toxicity repeated exposure), then P302 + P316 “ IF ON SKIN: Get 
+emergency medical help immediately ” ,  P 3 3 7  +  P 3 1 7  “If eye irritation persists: Get 
+medical help” and P319 “Get medical help if you feel unwell” should all appear. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P295>>>
+ 
+- 289 - 
+A3.2.5.4.2 Precautiona ry statements setting out other relevant responses such as P330 to P336, P338, P340, P351 
+to P354 and P360 to P364 should also appear in full on the label as appropriate. 
+A3.2.6 General precau tionary measures 
+A3.2.6.1 General precautionary  measures should be adopted for a ll substances and m ixtures which are 
+classified as hazardous to human  health or the environment. To this end, the needs of, a nd the information sources 
+available to two groups of users should be taken into account: consumers and employers/workers.  
+A3.2.6.2 In addition to the appropriate precautionary statements in the matrix, taking into account the guidance 
+in this section, the general precautionary statements laid out in Table A3.2.1 are appropriate for consumers and should 
+also appear on GHS labels. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P296>>>
+ 
+ 
+- 290 - 
+Table A3.2.1:  General precautionary statements 
+Code General precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P101 If medical advice is needed, have product container 
+or label at hand. as appropriate  Consumer products 
+P102 Keep out of reach of children. as appropriate  Consumer products 
+P103 Read carefully and follow all instructions. as appropriate  Consumer products - omit where P203 is used. 
+Table A3.2.2:  Prevention precautionary statements 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P201 
+Deleted 
+    
+P202 
+Deleted 
+    
+P203 Obtain, read and follow all safety instructions 
+before use. 
+Explosives (chapter 2.1) Unstable explosive  
+Flammable gases (chapter 2.2) A, B 
+(chemically unstable 
+gases) 
+ 
+Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B, 2  
+Carcinogenicity (chapter 3.6) 1, 1A, 1B, 2  
+Reproductive toxicity (chapter 3.7) 1, 1A, 1B, 2  
+Reproductive toxicity, effects on or via lactation 
+(chapter 3.7) 
+Additional category  
+Copyright@United Nations, 2019. All rights reserved
+<<<P297>>>
+ 
+ 
+- 291 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P210 Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking.  
+Explosives (chapter 2.1) Divisions 1.1, 1.2, 
+1.3, 1.4, 1.5 
+ 
+Flammable gases (chapter 2.2) 1A, 1B, 2 
+Aerosols (chapter 2.3) 1, 2, 3 
+Chemicals under pressure (chapter 2.3) 1, 2, 3 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 
+Flammable solids (chapter 2.7) 1, 2 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+P211 Do not spray on an open flame or other ignition 
+source. 
+Aerosols (chapter 2.3) 1, 2  
+Chemicals under pressure (chapter 2.3) 1, 2  
+P212 Avoid heating under confinement or reduction 
+of the desensitizing agent 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4  
+     
+P220 Keep away from clothing and other 
+combustible materials. 
+Oxidizing gases (chapter 2.4) 1  
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+P222 Do not allow contact with air. Flammable gases (chapter 2.2) Pyrophoric gas – if emphasis of the hazard statement is deemed 
+necessary. Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+P223 Do not allow contact with water. Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2 – if emphasis of the hazard statement is deemed 
+necessary. 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P298>>>
+ 
+ 
+- 292 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P230 Keep wetted with ... Explosives (chapter 2.1) Divisions 1.1, 1.2, 
+1.3, 1.5 
+–  for substances and mixtures which are wetted, diluted, 
+dissolved or suspended with a phlegmatizer in order to 
+suppress their explosive properties 
+....Manufacturer/supplier or the competent authority to 
+specify appropriate material. 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 ...Manufactur er/supplier or the competent authority to 
+specify appropriate material. 
+P231 Handle and store contents under inert gas/... Pyrophoric liquids (chapter 2.9) 1 …Manufacturer/supplier or th e competent authority to 
+specify appropriate liquid or gas if “inert gas” is not 
+appropriate. 
+Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 – if the substance or mixture reacts readily with moisture 
+in air.  
+…Manufacturer/supplier or the competent authority to 
+specify appropriate liquid or gas if “inert gas” is not 
+appropriate. 
+P232 Protect from moisture. Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3  
+P233 Keep container tightly closed. Flammable liquids (chapter 2.6) 1, 2, 3 – if the liquid is volatile and may generate an explosive 
+atmosphere. 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3 – if the chemical is volatile and may generate a 
+hazardous atmosphere. Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P234 Keep only in original packaging. Explosives (chapter 2.1) Divisions 1.1, 1.2, 
+1.3, 1.4, 1.5 
+ 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+Corrosive to metals (chapter 2.16) 1 
+Copyright@United Nations, 2019. All rights reserved
+<<<P299>>>
+ 
+ 
+- 293 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P235 Keep cool. Flammable liquids (chapter 2.6) 1, 2, 3 – for flammable liquids Category 1 and other flammable 
+liquids that are volatile and may generate an explosive 
+atmosphere. 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+– may be omitted if P411 is given on the label. 
+Self-heating substances and mixtures (chapter 2.11) 1, 2 – may be omitted if P413 is given on the label. 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+– may be omitted if P411 is given on the label. 
+     
+P240 Ground and bond container and receiving 
+equipment. 
+Explosives (chapter 2.1) Divisions 1.1, 1.2, 
+1.3, 1.4, 1.5 
+– if the explosive is electrostatically sensitive. 
+Flammable liquids (chapter 2.6) 1, 2, 3 – if the liquid is volatile and may generate an explosive 
+atmosphere. 
+Flammable solids (chapter 2.7) 1, 2 – if the solid is electrostatically sensitive. 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+– if electrostaticall y sensitive and able to generate an 
+explosive atmosphere.  
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+– if electrostaticall y sensitive and able to generate an 
+explosive atmosphere. 
+P241 Use explosion-proof 
+[electrical/ventilating/lighting/...] equipment. 
+Flammable liquids (chapter 2.6) 1, 2, 3 –  if the liquid is volatile and may generate an explosive 
+atmosphere. 
+–  text in square brackets may be used to specify specific 
+electrical, ventilating, lighting or other equipment if 
+necessary and as appropriate. 
+–  precautionary statement may be omitted where local 
+or national legislation introduces more specific 
+provisions. 
+Flammable solids (chapter 2.7) 1, 2 – if dust clouds can occur. 
+–  text in square brackets may be used to specify specific 
+electrical, ventilating, lighting or other equipment if 
+necessary and as appropriate. 
+–  precautionary statement may be omitted where local 
+or national legislation introduces more specific 
+provisions. 
+P242 Use non-sparking tools. Flammable liquids (chapter 2.6) 1, 2, 3 –  if the liquid is volatile and may generate an explosive 
+atmosphere and if the minimum ignition energy is very 
+low.  (This applies to substances and mixtures where the 
+minimum ignition energy is <0.1mJ, e.g. carbon 
+disulphide). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P300>>>
+ 
+ 
+- 294 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P243 Take action to prevent static discharges. Flammable liquids (chapter 2.6) 1, 2, 3 – if the liquid is volatile and may generate an explosive 
+atmosphere. 
+– may be omitted where local or national legislation 
+introduces more specific provisions. 
+P244 Keep valves and fittings free from oil and 
+grease. 
+Oxidizing gases (chapter 2.4) 1  
+     
+P250 Do not subject to grinding/shock/friction/…. Explosives (chapter 2.1) Unstable explosive 
+and divisions 1.1, 
+1.2, 1.3, 1.4, 1.5 
+– if the explosive is mechanically sensitive 
+...Manufacturer/supplier or the competent authority to 
+specify applicable rough handling. 
+P251 Do not pierce or burn, even after use. Aerosols (chapter 2.3) 1, 2, 3  
+     
+P260 Do not breathe 
+dust/fume/gas/mist/vapours/spray. 
+Acute toxicity – inhalation (chapter 3.1) 1, 2 Manufacturer/sup plier or the competent authority to 
+specify applicable conditions. Specific target organ toxicity, single exposure  
+(chapter 3.8) 
+1, 2 
+Specific target organ toxicity, repeated exposure 
+(chapter 3.9) 
+1, 2 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C – specify do not breathe dusts or mists 
+– if inhalable particles of dusts or mists may occur 
+during use. 
+Reproductive toxicity – effects on or via lactation 
+(chapter 3.7) 
+Additional category 
+P261 Avoid breathing 
+dust/fume/gas/mist/vapours/spray. 
+Acute toxicity – inhalation (chapter 3.1) 3, 4 – may be omitted if P260 is given on the label. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P262 Do not get in eyes, on skin, or on clothing. Acute toxicity – dermal (chapter 3.1) 1, 2  
+P263 Avoid contact during pregnancy and while 
+nursing. 
+Reproductive toxicity – effects on or via lactation 
+(chapter 3.7) 
+Additional category  
+Copyright@United Nations, 2019. All rights reserved
+<<<P301>>>
+ 
+ 
+- 295 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P264 Wash ... thoroughly after handling. Acute toxicity – oral (chapter 3.1) 1, 2, 3, 4 ...Manufacturer/ supplier or the competent authority to 
+specify parts of the body to be washed after handling. Acute toxicity – dermal (chapter 3.1) 1, 2 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Skin irritation (chapter 3.2) 2 
+Eye irritation (chapter 3.3) 2/2A, 2B 
+Reproductive toxicity – effects on or via lactation 
+(chapter 3.7) 
+Additional category 
+Specific target organ toxicity, single exposure  
+(chapter 3.8) 
+1, 2 ...Manufacturer/supplier or the competent authority to 
+specify parts of the body to be washed after handling. 
+Specific target organ toxicity, repeated exposure 
+(chapter 3.9) 
+1 
+     
+P270 Do not eat, drink or smoke when using this 
+product. 
+Acute toxicity – oral (chapter 3.1) 1, 2, 3, 4  
+Acute toxicity – dermal (chapter 3.1) 1, 2 
+Reproductive toxicity – effects on or via lactation 
+(chapter 3.7) 
+Additional category 
+Specific target organ toxicity, single exposure  
+(chapter 3.8) 
+1, 2 
+Specific target organ toxicity, repeated exposure 
+(chapter 3.9) 
+1 
+P271 Use only outdoors or in a well-ventilated area. Acute toxicity – inhalation (chapter 3.1) 1, 2, 3, 4  
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P272 Contaminated work clothing should not be 
+allowed out of the workplace. 
+Skin sensitization (chapter 3.4) 1, 1A, 1B  
+P273 Avoid release to the environment. Hazardous to the aquatic environment, acute hazard 
+(chapter 4.1) 
+1, 2, 3 – if this is not the intended use. 
+Hazardous to the aquatic environment, long-term 
+hazard (chapter 4.1) 
+1, 2, 3, 4 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P302>>>
+ 
+ 
+- 296 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P280 Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Explosives (chapter 2.1) Unstable explosive 
+and divisions 1.1, 
+1.2, 1.3, 1.4, 1.5 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. 
+Flammable gases (chapter 2.2) Pyrophoric gas 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 
+Flammable solids (chapter 2.7) 1, 2 
+Self-reactive substances and mixtures  
+(chapter 2.8) 
+Types A, B, C, D, E, 
+F 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Self-heating substances and mixtures  
+(chapter 2.11) 
+1, 2 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types A, B, C, D, E, 
+F 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+Acute toxicity – dermal (chapter 3.1) 1, 2, 3, 4 – Specify protective gloves/clothing. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C – Specify protective gl oves/clothing and eye/face 
+protection. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+Skin irritation (chapter 3.2) 2 – Specify protective gloves. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+Serious eye damage (chapter 3.3) 1 – Specify eye/face protection. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+Eye irritation (chapter 3.3) 2/2A 
+Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B, 2 Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. Carcinogenicity (chapter 3.6) 1, 1A, 1B, 2 
+Reproductive toxicity (chapter 3.7) 1, 1A, 1B, 2 
+P282 Wear cold insulating gloves and either face 
+shield or eye protection. 
+Gases under pressure (chapter 2.5) Refrigerated 
+liquefied gas 
+ 
+P283 Wear fire resistant or flame retardant clothing. Oxidizing liquids (chapter 2.13) 1  
+Oxidizing solids (chapter 2.14) 1 
+Copyright@United Nations, 2019. All rights reserved
+<<<P303>>>
+ 
+ 
+- 297 - 
+Code Prevention precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P284 [In case of inadequate ventilation] wear 
+respiratory protection. 
+Acute toxicity, inhalation (chapter 3.1) 1, 2 – text in square brackets may be used if additional 
+information is provided with the chemical at the point of 
+use that explains what type of ventilation would be 
+adequate for safe use. 
+Manufacturer/supplier or the competent authority to 
+specify equipment. 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+     
+P231 
++ 
+P232 
+Handle and store contents under inert gas/....  
+Protect from moisture. 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 – if the substance or mixture reacts readily with moisture 
+in air. 
+…Manufacturer/supplier or the competent authority to 
+specify appropriate liquid or gas if “inert gas” is not 
+appropriate. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P304>>>
+ 
+ 
+- 298 - 
+Table A3.2.3:  Response precautionary statements 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P301 IF SWALLOWED: Acute toxicity, oral (chapter 3.1) 1, 2, 3, 4, 5 
+ Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Aspiration hazard (chapter 3.10) 1, 2 
+P302 IF ON SKIN: Pyrophoric liquids (chapter 2.9) 1 
+ 
+Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2 
+Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4, 5 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+P303 IF ON SKIN (or hair): Flammable liquids (chapter 2.6) 1, 2, 3   
+P304 IF INHALED: Acute toxicity, inhalation (chapter 3.1) 1, 2, 3, 4, 5 
+ 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P305 IF IN EYES: Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+ Serious eye damage (chapter 3.3) 1 
+Eye irritation (chapter 3.3) 2/2A, 2B 
+P306 IF ON CLOTHING: Oxidizing liquids (chapter 2.13) 1  Oxidizing solids (chapter 2.14) 1 
+P308 IF exposed or concerned: Specific target organ toxicity, single exposure 
+(chapter 3.8) 
+1, 2  
+     
+P310 
+Deleted 
+    
+P311  
+Deleted 
+    
+P312  
+Deleted 
+    
+P313  
+Deleted 
+    
+Copyright@United Nations, 2019. All rights reserved
+<<<P305>>>
+ 
+ 
+- 299 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P314  
+Deleted 
+    
+P315  
+Deleted 
+    
+P316 Get emergency medical help immediately. Acute toxicity, oral (chapter 3.1) 1, 2, 3 Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+Acute toxicity, dermal (chapter 3.1)  1, 2, 3 
+Acute toxicity, inhalation (chapter 3.1)  1, 2, 3 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure; 
+(chapter 3.8)  
+1, 2 
+Aspiration hazard (chapter 3.10) 1, 2 
+P317 Get medical help. Gases under pressure (chapter 2.5)  Refrigerated liquefied 
+gas 
+ 
+Acute toxicity, oral (chapter 3.1)  4, 5  
+Acute toxicity, dermal (chapter 3.1) 4, 5  
+Acute toxicity, inhalation (chapter 3.1) 4, 5  
+Skin irritation (chapter 3.2) 2, 3  
+Serious eye damage (chapter 3.3) 1  
+Eye irritation (chapter 3.3) 2/2A, 2B  
+Skin sensitization (chapter 3.4) 1, 1A, 1B  
+P318 IF exposed or concerned, get medical advice. Germ cell mutagenicity (chapter 3.5)  1, 1A, 1B, 2  
+Carcinogenicity (chapter 3.6)  1, 1A, 1B, 2  
+Reproductive toxicity (chapter 3.7)  1, 1A, 1B, 2  
+Reproductive toxicity, effects on or via lactation 
+(chapter 3.7)  
+Additional category  
+P319 Get medical help if you feel unwell. Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3  
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3  
+Specific target organ toxicity, repeated exposure 
+(chapter 3.9) 
+1, 2  
+     
+P320 Specific treatment is urgent (see ... on this label). Acute toxicity, inhalation (chapter 3.1) 1, 2 – if immediate administration of antidote is 
+required. 
+...Reference to supplemental first aid instruction. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P306>>>
+ 
+ 
+- 300 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P321 Specific treatment (see ... on this label). Acute toxicity, oral (chapter 3.1) 1, 2, 3 – if immediate administration of antidote is 
+required. 
+...Reference to supplemental first aid instruction. 
+Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4 – if immediate measures such as specific 
+cleansing agent is advised. 
+...Reference to supplemental first aid instruction. 
+Acute toxicity, inhalation (chapter 3.1) 3 – if immediate specific measures are required. 
+...Reference to supplemental first aid instruction. 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C ...Reference to supplemental first aid instruction. 
+anufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate. 
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure 
+(chapter 3.8) 
+1 – if immediate measures are required. 
+...Reference to supplemental first aid instruction. 
+     
+P330 Rinse mouth. Acute toxicity, oral (chapter 3.1) 1, 2, 3, 4  Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+P331 Do NOT induce vomiting. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C  Aspiration hazard (chapter 3.10) 1, 2 
+P332 If skin irritation occurs: Skin irritation (chapter 3.2) 2, 3 - may be omitted if P333 is given on the label. 
+P333 If skin irritation or rash occurs: Skin sensitization (chapter 3.4) 1, 1A, 1B  
+P334 Immerse in cool water [or wrap in wet bandages]. Pyrophoric liquids (chapter 2.9) 1 – text in square brackets to be used for 
+pyrophoric liquids and solids. Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2 – use only “Immerse in cool water.” Text in 
+square brackets should not be used. 
+P335 Brush off loose particles from skin. Pyrophoric solids (chapter 2.10) 1 
+ Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2 
+P336 Immediately thaw frosted parts with lukewarm 
+water.  Do not rub affected area. 
+Gases under pressure (chapter 2.5) Refrigerated liquefied 
+gas  
+P337 If eye irritation persists: Eye irritation (chapter 3.3) 2/2A, 2B  
+P338 Remove contact lenses, if present and easy to do.  
+Continue rinsing. 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+ Serious eye damage (chapter 3.3) 1 
+Eye irritation (chapter 3.3) 2/2A, 2B 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P307>>>
+ 
+ 
+- 301 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P340 Remove person to fresh air and keep comfortable for 
+breathing. 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3, 4 
+ 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P342 If experiencing respiratory symptoms: Respiratory sensitization (chapter 3.4) 1, 1A, 1B  
+     
+P351 Rinse cautiously with water for several minutes. Eye irritation (chapter 3.3) 2/2A, 2B  
+P352 Wash with plenty of water/... Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4 …Manufacturer/supplier or the competent 
+authority may specify a cleansing agent if 
+appropriate, or may recommend an alternative 
+agent in exceptional cases if water is clearly 
+inappropriate. 
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+P353 Rinse affected areas with water [or shower]. Flammable liquids (chapter 2.6) 1, 2, 3 – text in square brackets to be included where 
+the manufacturer/supplier or the competent 
+authority considers it appropriate for the 
+specific chemical. 
+P354 Immediately rinse with water for several minutes. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C  Serious eye damage (chapter 3.3) 1 
+     
+P360 Rinse immediately contaminated clothing and skin 
+with plenty of water before removing clothes. 
+Oxidizing liquids (chapter 2.13) 1  Oxidizing solids (chapter 2.14) 1 
+P361 Take off immediately all contaminated clothing. Flammable liquids (chapter 2.6) 1, 2, 3 
+ Acute toxicity, dermal (chapter 3.1) 1, 2, 3 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+P362 Take off contaminated clothing. Acute toxicity, dermal (chapter 3.1) 4  
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+P363 Wash contaminated clothing before reuse. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C  
+P364 And wash it before reuse. Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4 
+ Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P308>>>
+ 
+ 
+- 302 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P370 In case of fire: 
+ 
+Explosives (chapter 2.1) Unstable explosive 
+and divisions 1.1, 1.2, 
+1.3, 1.4, 1.5 
+ 
+Chemicals under pressure (chapter 2.3) 1, 2 
+Oxidizing gases (chapter 2.4) 1 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 
+Flammable solids (chapter 2.7) 1, 2 
+Self-reactive substances and mixtures  
+(chapter 2.8) 
+Types A, B, C, D, E, 
+F 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types A, B, C. D, E, 
+F 
+Desensitized explosives (chapter 2.17) 1, 2, 3 
+P371 In case of major fire and large quantities: Oxidizing liquids (chapter 2.13) 1 
+ Oxidizing solids (chapter 2.14) 1 
+Desensitized explosives (chapter 2.17) 4 
+P372 Explosion risk. Explosives (chapter 2.1) Unstable explosive 
+and Divisions 1.1, 
+1.2, 1.3, and 1.5 
+ 
+Division 1.4 – except for explosives of division 1.4 
+(compatibility group S) in transport packaging. 
+Self-reactive substances and mixtures  
+(chapter 2.8) 
+Type A  
+Organic peroxides (chapter 2.15) Type A 
+P373 DO NOT fight fire when fire reaches explosives. Explosives (chapter 2.1) Unstable explosive 
+and Divisions 1.1, 
+1.2, 1.3, and 1.5 
+ 
+Division 1.4 – except for explosives of division 1.4 
+(compatibility group S) in transport packaging. 
+Self-reactive substances and mixtures (chapter 2.8) Type A  Organic peroxides (chapter 2.15) Type A 
+Copyright@United Nations, 2019. All rights reserved
+<<<P309>>>
+ 
+ 
+- 303 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P375 Fight fire remotely due to the risk of explosion. 
+ 
+Explosives (chapter 2.1) Division 1.4 – for explosives of division 1.4 (compatibility 
+group S) in transport packaging. 
+Self-reactive substances and mixtures (chapter 2.8) Type B 
+ 
+Oxidizing liquids (chapter 2.13) 1 
+Oxidizing solids (chapter 2.14) 1 
+Organic peroxides (chapter 2.15) Type B 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+P376 Stop leak if safe to do so. Chemicals under pressure (chapter 2.3) 1, 2, 3  
+Oxidizing gases (chapter 2.4) 1  
+P377 Leaking gas fire: Do not extinguish, unless leak can be 
+stopped safely. 
+Flammable gases (chapter 2.2) 1A, 1B ,2  
+P378 Use ... to extinguish. Chemicals under pressure (chapter 2.3) 1, 2 – if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 
+Flammable solids (chapter 2.7) 1, 2 
+Self-reactive substances and mixtures (chapter 2.8) Types B, C, D, E, F 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types B, C, D, E, F 
+     
+P380 Evacuate area. Explosives (chapter 2.1) Unstable explosive 
+and Divisions 1.1, 
+1.2, 1.3, 1.4, 1.5 
+ 
+Self-reactive substances and mixtures (chapter 2.8) Types A, B 
+Oxidizing liquids (chapter 2.13) 1 
+Oxidizing solids (chapter 2.14) 1 
+Organic peroxides (chapter 2.15) Types A, B 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+P381 In case of leakage, eliminate all ignition sources. Flammable gases (chapter 2.2) 1A, 1B, 2  
+Chemicals under pressure (chapter 2.3) 1, 2  
+     
+P390 Absorb spillage to prevent material damage. Corrosive to metals (chapter 2.16) 1  
+Copyright@United Nations, 2019. All rights reserved
+<<<P310>>>
+ 
+ 
+- 304 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P391 Collect spillage. Hazardous to the aquatic environment, acute hazard 
+(chapter 4.1)  
+1 
+ Hazardous to the aquatic environment, long-term 
+hazard (chapter 4.1) 
+1, 2 
+     
+P301 
++ 
+P316 
+IF SWALLOWED: Get emergency medical help 
+immediately. 
+Acute toxicity, oral (chapter 3.1) 1, 2, 3 Competent Authority  or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+Aspiration hazard (chapter 3.10) 1, 2 
+P301 
++ 
+P317 
+IF SWALLOWED: Get medical help. Acute toxicity, oral (chapter 3.1) 4, 5  
+P302 
++ 
+P334 
+IF ON SKIN:  Immerse in cool water or wrap in wet 
+bandages. 
+Pyrophoric liquids (chapter 2.9) 1  
+P302  
++  
+P352 
+IF ON SKIN:  Wash with plenty of water/... Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4, 5 …Manufacturer/supplier or the competent 
+authority may specify a cleansing agent if 
+appropriate, or may recommend an alternative 
+agent in exceptional cases if water is clearly 
+inappropriate. 
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+P304  
++  
+P317 
+IF INHALED: Get medical help. Acute toxicity, inhalation (chapter 3.1) 5 
+ 
+P304  
++  
+P340 
+IF INHALED:  Remove person to fresh air and keep 
+comfortable for breathing. 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3, 4 
+ 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P306  
++  
+P360 
+IF ON CLOTHING:  Rinse immediately 
+contaminated clothing and skin with plenty of water 
+before removing clothes. 
+Oxidizing liquids (chapter 2.13) 1 
+ Oxidizing solids (chapter 2.14) 1 
+P308  
++  
+P316 
+IF exposed or concerned: Get emergency medical 
+help immediately. 
+Specific target organ toxicity, single exposure 
+(chapter 3.8) 
+1, 2 Competent Authority o r manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P311>>>
+ 
+ 
+- 305 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P332  
++  
+P317 
+If skin irritation occurs:  Get medical help. Skin irritation (chapter 3.2) 2, 3 – may be omitted when P333+P317 is given on 
+the label. 
+P333  
++  
+P317 
+If skin irritation or rash occurs:  Get medical help. Skin sensitization (chapter 3.4) 1, 1A, 1B  
+P336  
++ 
+P317 
+Immediately thaw frosted parts with lukewarm 
+water.  Do not rub affected area.  Get medical help. 
+Gases under pressure (chapter 2.5) Refrigerated liquefied 
+gas 
+ 
+P337  
++  
+P317 
+If eye irritation persists: Get medical help. Eye irritation (chapter 3.3) 2/2A, 2B  
+P342  
++  
+P316 
+If experiencing respiratory symptoms:  Get 
+emergency medical help immediately. 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+P361  
++  
+P364 
+Take off immediately all contaminated clothing and 
+wash it before reuse. 
+Acute toxicity, dermal (chapter 3.1) 1, 2, 3  
+P362  
++  
+P364 
+Take off contaminated clothing and wash it before 
+reuse. 
+Acute toxicity, dermal (chapter 3.1) 4  
+Skin irritation (chapter 3.2) 2 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+P370  
++  
+P376 
+In case of fire:  Stop leak if safe to do so. Oxidizing gases (chapter 2.4) 1 
+ 
+P370  
++  
+P378 
+In case of fire:  Use ... to extinguish. Chemicals under pressure (chapter 2.3) 1, 2 – if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 
+Flammable solids (chapter 2.7) 1, 2 
+Self-reactive substances and mixtures (chapter 2.8) Types C, D, E, F 
+Pyrophoric liquids (chapter 2.9) 1 
+Pyrophoric solids (chapter 2.10) 1 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types C, D, E, F 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P312>>>
+ 
+ 
+- 306 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P301 
++ 
+P330  
++ 
+P331 
+IF SWALLOWED:  Rinse mouth.  Do NOT induce 
+vomiting. 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+ 
+P302 
++ 
+P335 
+ +  
+P334 
+IF ON SKIN: Brush off loose particles from skin.  
+Immerse in cool water [or wrap in wet bandages]. 
+Pyrophoric solids (chapter 2.10) 1 – text in square brackets to be used for 
+pyrophoric solids 
+Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2 – use only “Immerse in cool water.” Text in 
+square brackets should not be used. 
+P303  
++  
+P361  
++  
+P353 
+IF ON SKIN (or hair):  Take off immediately all 
+contaminated clothing.  Rinse affected areas with 
+water [or shower]. 
+Flammable liquids (chapter 2.6) 1, 2, 3 – text in square brackets to be included where 
+the manufacturer/supplier or the competent 
+authority considers it appropriate for the 
+specific chemical. 
+P305  
++  
+P351  
++  
+P338 
+IF IN EYES:  Rinse cautiously with water for several 
+minutes.  Remove contact lenses, if present and easy 
+to do.  Continue rinsing. 
+Eye irritation (chapter 3.3) 2/2A, 2B 
+ 
+P305  
++  
+P354  
++  
+P338 
+IF IN EYES: Immediately rinse with water for 
+several minutes.  Remove contact lenses, if present 
+and easy to do.  Continue rinsing. 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C  
+Serious eye damage (chapter 3.3) 1 
+ 
+P370  
++  
+P380  
++  
+P375 
+In case of fire:  Evacuate area.  Fight fire remotely 
+due to the risk of explosion. 
+ 
+Explosives (chapter 2.1) Division 1.4 – for explosives of division 1.4 (compatibility 
+group S) in transport packaging 
+Desensitized explosives (chapter 2.17) 1, 2, 3 
+ 
+P371  
++  
+P380  
++  
+P375 
+In case of major fire and large quantities:  Evacuate 
+area.  Fight fire remotely due to the risk of explosion. 
+ 
+Oxidizing liquids (chapter 2.13) 1 
+ 
+Oxidizing solids (chapter 2.14) 1 
+Desensitized explosives (chapter 2.17) 4 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P313>>>
+ 
+ 
+- 307 - 
+Code Response precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P370  
++  
+P372  
++  
+P380  
++  
+P373 
+In case of fire:  Explosion risk. Evacuate area. DO 
+NOT fight fire when fire reaches explosives. 
+Explosives (chapter 2.1) Unstable explosives 
+and divisions 1.1, 1.2, 
+1.3, 1.5 
+ 
+Division 1.4 – except for explosives of division 1.4 
+(compatibility group S) in transport packaging. 
+Self-reactive substances and mixtures (chapter 2.8) Type A  
+Organic peroxides (chapter 2.15) Type A 
+P370  
++  
+P380  
++  
+P375 
+[+ 
+P378] 
+In case of fire:  Evacuate area.  Fight fire remotely 
+due to the risk of explosion. [Use…to extinguish]. 
+Self-reactive substances and mixtures (chapter 2.8) Type B – text in square brackets to be used if water 
+increases risk. 
+… Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+Organic peroxides (chapter 2.15) Type B 
+Copyright@United Nations, 2019. All rights reserved
+<<<P314>>>
+ 
+ 
+- 308 - 
+Table A3.2.4:  Storage precautionary statements 
+Code Storage precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P401 Store in accordance with…  Explosives (chapter 2.1) Unstable explosives and 
+Divisions 1.1, 1.2, 1.3, 
+1.4, 1.5 
+... Manufacturer/supplier or the competent 
+authority to specify local/regional/ 
+national/international regulations as 
+applicable. Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+P402 Store in a dry place. Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3  
+P403 Store in a well-ventilated place. Flammable gases (chapter 2.2) 1A, 1B, 2  
+Chemicals under pressure (chapter 2.3) 1, 2, 3 
+Oxidizing gases (chapter 2.4) 1  
+Gases under pressure (chapter 2.5) Compressed gas 
+Liquefied gas 
+Refrigerated liquefied gas 
+Dissolved gas 
+Flammable liquids (chapter 2.6) 1, 2, 3, 4 – for flammable liquids Category 1 and 
+other flammable liquids that are volatile and 
+may generate an explosive atmosphere. 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+– except for temperature controlled self-
+reactive substances and mixtures or organic 
+peroxides because condensation and 
+consequent freezing may take place. 
+Organic peroxides (chapter 2.15) Types A, B, C, D,  
+E, F 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3 – if the chemical is volatile and may 
+generate a hazardous atmosphere. Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+ Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P404 Store in a closed container. Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3  
+Copyright@United Nations, 2019. All rights reserved
+<<<P315>>>
+ 
+ 
+- 309 - 
+Code Storage precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P405 Store locked up. 
+ 
+Acute toxicity, oral (chapter 3.1) 1, 2, 3  
+Acute toxicity, dermal (chapter 3.1) 1, 2, 3 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C 
+Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B, 2 
+Carcinogenicity (chapter 3.6) 1, 1A, 1B, 2 
+Reproductive toxicity (chapter 3.7) 1, 1A, 1B, 2 
+Specific target organ toxicity, single exposure  
+(chapter 3.8) 
+1, 2 
+Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+Aspiration hazard (chapter 3.10) 1, 2 
+P406 Store in a corrosion resistant/...container with a 
+resistant inner liner. 
+Corrosive to metals (chapter 2.16) 1 – may be omitted if P234 is given on the 
+label 
+...  Manufacturer/supplier or the competent 
+authority to specify other compatible 
+materials. 
+P407 Maintain air gap between stacks or pallets. Self-heating substances and mixtures (chapter 2.11) 1, 2  
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P316>>>
+ 
+ 
+- 310 - 
+Code Storage precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P410 Protect from sunlight. Aerosols (chapter 2.3) 1, 2, 3  
+Chemicals under pressure (chapter 2.3) 1, 2, 3 – may be omitted for chemicals under 
+pressure filled in transportable cylinders in 
+accordance with packing instruction P200 
+or P206 of the UN Recommendations on the 
+Transport of Dangerous Goods, Model 
+Regulations, unless those chemicals under 
+pressure are subject to (slow) decomposition 
+or polymerization, or the competent 
+authority provides otherwise. 
+Gases under pressure (chapter 2.5) Compressed gas 
+Liquefied gas 
+Dissolved gas 
+– may be omitted for gases filled in 
+transportable gas cylinders in accordance 
+with packing instruction P200 of the UN 
+Recommendations on the Transport of 
+Dangerous Goods, Model Regulations, 
+unless those gases are subject to (slow) 
+decomposition or polymerisation, or the 
+competent authority provides otherwise. 
+Self-heating substances and mixtures (chapter 2.11) 1, 2  
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+P411 Store at temperatures not exceeding …°C/…°F. Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 of 
+the GHS) or if otherwise deemed necessary. 
+...Manufacturer/supplier or the competent 
+authority to specify temperature using 
+applicable temperature scale. 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+P412 Do not expose to temperatures exceeding 50 °C/ 
+122 °F. 
+Aerosols (chapter 2.3) 1, 2, 3 Manufacturer/supplier or the com petent 
+authority to use applicable temperature 
+scale. 
+P413 Store bulk masses greater than … kg/…lbs at 
+temperatures not exceeding …°C/…°F. 
+Self-heating substances and mixtures (chapter 2.11) 1, 2 ...Man ufacturer/supplier or the competent 
+authority to specify mass and temperature 
+using applicable scale. 
+     
+Copyright@United Nations, 2019. All rights reserved
+<<<P317>>>
+ 
+ 
+- 311 - 
+Code Storage precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P420 Store separately. Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+ 
+Self-heating substances and mixtures (chapter 2.11) 1, 2 
+Oxidizing liquids (chapter 2.13) 1 
+Oxidizing solids (chapter 2.14) 1 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+     
+P402 
++  
+P404 
+Store in a dry place.  Store in a closed container. Substances and mixtures which, in contact with 
+water, emit flammable gases (chapter 2.12) 
+1, 2, 3  
+P403  
++  
+P233 
+Store in a well-ventilated place.  Keep container 
+tightly closed. 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3 – if the chemical is volatile and may 
+generate a hazardous atmosphere. Specific target organ toxicity, single exposure; 
+respiratory tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; 
+narcotic effects (chapter 3.8) 
+3 
+P403  
++  
+P235  
+Store in a well-ventilated place.  Keep cool. Flammable liquids (chapter 2.6) 1, 2, 3 – for flammable liquids Category 1 and 
+other flammable liquids that are volatile and 
+may generate an explosive atmosphere. 
+P410 
++  
+P403 
+Protect from sunlight.  Store in a well-ventilated 
+place. 
+Chemicals under pressure (chapter 2.3) 1, 2, 3 – P410 may be omitted for chemicals under 
+pressure filled in transportable cylinders in 
+accordance with packing instruction P200 
+or P206 of the UN Recommendations on the 
+Transport of Dangerous Goods, Model 
+Regulations, unless those chemicals under 
+pressure are subject to (slow) decomposition 
+or polymerization, or the competent 
+authority provides otherwise. 
+Gases under pressure (chapter 2.5) Compressed gas 
+Liquefied gas 
+Dissolved gas 
+– P410 may be omitted for gases filled in 
+transportable gas cylinders in accordance 
+with packing instruction P200 of the UN 
+Recommendations on the Transport of 
+Dangerous Goods, Model Regulations, 
+unless those gases are subject to (slow) 
+decomposition or polymerisation, or the 
+competent authority provides otherwise. 
+P410 
++ 
+P412 
+Protect from sunlight.  Do not expose to temperatures 
+exceeding 50 °C/122 °F. 
+Aerosols (chapter 2.3) 1, 2, 3 Manufacturer/supplier or the com petent 
+authority to use applicable temperature 
+scale. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P318>>>
+ 
+ 
+- 312 - 
+Table A3.2.5:  Disposal precautionary statements 
+Code Disposal precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P501 Dispose of contents/container to ... Flammable liquids (chapter 2.6) 1, 2, 3, 4 ... in accordance with local/regional/ 
+national/international regulation (to be 
+specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+Self-reactive substances and mixtures (chapter 2.8) Types  
+A, B, C, D, E, F 
+Substances and mixtures which, in contact with water, emit 
+flammable gases (chapter 2.12) 
+1, 2, 3 
+Oxidizing liquids (chapter 2.13) 1, 2, 3 
+Oxidizing solids (chapter 2.14) 1, 2, 3 
+Organic peroxides (chapter 2.15) Types  
+A, B, C, D, E, F 
+Desensitized explosives (chapter 2.17) 1, 2, 3, 4 
+Acute toxicity, oral (chapter 3.1) 1, 2, 3, 4 
+Acute toxicity, dermal (chapter 3.1) 1, 2, 3, 4 
+Acute toxicity, inhalation (chapter 3.1) 1, 2, 3 
+Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C ... in accordance with local/regional/ 
+national/international regulation (to be 
+specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+Respiratory sensitization (chapter 3.4) 1, 1A, 1B 
+Skin sensitization (chapter 3.4) 1, 1A, 1B 
+Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B, 2 
+Carcinogenicity (chapter 3.6) 1, 1A, 1B, 2 
+Reproductive toxicity (chapter 3.7) 1, 1A, 1B, 2 
+Specific target organ toxicity, single exposure (chapter 3.8) 1, 2 
+Specific target organ toxicity , single exposure; respiratory 
+tract irritation (chapter 3.8) 
+3 
+Specific target organ toxicity, single exposure; narcotic effects 
+(chapter 3.8) 
+3 
+Specific target organ toxicity, repeated exposure (chapter 3.9) 1, 2 
+Aspiration hazard (chapter 3.10) 1, 2 
+Hazardous to the aquatic environment, acute hazard  
+(chapter 4.1)  
+1, 2, 3 
+Hazardous to the aquatic environment, long-term hazard 
+(chapter 4.1) 
+1, 2, 3, 4 
+P502 Refer to manufacturer or supplier for 
+information on recovery or recycling. 
+Hazardous to the ozone layer (chapter 4.2) 1  
+Copyright@United Nations, 2019. All rights reserved
+<<<P319>>>
+ 
+ 
+- 313 - 
+Code Disposal precautionary statements Hazard class Hazard category Conditions for use 
+(1) (2) (3) (4) (5) 
+P503 Refer to manufacturer/supplier… for information 
+on disposal/recovery/recycling. 
+Explosives (chapter 2.1) Unstable explosives 
+and Divisions 1.1, 
+1.2, 1.3, 1.4, 1.5 
+… Manufacturer/supplier or the competent 
+authority to specify appropriate source of 
+information in accordance with 
+local/regional/national/international 
+regulations as applicable 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P320>>>
+Copyright@United Nations, 2019. All rights reserved

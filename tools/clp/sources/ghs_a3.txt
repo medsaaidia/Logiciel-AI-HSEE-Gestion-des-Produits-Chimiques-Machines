@@ -1,0 +1,4142 @@
+
+<<<P321>>>
+ 
+- 315 - 
+ANNEX 3 
+Section 3 
+MATRIX OF PRECAUTIONARY STATEMENTS BY HAZARD CLASS / 
+CATEGORY 
+A3.3.1 Introduction 
+A3.3.1.1 This section sets out a matrix listing the recommended  precautionary statements for each hazard class 
+and hazard category of the GHS b y type of precautionary stateme nt (see A3.2.1.2 and A3.2.2.1) except for general 
+precautionary statements that do not have specific hazard class  or categories. The matrix guides the selection of 
+appropriate precautionary stateme nts, and includes elements for  all categories of precautionary action. All specific 
+elements relating to particular hazard classes should be used. In addition, general precautionary statements not linked to 
+a certain hazard class or category should also be used where relevant (see A3.2.6). 
+A3.3.1.2 The tables making up th e matrix show the core part of the precautionary statements in bold print. This 
+is the text, except as otherwise  specified, that should appear o n  t h e  l a b e l .   H o w e v e r ,  i t  i s  n o t  n e c e s s a r y  t o  i n s i s t  on  
+identical sets of words in all situations.  
+A3.3.1.3 In the majority of cases, the recommended precautionar y statements are independent, e.g. the phrases 
+for explosive hazard do not modi fy those related to certain health hazards and products that are classified for both 
+hazard classes should bear appropriate precautionary statements for both.  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P322>>>
+ 
+ 
+- 316 - 
+EXPLOSIVES 
+(CHAPTER 2.1) 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Unstable explosive Exploding bomb Danger H200 Unstable explosiv e 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety 
+instructions before use. 
+P250 
+Do not subject to grinding/shock/friction/… 
+– if the explosive is mechanically sensitive. 
+…Manufacturer/supplier or the competent 
+authority to specify applicable rough handling. 
+P280 
+Wear protective gloves/protective 
+clothing/eye protection/face 
+protection/hearing protection/...  
+Manufacturer/supplier or the competent 
+authority to specify the appropriate personal 
+protective equipment. 
+P370 + P372 + P380 + P373 
+In case of fire: Explosion risk. Evacuate 
+area. DO NOT fight fire when fire reaches 
+explosives. 
+P401 
+Store in accordance with...  
+… Manufacturer/supplier or the competent 
+authority to specify local/regional/ 
+national/international regulations as 
+applicable. 
+P503 
+Refer to manufacturer/supplier/…for 
+information on disposal/recovery/recycling. 
+… Manufacturer/supplier or the competent 
+authority to specify appropriate source of 
+information in accordance with 
+local/regional/national/international regulations 
+as applicable. 
+ 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P323>>>
+ 
+ 
+- 317 - 
+EXPLOSIVES 
+(CHAPTER 2.1) 
+Hazard category Symbol Signal word Hazard statement 
+Division 1.1 Exploding bomb 
+ 
+Danger H201 Explosive; mass explosion hazard 
+Division 1.2 Exploding bomb Danger H202 Expl osive; severe projection hazard 
+Division 1.3 Exploding bomb Danger H203 Explosive; fire, blast or projection hazard 
+Division 1.5 No symbol Danger H205 May mass explode in fire 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open flames and 
+other ignition sources. No smoking. 
+P230 
+Keep wetted with... 
+– for substances and mixtures which are wetted, diluted, dissolved 
+or suspended with a phlegmatizer in order to reduce or suppress 
+their explosive properties (desensitized explosives). 
+… Manufacturer/supplier or the competent authority to specify 
+appropriate material.   
+P234 
+Keep only in original packaging. 
+P240 
+Ground and bond container and receiving equipment. 
+– if the explosive is electrostatically sensitive. 
+P250 
+Do not subject to grinding/shock/friction/... 
+– if the explosive is mechanically sensitive. 
+…Manufacturer/supplier or the competent authority to specify 
+applicable rough handling. 
+P280 
+Wear protective gloves/protective clothing/eye protection/face 
+protection/hearing protection/...  
+Manufacturer/supplier or the competent authority to specify the 
+appropriate personal protective equipment. 
+P370 + P372 + P380 + P373 
+In case of fire: Explosion risk. 
+Evacuate area. DO NOT fight fire 
+when fire reaches explosives. 
+P401 
+Store in accordance with… 
+… Manufacturer/supplier or the 
+competent authority to specify 
+local/regional/national/international 
+regulations as applicable. 
+P503 
+Refer to manufacturer/supplier/…for 
+information on disposal/recovery/recycling 
+… Manufacturer/supplier or the competent 
+authority to specify appropriate source of 
+information in accordance with 
+local/regional/national/international 
+regulations as applicable. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P324>>>
+ 
+ 
+- 318 - 
+ 
+EXPLOSIVES 
+(CHAPTER 2.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Division 1.4 Exploding  bomb Warning H204 Fi re or projection hazard 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P234 
+Keep only in original packaging. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if the explosive is electrostatically sensitive. 
+P250 
+Do not subject to grinding/shock/friction/… 
+– if the explosive is mechanically sensitive. 
+…Manufacturer/supplier or the competent 
+authority to specify applicable rough handling. 
+P280 
+Wear protective gloves/protective 
+clothing/eye protection/face 
+protection/hearing protection/... 
+Manufacturer/supplier or the competent 
+authority to specify the appropriate personal 
+protective equipment.  
+P370 + P372 + P380 + P373 
+In case of fire: Explosion risk. Evacuate 
+area. DO NOT fight fire when fire reaches 
+explosives.  
+– except for explosives of division 1.4 
+(compatibility group S) in transport 
+packaging. 
+P370 + P380 + P375 
+In case of fire: Evacuate area. Fight fire 
+remotely due to the risk of explosion. 
+– for explosives of division 1.4 (compatibility 
+group S) in transport packaging. 
+P401 
+Store in accordance with… 
+… Manufacturer/supplier or the competent 
+authority to specify local/regional/ 
+national/international regulations as 
+applicable. 
+P503 
+Refer to manufacturer/supplier/…for 
+information on 
+disposal/recovery/recycling 
+… Manufacturer/supplier or the 
+competent authority to specify appropriate 
+source of information in accordance with 
+local/regional/national/international 
+regulations as applicable. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P325>>>
+ 
+ 
+- 319 - 
+ 
+FLAMMABLE GASES  
+(CHAPTER 2.2) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1A Flame Danger H220 Extremely flammable gas 
+1B Flame Danger H221   Flammable gas 
+2 No symbol Warning H221   Flammable gas 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P377 
+Leaking gas fire: 
+Do not extinguish, unless leak can be 
+stopped safely. 
+P381 
+In case of leakage, eliminate all ignition 
+sources. 
+P403 
+Store in a well-ventilated place. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P326>>>
+ 
+ 
+- 320 - 
+ 
+FLAMMABLE GASES 
+(CHAPTER 2.2) 
+(PYROPHORIC GASES) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1A, Pyrophoric gas Flame Danger H220 
+H232 
+Extremely flammable gas 
+May ignite spontaneously if exposed to air 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P222 
+Do not allow contact with air. 
+– if emphasis of the hazard statement is deemed 
+necessary. 
+P280 
+Wear protective gloves/protective 
+clothing/eye protection/face 
+protection/hearing protection/... 
+Manufacturer/supplier or the competent 
+authority to specify the appropriate personal 
+protective equipment. 
+P377 
+Leaking gas fire: Do not extinguish, unless 
+leak can be stopped safely. 
+P381 
+In case of leakage, eliminate all ignition 
+sources. 
+P403 
+Store in a well-ventilated place. 
+ 
+Note: This table lists only precautionary statements that are assign ed due to the flammability and the pyrophoricity of the gas.  For other precautionary statements that 
+are assigned based on chemical instability, see the respective table for chemically unstable gases A and B. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P327>>>
+ 
+ 
+- 321 - 
+ 
+FLAMMABLE GASES  
+(CHAPTER 2.2) 
+(CHEMICALLY UNSTABLE GASES) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+1A, chemically unstable gas A Flame 
+ 
+Danger H220 
+H230 
+Extremely flammable gas 
+May react explosively even in the absence of air 
+1A, chemically unstable gas B Flame Danger H220 
+H231 
+Extremely flammable gas 
+May react explosively even in the absence of air at elevated pressure and/or temperature 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety instructions 
+before use. 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P377 
+Leaking gas fire: Do not extinguish, unless 
+leak can be stopped safely. 
+P381 
+In case of leakage, eliminate all ignition 
+sources. 
+P403  
+Store in a well-ventilated place. 
+ 
+Note: This table lists only the precautionary statement that is assigned due to the flammability and the chemical instability of the gas. For the other precautionary statements that are assigned based 
+on the pyrophoricity see the respective table for pyrophoric gas. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P328>>>
+ 
+ 
+- 322 - 
+ 
+AEROSOLS 
+(CHAPTER 2.3, SECTION 2.3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+1 Flame 
+ 
+Danger H222 
+H229 
+Extremely flammable aerosol 
+Pressurized container: may burst if heated 
+2 Flame Warning H223 
+H229 
+Flammable aerosol 
+Pressurized container: may burst if heated 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P211 
+Do not spray on an open flame or other 
+ignition source. 
+P251 
+Do not pierce or burn, even after use. 
+ P410 + P412 
+Protect from sunlight. Do not expose to 
+temperatures exceeding 50 ºC/122 ºF.  
+Manufacturer/supplier or the competent authority 
+to use applicable temperature scale. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P329>>>
+ 
+ 
+- 323 - 
+ 
+AEROSOLS 
+(CHAPTER 2.3, SECTION 2.3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+3 No symbol Warning H229 Pressurized container: may burst if heated 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P251 
+Do not pierce or burn, even after use. 
+ P410 + P412 
+Protect from sunlight. Do not expose to 
+temperatures exceeding 50 ºC/122 ºF. 
+Manufacturer/supplier or the competent 
+authority to use applicable temperature scale. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P330>>>
+ 
+ 
+- 324 - 
+ 
+ 
+ CHEMICALS UNDER PRESSURE  
+(CHAPTER 2.3, SECTION 2.3.2) 
+  
+Hazard category Symbol  Sign al word Hazard statement 
+1 Flame and gas cylinder 
+ 
+Danger H282 Extremely flammable chemical under pressure: May explode if heated 
+2 Flame and gas cylinder  Warning H283 Flammable chemical under pressure: May explode if heated 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P211 
+Do not spray on an open flame or other ignition 
+source. 
+P381 
+In case of leakage, eliminate all ignition 
+sources. 
+P376 
+Stop leak if safe to do so. 
+P370 + P378 
+In case of fire, use …. to extinguish. 
+P410 + P403 
+Protect from sunlight. Store in a well-
+ventilated place. 
+P410 may be omitted for chemicals under 
+pressure filled in transportable cylinders 
+in accordance with packing instruction 
+P200 or P206 of the UN 
+Recommendations on the Transport of 
+Dangerous Goods, Model Regulations, 
+unless those chemicals under pressure 
+are subject to (slow)decomposition or 
+polymerisation, or the competent 
+authority provides otherwise. 
+ 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P331>>>
+ 
+ 
+- 325 - 
+ 
+ 
+CHEMICALS UNDER PRESSURE 
+(CHAPTER 2.3, SECTION 2.3.2) 
+  
+Hazard category Symbol  Sign al word Hazard statement 
+3 Gas cylinder 
+ 
+Warning H284 Chemical under pressure: May explode if heated 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P376 
+Stop leak if safe to do so. 
+P410 + P403 
+Protect from sunlight. Store in a well-
+ventilated place. 
+P410 may be omitted for chemicals under 
+pressure filled in transportable cylinders 
+in accordance with packing instruction 
+P200 or P206 of the UN 
+Recommendations on the Transport of 
+Dangerous Goods, Model Regulations, 
+unless those chemicals under pressure 
+are subject to (slow)decomposition or 
+polymerisation, or the competent 
+authority provides otherwise. 
+ 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P332>>>
+ 
+ 
+- 326 - 
+ 
+OXIDIZING GASES 
+(CHAPTER 2.4) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame over circle Danger H270 May cause or intensify fire; oxidizer 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P220 
+Keep away from clothing and other 
+combustible materials. 
+P244 
+Keep valves and fittings free from oil and 
+grease. 
+P370 + P376 
+In case of fire: Stop leak if safe to do so. 
+P403 
+Store in a well-ventilated place. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P333>>>
+ 
+ 
+- 327 - 
+ 
+GASES UNDER PRESSURE 
+(CHAPTER 2.5) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+Compressed gas Gas cylinder 
+ 
+Warning H280 Contains gas under  pressure; may explode if heated 
+Liquefied gas Gas cylinder Warning H280  Contains gas under pressure; may explode if heated 
+Dissolved gas Gas cylinder Warning H280 Contains gas under pressure; may explode if heated 
+Precautionary statements 
+Prevention Response Storage Disposal 
+  P410 + P403 
+Protect from sunlight. Store in a well-ventilated 
+place. 
+– P410 may be omitted for gases filled in transportable 
+gas cylinders in accordance with packing instruction 
+P200 of the UN Recommendations on the Transport of 
+Dangerous Goods, Model Regulations, unless those 
+gases are subject to (slow) decomposition or 
+polymerisation, or the competent authority provides 
+otherwise. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P334>>>
+ 
+ 
+- 328 - 
+ 
+GASES UNDER PRESSURE 
+(CHAPTER 2.5) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Refrigerated liquefied gas Gas cylinder  Warning H281 Contains refrigerate d gas; may cause cryogenic burns or injury 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P282 
+Wear cold insulating gloves and either face 
+shield or eye protection. 
+P336 + P317 
+Immediately thaw frosted parts with 
+lukewarm water. Do not rub affected area. 
+Get medical help. 
+ 
+P403 
+Store in a well-ventilated place. 
+ 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P335>>>
+ 
+ 
+- 329 - 
+FLAMMABLE LIQUIDS 
+(CHAPTER 2.6) 
+Hazard category Symbol Sig nal word Hazard statement 
+1 Flame 
+ 
+Danger H224 Extremely fla mmable liquid and vapour 
+2 Flame Danger H225 Highly fl ammable liquid and vapour 
+3 Flame Warning H226 Fla mmable liquid and vapour 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open flames and other ignition 
+sources. No smoking. 
+P233 
+Keep container tightly closed. 
+– if the liquid is volatile and may generate an explosive atmosphere. 
+P240 
+Ground and bond container and receiving equipment. 
+– if the liquid is volatile and may generate an explosive atmosphere. 
+P241 
+Use explosion-proof [electrical/ventilating/lighting/...] equipment. 
+– if the liquid is volatile and may generate an explosive atmosphere. 
+– text in square brackets may be used to specify specific electrical, ventilating, 
+lighting or other equipment if necessary and as appropriate. 
+– precautionary statement may be omitted where local or national legislation 
+introduces more specific provisions.. 
+P242 
+Use non-sparking tools. 
+–  if the liquid is volatile and may generate an explosive atmosphere and if the 
+minimum ignition energy is very low.  (This applies to substances and mixtures 
+where the minimum ignition energy is <0.1mJ, e.g. carbon disulphide). 
+P243 
+Take action to prevent static discharges. 
+– if the liquid is volatile and may generate an explosive atmosphere. 
+– may be omitted where local or national legislation introduces more specific 
+provisions. 
+P280  
+Wear protective gloves/protective clothing/eye protection/face 
+protection/hearing protection/…  
+Manufacturer/supplier or the competent authority to specify the appropriate 
+personal protective equipment. 
+P303 + P361 + P353 
+IF ON SKIN (or hair): Take off 
+immediately all contaminated 
+clothing. Rinse affected areas with 
+water [or shower]. 
+– text in square brackets to be 
+included where the 
+manufacturer/supplier or the 
+competent authority considers it 
+appropriate for the specific chemical. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+–  if water increases risk. 
+... Manufacturer/supplier or the 
+competent authority to specify 
+appropriate media. 
+P403 + P235 
+Store in a well-ventilated 
+place. Keep cool. 
+– for flammable liquids 
+Category 1 and other 
+flammable liquids that are 
+volatile and may generate 
+an explosive atmosphere. 
+P501 
+Dispose of contents/container to...  
+… in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufactur
+er/supplier or the 
+competent authority to specify 
+whether disposal requirements 
+apply to contents, container or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P336>>>
+ 
+ 
+- 330 - 
+ 
+FLAMMABLE LIQUIDS 
+(CHAPTER 2.6) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+4 No symbol Warning H227 Combustible liquid 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open flames 
+and other ignition sources. No smoking. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/… 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P403  
+Store in a well-ventilated place. 
+– for flammable liquids Category 1 and 
+other flammable liquids that are 
+volatile and may generate an explosive 
+atmosphere. 
+P501 
+Dispose of contents/container to... 
+…in accordance with local/regional/ 
+national/international regulations (to be 
+specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P337>>>
+ 
+ 
+- 331 - 
+FLAMMABLE SOLIDS 
+(CHAPTER 2.7) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame Danger H228 Flammable solid 
+2 Flame Warning H228 Flammable solid 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if the solid is electrostatically sensitive. 
+P241 
+Use explosion-proof [electrical/ventilating/ 
+lighting/...]equipment. 
+– if dust clouds can occur. 
+– text in square brackets may be used to specify 
+specific electrical, ventilating, lighting or other 
+equipment if necessary and as appropriate. 
+– precautionary statement may be omitted where 
+local or national legislation introduces more 
+specific provisions. 
+P280 
+Wear protective gloves/ protective clothing/eye 
+protection/face protection/hearing 
+protection/… 
+Manufacturer/supplier or the competent authority 
+to specify the appropriate personal protective 
+equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+  
+Copyright@United Nations, 2019. All rights reserved
+<<<P338>>>
+ 
+ 
+- 332 - 
+ 
+SELF-REACTIVE SUBSTANCES AND MIXTURES 
+(CHAPTER 2.8) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Type A Exploding bomb Danger H240 Heating may cause an explosion 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool. 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if electrostatically sensitive and able to generate 
+an explosive atmosphere. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/...  
+Manufacturer/supplier or the competent authority 
+to specify the appropriate personal protective 
+equipment. 
+P370 + P372 + P380 + P373 
+In case of fire: Explosion risk. Evacuate area. 
+DO NOT fight fire when fire reaches explosives. 
+P403  
+Store in a well-ventilated place.  
+– except for temperature controlled self-
+reactive substances and mixtures or 
+organic peroxides because condensation 
+and consequent freezing may take place. 
+P411 
+Store at temperatures not exceeding 
+…°C/…°F. 
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 of 
+the GHS) or if otherwise deemed 
+necessary. 
+... Manufacturer/supplier or the competent 
+authority to specify temperature using 
+applicable temperature scale. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to... 
+… in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P339>>>
+ 
+ 
+- 333 - 
+SELF-REACTIVE SUBSTANCES AND MIXTURES 
+(CHAPTER 2.8) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Type B Exploding bomb and flame Danger H241 Heating may cause a  fire or explosion 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if electrostatically sensitive and able to generate an 
+explosive atmosphere. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P380 + P375 [+ P378] 
+In case of fire: Evacuate area. Fight fire 
+remotely due to the risk of explosion. [Use…to 
+extinguish] 
+– text in square brackets to be included if water 
+increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P403  
+Store in a well-ventilated place.  
+– except for temperature controlled self-
+reactive substances and mixtures or 
+organic peroxides because condensation 
+and consequent freezing may take place. 
+P411 
+Store at temperatures not exceeding 
+…°C/…°F. 
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 
+of the GHS) or if otherwise deemed 
+necessary. 
+... Manufacturer/supplier or the 
+competent authority to specify 
+temperature using applicable temperature 
+scale. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+…in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the 
+competent authority to specify 
+whether disposal requirements apply 
+to contents, container or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P340>>>
+ 
+ 
+- 334 - 
+SELF-REACTIVE SUBSTANCES AND MIXTURES 
+(CHAPTER 2.8) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+Type C Flame 
+ 
+Danger H242 Heating may cause a fire 
+Type D Flame Danger H242 Heating may cause a fire 
+Type E Flame Warning H242 H eating may cause a fire 
+Type F Flame Warning H242 Heating may cause a fire 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if electrostatically sensitive and able to generate an 
+explosive atmosphere. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P403  
+Store in a well-ventilated place.  
+– except for temperature controlled self-
+reactive substances and mixtures or 
+organic peroxides because condensation 
+and consequent freezing may take place. 
+P411 
+Store at temperatures not exceeding 
+…°C/…°F. 
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 of 
+the GHS) or if otherwise deemed necessary. 
+...Manufacturer/supplier or the competent 
+authority to specify temperature using 
+applicable temperature scale. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+…in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P341>>>
+ 
+ 
+- 335 - 
+ 
+PYROPHORIC LIQUIDS 
+(CHAPTER 2.9) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame Danger H250 Catches fire spontaneously if exposed to air 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P222 
+Do not allow contact with air. 
+– if emphasis of the hazard statement is deemed 
+necessary. 
+P233 
+Keep container tightly closed. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P302 + P334 
+IF ON SKIN: Immerse in cool water or wrap 
+in wet bandages. 
+P370 + P378 
+In case of fire: Use ... to extinguish 
+– if water increases risk. 
+...Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+  
+Copyright@United Nations, 2019. All rights reserved
+<<<P342>>>
+ 
+ 
+- 336 - 
+ 
+PYROPHORIC SOLIDS 
+(CHAPTER 2.10) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame Danger H250 Catches fire spontaneously if exposed to air 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P222 
+Do not allow contact with air. 
+– if emphasis of the hazard statement is deemed 
+necessary. 
+P233 
+Keep container tightly closed. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/… 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P302 + P335 + P334 
+IF ON SKIN: Brush off loose particles from 
+skin. Immerse in cool water or wrap in wet 
+bandages. 
+P370 + P378 
+In case of fire: Use ... to extinguish 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+  
+Copyright@United Nations, 2019. All rights reserved
+<<<P343>>>
+ 
+ 
+- 337 - 
+ 
+SELF-HEATING SUBSTANCES AND MIXTURES 
+(CHAPTER 2.11) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame Danger H251 Self-heating; may catch fire 
+2 Flame Warning H252 Self-heating in large q uantities; may catch fire 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P235  
+Keep cool. 
+– may be omitted if P413 is given on the label. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. 
+ P407 
+Maintain air gap between stacks or pallets. 
+P410 
+Protect from sunlight  
+P413 
+Store bulk masses greater than … kg/…lbs 
+at temperatures not exceeding …°C/…°F.  
+... Manufacturer/supplier or the competent 
+authority to specify mass and temperature 
+using applicable scale. 
+P420 
+Store separately. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P344>>>
+ 
+ 
+- 338 - 
+ 
+SUBSTANCES AND MIXTURES WHICH, IN CONTACT WITH WATER, EMIT FLAMMABLE GASES 
+(CHAPTER 2.12) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame Danger H260 In contact with wat er releases flammable gases, which may ignite spontaneously 
+2 Flame Danger  H261 In contact with water  releases flammable gas 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P223 
+Do not allow contact with water. 
+– if emphasis of the hazard statement is deemed 
+necessary. 
+P231 + P232 
+Handle and store contents under inert gas/... 
+Protect from moisture. 
+– if the substance or mixture reacts readily with 
+moisture in air.  
+…Manufacturer/supplier or the competent authority 
+to specify appropriate liquid or gas if “inert gas” is 
+not appropriate. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P302 + P335 + P334 
+IF ON SKIN: Brush off loose particles from 
+skin and immerse in cool water.  
+P370 + P378 
+In case of fire: Use ... to extinguish 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P402 + P404 
+Store in a dry place. Store in a 
+closed container. 
+P501 
+Dispose of contents/container to...  
+…in accordance with local/regional/national/ 
+international regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P345>>>
+ 
+ 
+- 339 - 
+SUBSTANCES AND MIXTURES WHICH, IN CONTACT WITH WATER, EMIT FLAMMABLE GASES 
+(CHAPTER 2.12) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+3 Flame Warning H261 In contact with water  releases flammable gas 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P231 + P232 
+Handle and store contents under inert gas/... 
+Protect from moisture. 
+– if the substance or mixture reacts readily with 
+moisture in air.  
+…Manufacturer/supplier or the competent authority 
+to specify appropriate liquid or gas if “inert gas” is 
+not appropriate. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P402 + P404 
+Store in a dry place. Store in a closed 
+container. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P346>>>
+ 
+ 
+- 340 - 
+ 
+OXIDIZING LIQUIDS 
+(CHAPTER 2.13) 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame over circle Danger H271 May cause fire or  explosion; strong oxidizer 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P220 
+Keep away from clothing and other combustible 
+materials. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P283 
+Wear fire resistant or flame retardant clothing. 
+P306 + P360 
+IF ON CLOTHING: Rinse immediately 
+contaminated clothing and skin with plenty of 
+water before removing clothes.  
+P371 + P380 + P375 
+In case of major fire and large quantities: 
+Evacuate area. Fight fire remotely due to the 
+risk of explosion.  
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. ... 
+Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+…in accordance with local/regional/ 
+national/international regulations (to be 
+specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P347>>>
+ 
+ 
+- 341 - 
+OXIDIZING LIQUIDS 
+(CHAPTER 2.13) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2 Flame over circle Danger H272 May intensify fire; oxidizer 
+3 Flame over circle Warning H272 May intensify fire; oxidizer 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P220 
+Keep away from clothing and other combustible 
+materials. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+ P501 
+Dispose of contents/container to...  
+…in accordance with local/regional/ 
+national/international regulations (to be 
+specified). 
+Manufacturer/supplier or the competent authority 
+to specify whether disposal requirements apply to 
+contents, container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P348>>>
+ 
+ 
+- 342 - 
+OXIDIZING SOLIDS 
+(CHAPTER 2.14) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Flame over circle Danger H271 May cause fire or  explosion; strong oxidizer 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P220 
+Keep away from clothing and other combustible 
+materials. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P283 
+Wear fire resistant or flame retardant clothing. 
+P306 + P360 
+IF ON CLOTHING: Rinse immediately 
+contaminated clothing and skin with plenty of 
+water before removing clothes. 
+P371 + P380 + P375 
+In case of major fire and large quantities: 
+Evacuate area. Fight fire remotely due to the 
+risk of explosion. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+…in accordance with local/regional/ 
+national/international regulations (to be 
+specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P349>>>
+ 
+ 
+- 343 - 
+ 
+OXIDIZING SOLIDS 
+(CHAPTER 2.14) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2 Flame over circle Danger H272 May intensify fire; oxidizer 
+3 Flame over circle Warning H272 May intensify fire; oxidizer 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P220 
+Keep away from clothing and other combustible 
+materials. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P378 
+In case of fire: Use ... to extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+ P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international regulations 
+(to be specified). 
+Manufacturer/supplier or the competent authority 
+to specify whether disposal requirements apply to 
+contents, container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P350>>>
+ 
+ 
+- 344 - 
+ORGANIC PEROXIDES 
+(CHAPTER 2.15) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+Type A Exploding bomb Danger H240 Heating may cause an explosion 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool. 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving equipment. 
+– if electrostatically sensitive and able to generate an 
+explosive atmosphere. 
+P280 
+Wear protective gloves/ protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. 
+P370 + P372 + P380 + P373 
+In case of fire: Explosion risk. 
+Evacuate area. DO NOT fight fire 
+when fire reaches explosives. 
+P403  
+Store in a well-ventilated place.  
+– except for temperature controlled self-
+reactive substances and mixtures or 
+organic peroxides because condensation 
+and consequent freezing may take place. 
+P410 
+Protect from sunlight. 
+P411  
+Store at temperatures not exceeding 
+…°C/…°F.  
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 of 
+the GHS) or if otherwise deemed 
+necessary. 
+... Manufacturer/supplier or the competent 
+authority to specify temperature using 
+applicable temperature scale 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P351>>>
+ 
+ 
+- 345 - 
+ORGANIC PEROXIDES 
+(CHAPTER 2.15) 
+ 
+Hazard category Symbol 
+ 
+  
+Signal word Hazard statement 
+Type B Exploding bomb and flame Danger H241 Heating may cause a  fire or explosion 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool. 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if electrostatically sensitive and able to generate an 
+explosive atmosphere. 
+P280 
+Wear protective gloves/ protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370 + P380 + P375 [+ P378] 
+In case of fire: Evacuate area. Fight fire 
+remotely due to the risk of explosion. 
+[Use…to extinguish] 
+– text in square brackets to be used if water 
+increases risk. 
+…Manufacturer/supplier or the competent 
+authority to specify appropriate media. 
+P403 
+Store in a well-ventilated place.  
+– except for temperature controlled self-
+reactive substances and mixtures or 
+organic peroxides because condensation 
+and consequent freezing may take place. 
+P410 
+Protect from sunlight. 
+P411  
+Store at temperatures not exceeding 
+…°C/…°F.   
+– if temperature control is required 
+(according to section 2.8.2.3 or 2.15.2.3 
+of the GHS) or if otherwise deemed 
+necessary. 
+…Manufacturer/supplier or the 
+competent authority to specify 
+temperature using applicable temperature 
+scale. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the 
+competent authority to specify 
+whether disposal requirements apply 
+to contents, container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P352>>>
+ 
+ 
+- 346 - 
+ORGANIC PEROXIDES 
+(CHAPTER 2.15) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+Type C Flame 
+ 
+Danger H242 Heating may cause a fire 
+Type D Flame Danger H242 Heating may cause a fire 
+Type E Flame Warning H242 H eating may cause a fire 
+Type F Flame Warning H242 Heating may cause a fire 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P234 
+Keep only in original packaging. 
+P235 
+Keep cool. 
+– may be omitted if P411 is given on the label. 
+P240 
+Ground and bond container and receiving 
+equipment. 
+– if electrostatically sensitive and able to generate an 
+explosive atmosphere. 
+P280 
+Wear protective gloves/ protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective equipment. 
+P370 + P378 
+In case of fire: Use ... to 
+extinguish. 
+– if water increases risk. 
+... Manufacturer/supplier or the 
+competent authority to specify 
+appropriate media. 
+P403  
+Store in a well-ventilated place.  
+– except for temperature controlled self-reactive 
+substances and mixtures or organic peroxides 
+because condensation and consequent freezing 
+may take place. 
+P410 
+Protect from sunlight. 
+P411  
+Store at temperatures not exceeding 
+…°C/…°F.  
+– if temperature control is required (according to 
+section 2.8.2.3 or 2.15.2.3 of the GHS) or if 
+otherwise deemed necessary.... 
+Manufacturer/supplier or the competent authority 
+to specify temperature using applicable 
+temperature scale. 
+P420 
+Store separately. 
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P353>>>
+ 
+ 
+- 347 - 
+CORROSIVE TO METALS 
+(CHAPTER 2.16) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Corrosion Warning H290 May be corrosive to metals 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P234 
+Keep only in original packaging. 
+P390 
+Absorb spillage to prevent material damage. 
+P406 
+Store in a corrosion resistant/... container 
+with a resistant inner liner. 
+– may be omitted if P234 is given on the label 
+... Manufacturer/supplier or the competent 
+authority to specify other compatible materials. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P354>>>
+ 
+ 
+- 348 - 
+DESENSITIZED EXPLOSIVES 
+(CHAPTER 2.17) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+1 Flame 
+ 
+Danger H206 Fire, blast or projec tion hazard; increased risk of explosion if desensitizing agent is reduced 
+2 Flame Danger H207 Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced 
+3 Flame Warning H207 Fire or pr ojection hazard; increased risk of explosion if desensitizing agent is reduced 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, open 
+flames and other ignition sources. No smoking. 
+P212 
+Avoid heating under confinement or reduction of 
+the desensitizing agent.  
+P230 
+Keep wetted with… 
+...Manufacturer/supplier or the competent authority 
+to specify appropriate material.  
+P233 
+Keep container tightly closed. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P370+P380+P375 
+In case of fire: Evacuate area. Fight fire 
+remotely due to the risk of explosion. 
+P401 
+Store in accordance with… 
+…Manufacturer/supplier or the competent 
+authority to specify local/regional/ 
+national/international regulations as 
+applicable. 
+P501 
+Dispose of contents/containers to… 
+…in accordance with 
+local/regional/national /international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P355>>>
+ 
+ 
+- 349 - 
+DESENSITIZED EXPLOSIVES 
+(CHAPTER 2.17) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+4 Flame Warning H208 Fire hazard; increas ed risk of explosion if desensitizing agent is reduced 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P210 
+Keep away from heat, hot surfaces, sparks, 
+open flames and other ignition sources. No 
+smoking. 
+P212 
+Avoid heating under confinement or 
+reduction of the desensitizing agent.  
+P230 
+Keep wetted with… 
+...Manufacturer/supplier or the competent 
+authority to specify appropriate material.  
+P233 
+Keep container tightly closed. 
+P280 
+Wear protective gloves/protective 
+clothing/eye protection/face 
+protection/hearing protection/... 
+Manufacturer/supplier or the competent 
+authority to specify the appropriate personal 
+protective equipment. 
+P371+P380+P375 
+In case of major fire and large quantities: Evacuate 
+area. Fight fire remotely due to the risk of 
+explosion. 
+P401 
+Store in accordance with… 
+…Manufacturer/supplier or the competent 
+authority to specify local/regional/ 
+national/international regulations as 
+applicable. 
+P501 
+Dispose of contents/containers to… 
+…in accordance with 
+local/regional/national /international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P356>>>
+ 
+ 
+- 350 - 
+ACUTE TOXICITY – ORAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+1 Skull and crossbones 
+ 
+Danger H300 Fatal if swallowed 
+2 Skull and crossbones Danger H300 Fatal if swallowed 
+3 Skull and crossbones Danger H301 Toxic if swallowed 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P264 
+Wash …thoroughly after handling. 
+… Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product. 
+P301 + P316 
+IF SWALLOWED: Get emergency medical help 
+immediately. 
+Competent Authority or manufacturer / supplier may 
+add, ‘Call’ followed by the appropriate emergency 
+telephone number, or the appropriate emergency medical 
+help provider, for example, a Poison Centre, Emergency 
+Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+– if immediate administration of antidote is required. 
+... Reference to supplemental first aid instruction. 
+P330 
+Rinse mouth. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P357>>>
+ 
+ 
+- 351 - 
+ACUTE TOXICITY – ORAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+4 Exclamation mark Warning H302 Harmful if swallowed 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P264 
+Wash … thoroughly after handling. 
+… Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product.  
+P301 + P317 
+IF SWALLOWED: Get medical help. 
+P330 
+Rinse mouth. 
+ P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P358>>>
+ 
+ 
+- 352 - 
+ACUTE TOXICITY – ORAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+5 No symbol Warning H303 May be harmful if swallowed 
+Precautionary statements 
+Prevention Response Storage Disposal 
+ P301+ P317 IF SWALLOWED: Get medical help. 
+ 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P359>>>
+ 
+ 
+- 353 - 
+ACUTE TOXICITY – DERMAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Skull and crossbones Danger H310 Fatal in contact with skin 
+2 Skull and crossbones Danger H310 Fatal in contact with skin 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P262 
+Do not get in eyes, on skin, or on clothing. 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product. 
+P280 
+Wear protective gloves/protective clothing. 
+Manufacturer/supplier or the competent authority 
+may further specify type of equipment where 
+appropriate. 
+P302 + P352 
+IF ON SKIN: Wash with plenty of water/... 
+…Manufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate, or may 
+recommend an alternative agent in exceptional cases 
+if water is clearly inappropriate. 
+P316 
+Get emergency medical help immediately. 
+Competent Authority or manufacturer / supplier may 
+add, ‘Call’ followed by the appropriate emergency 
+telephone number, or the appropriate emergency 
+medical help provider, for example, a Poison Centre, 
+Emergency Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+– if immediate measures such as specific cleansing 
+agent is advised. 
+... Reference to supplemental first aid instruction. 
+P361+ P364 
+Take off immediately all contaminated clothing 
+and wash it before reuse. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P360>>>
+ 
+ 
+- 354 - 
+ACUTE TOXICITY – DERMAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+3 Skull and crossbones Danger H311 Toxic in contact with skin 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P280 
+Wear protective gloves/protective clothing. 
+Manufacturer/supplier or the competent authority 
+may further specify type of equipment where 
+appropriate. 
+P302 + P352 
+IF ON SKIN: Wash with plenty of water/... 
+…Manufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate, or may 
+recommend an alternative agent in exceptional cases if 
+water is clearly inappropriate. 
+P316 
+Get emergency medical help immediately. 
+Competent Authority or manufacturer / supplier may 
+add, ‘Call’ followed by the appropriate emergency 
+telephone number, or the appropriate emergency 
+medical help provider, for example, a Poison Centre, 
+Emergency Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+– if immediate measures such as specific cleansing 
+agent is advised. 
+... Reference to supplemental first aid instruction. 
+P361 + P364 
+Take off immediately all contaminated clothing and 
+wash it before reuse. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P361>>>
+ 
+ 
+- 355 - 
+ACUTE TOXICITY – DERMAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+4 Exclamation mark Warning H312 Harmful in c ontact with skin 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P280 
+Wear protective gloves/protective clothing 
+Manufacturer/supplier or the competent authority 
+may further specify type of equipment where 
+appropriate. 
+P302 + P352 
+IF ON SKIN: Wash with plenty of water/... 
+…Manufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate, or may 
+recommend an alternative agent in exceptional cases 
+if water is clearly inappropriate. 
+P317 
+Get medical help.  
+P321 
+Specific treatment (see ... on this label) 
+–  if immediate measures such as specific cleansing 
+agent is advised. 
+... Reference to supplemental first aid instruction. 
+P362 + P364 
+Take off contaminated clothing and wash it before 
+reuse. 
+ P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P362>>>
+ 
+ 
+- 356 - 
+ACUTE TOXICITY – DERMAL 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+5 No symbol Warning H313 May be harmful in contact with skin 
+Precautionary statements 
+Prevention Response Storage Disposal 
+ P302 + P317 
+IF ON SKIN: Get medical help. 
+  
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P363>>>
+ 
+ 
+- 357 - 
+ACUTE TOXICITY – INHALATION 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Skull and crossbones Danger H330 Fatal if inhaled 
+2 Skull and crossbones Danger H330 Fatal if inhaled 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dust/fume/gas/mist/ vapours/spray. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P271 
+Use only outdoors or in a well-ventilated area. 
+P284 
+[In case of inadequate ventilation] wear 
+respiratory protection. 
+–  text in square brackets may be used if additional 
+information is provided with the chemical at the point 
+of use that explains what type of ventilation would be 
+adequate for safe use. 
+Manufacturer/supplier or the competent authority to 
+specify equipment. 
+P304 + P340 
+IF INHALED: Remove person to fresh air 
+and keep comfortable for breathing. 
+P316 
+Get emergency medical help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, 
+a Poison Centre, Emergency Centre or Doctor. 
+P320 
+Specific treatment is urgent (see ... on this 
+label) 
+– if immediate administration of antidote is 
+required. 
+... Reference to supplemental first aid 
+instruction. 
+P403 + P233 
+Store in a well-ventilated place. Keep 
+container tightly closed. 
+– if the chemical is volatile and may 
+generate a hazardous atmosphere. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P364>>>
+ 
+ 
+- 358 - 
+ACUTE TOXICITY – INHALATION 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+3 Skull and crossbones Da nger H331 Toxic if inhaled 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P261 
+Avoid breathing dust/fume/gas/mist/ 
+vapours/spray. 
+– may be omitted if P260 is given on the label 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P271 
+Use only outdoors or in a well-ventilated area. 
+P304 + P340 
+IF INHALED: Remove person to fresh air 
+and keep comfortable for breathing.  
+P316 
+Get emergency medical help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, 
+a Poison Centre, Emergency Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+– if immediate specific measures are required. 
+... Reference to supplemental first aid 
+instruction.  
+P403 + P233 
+Store in a well-ventilated place. Keep 
+container tightly closed. 
+– if the chemical is volatile and may 
+generate a hazardous atmosphere. 
+P405 
+Store locked up.  
+P501 
+Dispose of content/container to…  
+… in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P365>>>
+ 
+ 
+- 359 - 
+ACUTE TOXICITY – INHALATION 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+4 Exclamation mark Warning H332 Harmful if inhaled 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P261 
+Avoid breathing dust/fume/gas/mist/ 
+vapours/spray. 
+– may be omitted if P260 is given on the label 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P271 
+Use only outdoors or in a well-ventilated area. 
+P304 + P340 
+IF INHALED: Remove person to fresh air and 
+keep comfortable for breathing. 
+P317 
+Get medical help. 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P366>>>
+ 
+ 
+- 360 - 
+ACUTE TOXICITY – INHALATION 
+(CHAPTER 3.1) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+5 No symbol Warning H333 May be harmful if inhaled 
+Precautionary statements 
+Prevention Response Storage Disposal 
+ P304 + P317 
+IF INHALED:  
+Get medical help. 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P367>>>
+ 
+ 
+- 361 - 
+SKIN CORROSION/IRRITATION 
+(CHAPTER 3.2) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A to 1C Corrosion Danger H314 Causes severe skin burns and eye damage 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dusts or mists. 
+– if inhalable particles of dusts or mists may occur 
+during use. 
+P264 
+Wash …thoroughly after handling. 
+…Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection. 
+Manufacturer/supplier or the competent authority 
+may further specify type of equipment where 
+appropriate. 
+P301 + P330 + P331 
+IF SWALLOWED: Rinse mouth. Do NOT induce vomiting. 
+P302 + P361 + P354 
+IF ON SKIN: Take off immediately all contaminated clothing. 
+Immediately rinse with water for several minutes. 
+P363 
+Wash contaminated clothing before reuse. 
+P304 + P340 
+IF INHALED: Remove person to fresh air and keep 
+comfortable for breathing. 
+P316 
+Get emergency medical help immediately.  
+Competent Authority or manufacturer / supplier may add, ‘Call’ 
+followed by the appropriate emergency telephone number, or the 
+appropriate emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+... Reference to supplemental first aid instruction. 
+Manufacturer/supplier or the competent authority may specify a 
+cleansing agent if appropriate. 
+P305 + P354 + P338 
+IF IN EYES: Immediately rinse with water for several minutes. 
+Remove contact lenses, if present and easy to do. Continue 
+rinsing. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P368>>>
+ 
+ 
+- 362 - 
+SKIN CORROSION/IRRITATION 
+(CHAPTER 3.2) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2 Exclamation mark Warning H315 Causes skin irritation 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P264 
+Wash … thoroughly after handling. 
+… Manufacturer/supplier or the competent authority to 
+specify parts of the body to be washed after handling. 
+P280 
+Wear protective gloves. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+P302 + P352 
+IF ON SKIN: Wash with plenty water/… 
+…Manufacturer/supplier or the competent authority may 
+specify a cleansing agent if appropriate, or may recommend 
+an alternative agent in exceptional cases if water is clearly 
+inappropriate. 
+P321 
+Specific treatment (see ... on this label) 
+... Reference to supplemental first aid instruction. 
+Manufacturer/supplier or the competent authority may 
+specify a cleansing agent if appropriate. 
+P332 + P317 
+If skin irritation occurs: Get medical help. 
+ – may be omitted when P333+P317 appears on the label.  
+P362 + P364 
+Take off contaminated clothing and wash it before reuse. 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P369>>>
+ 
+ 
+- 363 - 
+SKIN CORROSION/IRRITATION 
+(CHAPTER 3.2) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+3 No symbol Warning H316 Causes mild skin irritation 
+Precautionary statements 
+Prevention Response Storage Disposal 
+ P332 + P317 
+If skin irritation occurs: Get medical help. 
+ – may be omitted when P333+P317 appears on the label. 
+  
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P370>>>
+ 
+ 
+- 364 - 
+EYE DAMAGE/IRRITATION 
+(CHAPTER 3.3) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Corrosion Danger H318 Causes serious eye damage 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P280 
+Wear eye protection/face protection. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+P305 + P354 + P338 
+IF IN EYES: Immediately rinse with water for 
+several minutes. Remove contact lenses, if 
+present and easy to do. Continue rinsing. 
+P317 
+Get medical help. 
+ 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P371>>>
+ 
+ 
+- 365 - 
+EYE DAMAGE/IRRITATION 
+(CHAPTER 3.3) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2/2A Exclamation mark Warning H319 Causes serious eye irritation 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P280 
+Wear eye protection/face protection. 
+Manufacturer/supplier or the competent authority may 
+further specify type of equipment where appropriate. 
+P305 + P351 + P338 
+IF IN EYES: Rinse cautiously with water for 
+several minutes. Remove contact lenses, if 
+present and easy to do. Continue rinsing. 
+P337 + P317 
+If eye irritation persists: Get medical help. 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P372>>>
+ 
+ 
+- 366 - 
+EYE DAMAGE/IRRITATION 
+(CHAPTER 3.3) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+2B No symbol Warning H320 Causes eye irritation 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority to 
+specify parts of the body to be washed after handling. 
+P305 + P351 + P338 
+IF IN EYES: Rinse cautiously with water for 
+several minutes. Remove contact lenses, if 
+present and easy to do. Continue rinsing. 
+P337 + P317 
+If eye irritation persists: Get medical help. 
+ 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P373>>>
+ 
+ 
+- 367 - 
+SENSITIZATION – RESPIRATORY 
+(CHAPTER 3.4) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A, 1B Health hazard Danger H334 May cause allergy or asthma symptoms or breathing d ifficulties if inhaled 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P261 
+Avoid breathing dust/fume/gas/mist/ 
+vapours/spray. 
+–  may be omitted if P260 is given on the label 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P284 
+[In case of inadequate ventilation] wear 
+respiratory protection. 
+–  text in square brackets may be used if additional 
+information is provided with the chemical at the point 
+of use that explains what type of ventilation would be 
+adequate for safe use. 
+Manufacturer/supplier or the competent authority to 
+specify equipment. 
+P304 + P340 
+IF INHALED: remove person to fresh air 
+and keep comfortable for breathing. 
+P342 + P316 
+If experiencing respiratory symptoms: Get 
+emergency medical help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, 
+a Poison Centre, Emergency Centre or Doctor. 
+ P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P374>>>
+ 
+ 
+- 368 - 
+SENSITIZATION – SKIN 
+(CHAPTER 3.4) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A, 1B Exclamation mark Warning H317 May cause an allergic skin reaction 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P261 
+Avoid breathing dust/fume/gas/mist/ 
+vapours/spray.  
+– may be omitted if P260 is given on the label 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P272 
+Contaminated work clothing should not be 
+allowed out of the workplace. 
+P280 
+Wear protective gloves. 
+Manufacturer/supplier or the competent authority 
+may further specify type of equipment where 
+appropriate. 
+P302 + P352 
+IF ON SKIN: Wash with plenty of water/… 
+…Manufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate, or may 
+recommend an alternative agent in exceptional cases 
+if water is clearly inappropriate. 
+P333 + P317 
+If skin irritation or rash occurs: Get medical help. 
+P321 
+Specific treatment (see ... on this label) 
+... Reference to supplemental first aid instruction. 
+Manufacturer/supplier or the competent authority 
+may specify a cleansing agent if appropriate. 
+P362 + P364 
+Take off contaminated clothing and wash it before 
+reuse. 
+ P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P375>>>
+ 
+ 
+- 369 - 
+ 
+GERM CELL MUTAGENICITY 
+(CHAPTER 3.5) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A, 1B  Health hazard  Danger H340 May cause gen etic defects <...> 
+2 Health hazard Warning H341 Su spected of causing genetic defects <...> 
+   <...>    (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety instructions 
+before use. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/...  
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P318 
+IF exposed or concerned, get medical 
+advice. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P376>>>
+ 
+ 
+- 370 - 
+ 
+CARCINOGENICITY 
+(CHAPTER 3.6) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A, 1B  Health hazard  Danger H350 May cau se cancer <...> 
+2 Health hazard Warning H351 Su spected of causing cancer <...> 
+   <...> (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety instructions 
+before use. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/... 
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P318 
+IF exposed or concerned, get medical advice. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P377>>>
+ 
+ 
+- 371 - 
+ 
+REPRODUCTIVE TOXICITY 
+(CHAPTER 3.7) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1, 1A, 1B  Health hazard  Danger H360 May damage fertility or the unborn child <...> <<...>> 
+2 Health hazard Warning H361 Suspected of damaging fert ility or the unborn child <...> <<...>> 
+   <...>    (state specific effect if known) 
+   <<...>>  (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety instructions 
+before use. 
+P280 
+Wear protective gloves/protective clothing/eye 
+protection/face protection/hearing protection/...  
+Manufacturer/supplier or the competent authority to 
+specify the appropriate personal protective 
+equipment. 
+P318 
+IF exposed or concerned, get medical advice. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, 
+container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P378>>>
+ 
+ 
+- 372 - 
+ 
+REPRODUCTIVE TOXICITY 
+(CHAPTER 3.7) 
+(effects on or via lactation) 
+ 
+Hazard category Symbol Sig nal word Hazard statement 
+(additional) No symbol No signal word H362 May cause harm to breast-fed children 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P203 
+Obtain, read and follow all safety instructions before 
+use. 
+P260 
+Do not breathe dusts or mists. 
+– if inhalable particles of dusts or mists may occur 
+during use.  
+P263 
+Avoid contact during pregnancy and while nursing. 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority to 
+specify parts of the body to be washed after handling. 
+P270 
+Do not eat, drink or smoke when using this product. 
+P318 
+IF exposed or concerned, get medical advice. 
+  
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P379>>>
+ 
+ 
+- 373 - 
+ 
+SPECIFIC TARGET ORGAN TOXICITY (SINGLE EXPOSURE) 
+(CHAPTER 3.8) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1  Health hazard  Danger H370 Causes damage to  organs <...> <<...>> 
+   <...>    (or state all organs affected if known) 
+   <<...>>  (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dust/fume/gas/mist/ vapours/spray. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P264 
+Wash …thoroughly after handling. 
+… Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product. 
+P308 + P316 
+IF exposed or concerned: Get emergency 
+medical help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+P321 
+Specific treatment (see ... on this label) 
+– if immediate measures are required. 
+... Reference to supplemental first aid instruction. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P380>>>
+ 
+ 
+- 374 - 
+ 
+SPECIFIC TARGET ORGAN TOXICITY (Single exposure) 
+(CHAPTER 3.8) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2 Health hazard  Warning H371 May cause damage to organs <...> <<...>> 
+   <...>    (or state all organs affected, if known) 
+   <<...>>  (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dust/fume/gas/mist/ vapours/spray. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority 
+to specify parts of the body to be washed after 
+handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product. 
+P308 + P316 
+IF exposed or concerned: Get emergency 
+medical help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, 
+a Poison Centre, Emergency Centre or Doctor. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P381>>>
+ 
+ 
+- 375 - 
+ 
+SPECIFIC TARGET ORGAN TOXICITY (SINGLE EXPOSURE) 
+(CHAPTER 3.8) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+3 Exclamation mark Warning H335 May cause respiratory irritation 
+   H336 May cause drowsiness or dizziness 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P261 
+Avoid breathing dust/fume/gas/mist/ 
+vapours/spray. 
+– may be omitted if P260 is given on the label. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P271 
+Use only outdoors or in a well-ventilated area. 
+P304 + P340 
+IF INHALED: Remove person to fresh air 
+and keep comfortable for breathing. 
+P319 
+Get medical help if you feel unwell. 
+ 
+P403 + P233 
+Store in a well-ventilated place. Keep 
+container tightly closed. 
+– if the chemical is volatile and may 
+generate a hazardous atmosphere. 
+P405 
+Store locked up.  
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P382>>>
+ 
+ 
+- 376 - 
+ 
+SPECIFIC TARGET ORGAN TOXICITY (REPEATED EXPOSURE) 
+(CHAPTER 3.9) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Health hazard  Danger H372 Causes damage to organs <...> through prolonged or repeated exposure <<...>> 
+   <...>  (state all organs affected, if known) 
+   <<...>> (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dust/fume/gas/mist/ vapours/spray. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P264 
+Wash … thoroughly after handling. 
+…Manufacturer/supplier or the competent authority to 
+specify parts of the body to be washed after handling. 
+P270 
+Do not eat, drink or smoke when using this 
+product. 
+P319 
+Get medical help if you feel unwell. 
+ P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P383>>>
+ 
+ 
+- 377 - 
+ 
+SPECIFIC TARGET ORGAN TOXICITY (REPEATED EXPOSURE) 
+(CHAPTER 3.9) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+2 Health hazard  Warning H373   May cause damage to organs <...> through prolonged or repeated exposure <<...>> 
+   <...> (state all organs affected, if known) 
+   <<...>> (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard) 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P260 
+Do not breathe dust/fume/gas/mist/vapours/spray. 
+Manufacturer/supplier or the competent authority to 
+specify applicable conditions. 
+P319 
+Get medical help if you feel unwell. 
+ P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container 
+or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P384>>>
+ 
+ 
+- 378 - 
+ 
+ASPIRATION HAZARD 
+(CHAPTER 3.10) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Health hazard Danger H304 May be fatal if swallowed and enters airways 
+2 Health hazard Warning H305 May be harmful if swallowed and enters airways 
+Precautionary statements 
+Prevention Response Storage Disposal 
+ P301 + P316 
+IF SWALLOWED: Get emergency medical 
+help immediately. 
+Competent Authority or manufacturer / supplier 
+may add, ‘Call’ followed by the appropriate 
+emergency telephone number, or the appropriate 
+emergency medical help provider, for example, a 
+Poison Centre, Emergency Centre or Doctor. 
+P331 
+Do NOT induce vomiting. 
+P405 
+Store locked up. 
+P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent 
+authority to specify whether disposal 
+requirements apply to contents, container or 
+both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P385>>>
+ 
+ 
+- 379 - 
+ 
+HAZARDOUS TO THE AQUATIC ENVIRONMENT – SHORT-TERM (ACUTE) HAZARD 
+(CHAPTER 4.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Environment Warning H400 Very toxic to aquatic life 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P273 
+Avoid release to the environment. 
+– if this is not the intended use. 
+P391 
+Collect spillage. 
+ P501 
+Dispose of contents/container to...  
+... in accordance with 
+local/regional/national/international regulations (to 
+be specified). 
+Manufacturer/supplier or the competent authority to 
+specify whether disposal requirements apply to 
+contents, container or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P386>>>
+ 
+ 
+- 380 - 
+ 
+HAZARDOUS TO THE AQUATIC ENVIRONMENT – SHORT-TERM (ACUTE) HAZARD 
+(CHAPTER 4.1) 
+ 
+Hazard category Symbol Signal word Hazard statement 
+2 No symbol No signal word H401 Toxic to aquatic life 
+3 No symbol No signal word H402 Harmful to aquatic life 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P273 
+Avoid release to the environment. 
+– if this is not the intended use. 
+  P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international regulations (to 
+be specified). 
+Manufacturer/supplier or the competent authority 
+to specify whether disposal requirements apply to 
+contents, container or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P387>>>
+ 
+ 
+- 381 - 
+ 
+HAZARDOUS TO THE AQUATIC ENVIRONMENT – LONG-TERM (CHRONIC) HAZARD 
+(CHAPTER 4.1) 
+ 
+Hazard category Symbol 
+ 
+Signal word Hazard statement 
+1 Environment  Warning H410 Very toxic to aquatic  life with long lasting effects 
+2 Environment No signal word H411 Toxic to aquatic life with long lasting effects 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P273 
+Avoid release to the environment. 
+– if this is not the intended use. 
+P391 
+Collect spillage. 
+ P501 
+Dispose of contents/container to... 
+... in accordance with 
+local/regional/national/international regulations (to 
+be specified). 
+Manufacturer/supplier or the competent authority to 
+specify whether disposal requirements apply to 
+contents, container or both. 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P388>>>
+ 
+ 
+- 382 - 
+ 
+HAZARDOUS TO THE AQUATIC ENVIRONMENT – LONG-TERM (CHRONIC) HAZARD 
+(CHAPTER 4.1) 
+ 
+Hazard category Symbol Signal word Hazard statement 
+3 No symbol No signal word H412 Harmful to aquatic life with long lasting effects 
+4 No symbol No signal word H413 May cause long lasting harm ful effects to aquatic life 
+Precautionary statements 
+Prevention Response Storage Disposal 
+P273 
+Avoid release to the environment. 
+– if this is not the intended use. 
+  P501 
+Dispose of contents/container to... 
+... in accordance with local/regional/national/international 
+regulations (to be specified). 
+Manufacturer/supplier or the competent authority to specify 
+whether disposal requirements apply to contents, container 
+or both. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P389>>>
+ 
+ 
+- 383 - 
+ 
+HAZARDOUS TO THE OZONE LAYER 
+(CHAPTER 4.2) 
+ 
+Hazard category Symbol  Signal word Hazard statement 
+1 Exclamation mark Warning H420 Harms public health and the environment by destroy ing ozone in the upper atmosphere 
+Precautionary statements 
+Prevention Response Storage Disposal 
+   P502 
+Refer to manufacturer or supplier for 
+information on recovery or recycling 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P390>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P391>>>
+ 
+- 385 - 
+ANNEX 3 
+Section 4 
+CODIFICATION OF HAZARD PICTOGRAMS 
+A3.4.1  Introduction 
+A3.4.1.1  Pictogram means a graphical composition th at may include a symbol plus ot her graphic elements, 
+such as a border, background pattern or colour that is intended to convey specific information.  
+A3.4.1.2  This section contains the recommended code assigned t o each of the pictograms prescribed by the 
+GHS for sectors other than transport.  
+A3.4.1.3  The pictogram code is intended to be used for referen ces purposes. It is not part of the pictogram and 
+should not appear on labels or in section 2 of the safety data sheet. 
+A3.4.2  Codificati on of pictograms 
+A3.4.2.1 GHS pictograms for sectors other than transport are assigned a unique alphanumerical code as follows: 
+(a) the letters “GHS”; and 
+(b) a sequential number “01”, “02”, “03” etc. assigned in accor dance with Table A3.4.1 below. 
+Table A3.4.1 
+Code Hazard pictogram Symbol 
+GHS01 
+ 
+Exploding bomb 
+GHS02 
+ 
+Flame 
+GHS03 
+ 
+Flame over circle 
+GHS04 
+ 
+Gas cylinder 
+GHS05 
+ 
+Corrosion 
+GHS06 
+ 
+Skull and crossbones 
+GHS07 
+ 
+Exclamation mark 
+GHS08 
+ 
+Health hazard 
+GHS09 
+ 
+Environment 
+Copyright@United Nations, 2019. All rights reserved
+<<<P392>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P393>>>
+ 
+- 387 - 
+ 
+ANNEX 3 
+Section 5 
+EXAMPLES OF PRECAUTIONARY PICTOGRAMS 
+A3.5.1 Precautionary pictograms  
+From European Union (Council Directive 92/58/EEC of 24 June 1992) 
+ 
+A3.5.2  Precautionary pictograms “Keep out of reach of children ”  
+ The following examples convey the meaning of precautionary sta tement P102 "Keep out of reach of 
+children" and may be used to convey information in more than on e way in accordance with sections 1.4.4.1 (a) and 
+A3.2.1.10. 
+A3.5.2.1  International Association for Soaps, Detergents and Maintenance Products (AISE) precautionary 
+pictogram “Keep out of reach of children” 
+ The pictogram was developed by AISE and has been in use since 2004 in Europe and other 
+jurisdictions for household care products. 
+ Comprehensibility tests were carried out on the AISE Precautio nary pictogram "Keep out of reach of 
+children". The studies conducted in several countries in accordance with Annex 6 of the GHS demonstrated that this 
+icon was adequately understood by 88.6% of the respondents, and  t h a t  c r i t i c a l  c o n f u s i o n  a b o u t  t h e  i c o n  w a s  o n l y  
+sporadic (<1%).  
+ 
+A3.5.2.2  Japan Soap and Detergent Association (JSDA) precautionary pictogram “Keep out of reach of 
+children” 
+ The pictogram was developed by JSDA for voluntarily use on the  label/packaging of consumer 
+detergents products in Japan. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P394>>>
+ 
+- 388 - 
+ The JSDA safe use icon was tested in accordance with the Japan ese standard JIS S 0102: "Testing 
+procedure for graphical warning symbols for consumers". The ico n passed the JIS S 0102 success criteria 
+(comprehension >85%) with 96% correct understanding and only 1.7% of critical confusion. 
+ 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P395>>>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEX 4 
+ 
+GUIDANCE ON THE PREPARATION 
+OF SAFETY DATA SHEETS (SDS) 
+ 
+Copyright@United Nations, 2019. All rights reserved
+<<<P396>>>
+Copyright@United Nations, 2019. All rights reserved
+<<<P397>>>
+ 
+- 391 - 
+ANNEX 4 
+GUIDANCE ON THE PREPARATION OF  
+SAFETY DATA SHEETS (SDS) 
+A4.1 Introduction 
+A4.1.1 This annex provides guidance on the preparation of an SD S under the requirements of the Globally 
+Harmonized System of Classification and Labelling of Chemicals (GH S) . S DS ’s a re a n im porta nt ele m ent of  ha zar d 
+communication in the GHS, as explained in Chapter 1.5. Use of t his guidance document should support compliance 
+with competent authority (CA) requirements and should allow the SDS to be prepared in accordance with the GHS.  
+A4.1.2 The use of this guidance document is dependent on import ing countries requirements for SDS. It is 
+hoped that the application of the GHS worldwide will eventually lead to a fully harmonized situation.  
+A4.1.3 Unless otherwise stated, all chapters, sections and tabl es referred to in this annex can be found in the 
+main text of the GHS. 
+A4.2 General guidance for compiling an SDS 
+A4.2.1 Scope and application 
+ Safety Data Sheets (SDS) shou ld be produced for all substances  and mixtures which meet the 
+harmonized criteria for physical, health or environmental hazar ds under the GHS and for all mixtures which contain 
+ingredients that meet the criteria for carcinogenic, toxic to r eproduction or target organ toxicity in concentrations 
+exceeding the cut-off limits for SDS specified by the criteria for mixtures (see Table 1.5.1 in Chapter 1.5). The 
+competent authority (CA) may also require SDS for mixtures not meeting the criteria for classification as hazardous but 
+which contain hazardous ingredie nts in certain concentrations ( see Chapter 3.2). The CA may also require SDS for 
+substances or mixtures that meet the criteria for classification as hazardous for non-GHS cla sses/end-points. An SDS is 
+a well-accepted and effective method for the provision of infor mation, and may be used to convey information for 
+substances or mixtures that do not meet or are not included in the GHS classification criteria. 
+A4.2.2 General guidance 
+A4.2.2.1 The writer of the SDS needs to keep in mind that an SD S must inform its audience of the hazards of a 
+substance or a mixture and provide information on the safe storage, handling and disposal of the substance or a mixture. 
+An SDS contains information on th e potential health effects of exposure and how to work safely with the substance or 
+mixture. It also contains hazard information derived from physi cochemical properties or env ironmental effects, on the 
+use, storage, handling and emergency response measures related to that substance or mixtu re. The purpose of this 
+guidance is to ensure consistency  and accuracy in the content o f each of the mandatory headings required under GHS, 
+so that the resulting safety dat a sheets will enable users to take the necessary measures relating to protection of health 
+and safety at the workplace, and the protection of the environment. The information in the SDS shall be written in a 
+clear and concise manner. The SDS shall be prepared by a compet ent person who shall take into account the specific 
+needs of the user audience, as far as it is known. Persons plac ing substances and mixtures on the market shall ensure 
+that refresher courses and training on the preparation of SDS be regularly attended by the competent persons.  
+A4.2.2.2 When writing the SDS, information should be presented in a consistent and co mplete form, with the 
+workplace audience firmly in mind. However, it should be consid ered that all or part of the SDS can be used to inform 
+workers, employers, health and safety professionals, emergency personnel, relevant government agencies, as well as 
+members of the community. 
+A4.2.2.3 Language used in the SDS should be simple, clear and p recise, avoiding jargon, acronyms and 
+abbreviations. Vague and misleading expressions should not be u sed. Phrases such as “may be dangerous”, “no health 
+effects”, “safe under most cond itions of use”, or “harmless” ar e also not recommended. It may be that information on 
+certain properties is of no significance or that it is technica lly impossible to provide; if so,  the reasons for this must be 
+clearly stated under each headin g. If it is stated that a parti cular hazard does not exist, the safety data sheet should 
+clearly differentiate between cases where no information is ava ilable to the classifier, and cases where negative test 
+results are available. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P398>>>
+ 
+- 392 - 
+A4.2.2.4 The date of issue of the SDS should be stated and be very apparent. The date of issue is the date the 
+SDS version was made public. This  generally occurs shortly afte r the SDS authoring and publishing process is 
+completed. Revised SDS’s should clearly state the date of issue  as well as a version number, revision number, 
+supersedes date or some other indication of what version is replaced. 
+A4.2.3 SDS format 
+A4.2.3.1 The information in the SDS should be presented using t he following 16 headings in the order given 
+below (see also 1.5.3.2.1): 
+1. Identification; 
+2. Hazard identification; 
+3. Composition/information on ingredients; 
+4. First-aid measures; 
+5. Fire-fighting measures; 
+6. Accidental release measures; 
+7. Handling and storage; 
+8. Exposure controls/personal protection; 
+9. Physical and chemical properties; 
+10. Stability and reactivity; 
+11. Toxicological information; 
+12. Ecological information; 
+13. Disposal considerations; 
+14. Transport information; 
+15. Regulatory information; 
+16. Other information 
+A4.2.3.2 An SDS is not a fixed length document. The length of t he SDS should be commensurate with the 
+hazard of the material and the information available. 
+A4.2.3.3 All pages of an SDS should be numbered and some indica tion of the end of the SDS should be given 
+(for example: “page 1 of 3”). Alternatively, number each page a nd indicate whether there is a page following (e.g. 
+“Continued on next page” or “End of SDS”). 
+A4.2.4 SDS content 
+A4.2.4.1 General information on SDS content can be found in 1.5 .3.3. More practical information is given 
+below. 
+A4.2.4.2 The minimum informati on outlined in section A4.3 of this annex should be included on the SDS, 
+where applicable and available 1, under the relevant headings. When information is not available  or lacking this should 
+be clearly stated. The SDS should not contain any blanks. 
+A4.2.4.3 In addition, the SDS s hould contain a brief summary/co nclusion of the data g iven, making it easy 
+even for non-experts in the field to identify all the hazards for the hazardous substance/mixture. 
+A4.2.4.4 Use of abbreviations is not recommended because they m ay lead to confusion or decreased 
+understanding. 
+A4.2.5 Other information requirements 
+A4.2.5.1 There are information requirements for the preparation  of an SDS. The minimum information 
+requirements are outlined in A4.3. 
+A4.2.5.2 In addition to the minimum information requirements (s ee A4.2.4.2), the SDS may also contain 
+“additional information”. Where a material has additional relevant and available information about its nature and/or use, 
+that information should be included in the SDS (see A4.3.16 for further advice on additional information requirements). 
+                                                      
+1  Where “applicable” means where the information is applic able to the specific product covered by the SDS. Where 
+“available” means where the information is available to the supplier or other entity that is preparing the SDS. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P399>>>
+ 
+- 393 - 
+A4.2.6 Units 
+ Numbers and quantities should be expressed in units appropriat e to the region into which the product 
+is being supplied. In general, the International System of Units (SI) should be used. 
+A4.3 Information requirements for  the preparation of the SDS 
+ This section describes the GHS information requirements for SD S’s. Additional information may be 
+required by competent authorities. 
+A4.3.1 SECTION 1: Identification 
+ Identify the substance or mixture and provide the name of the supplier, recommended uses and the 
+contact detail information of the supplier including an emergency contact in this section. 
+A4.3.1.1 GHS Product identifier 
+ The identity of the substance or  mixture (GHS pr oduct identifier) should be exactly as found on the 
+label. If one generic SDS is used to cover several minor variants of a substance or mixture, all names and variants 
+should be listed on the SDS or the SDS should clearly delineate the range of substances included. 
+A4.3.1.2 Other means of identification 
+ In addition, or as an alternativ e, to the GHS pr oduct identifi er, the substance or mixture may be 
+identified by alternative names, numbers, company product codes , or other unique identifiers. Provide other names or 
+synonyms by which the substance or mixture is labelled or commonly known, if applicable.  
+A4.3.1.3 Recommended use of the chemical and restrictions on use 
+ Provide the recommended or inten ded use of the substance or mixture, including a brief description of 
+what it actually does, e.g. flame retardant, anti-oxidant, etc. Restrictions on use should, as far as possible, be stated 
+including non-statutory recommendations by the supplier. 
+A4.3.1.4 Supplier’s details 
+ The name, full address and phone number(s) of the supplier sho uld be included on the SDS. 
+A4.3.1.5 Emergency phone number 
+ References to emergency informa tion services should be included in all SDS. If any restrictions apply, 
+such as hours of operation (e.g. Monday - Friday, 8:00 a.m. - 6:00 p.m., or 24 hours) or limits on specific types of 
+information (e.g., medical emergencies, or transportation emergencies), this should be clearly stated. 
+A4.3.2 SECTION 2: Hazard identification 
+ This section describes the hazards of the substance or mixture  and the appropriate warning 
+information (signal word, hazard statement(s) and precautionary  statement(s)) associated with those hazards. The 
+section should include a brief summary/conclusion of the data given as described in A4.2.4.3. 
+A4.3.2.1 Classification of the substance or mixture 
+A4.3.2.1.1 This sub-section in dicates the hazard classification of the substance or mixture. 
+A4.3.2.1.2 If the substance or m ixture is classified in accorda nce with Parts 2, 3 and/or  4 of the GHS, generally 
+the classification is communicat ed by providing the appropriate  hazard class and category/subcategory to indicate the 
+hazard (for example, flammable li quid Category 1 and skin corro sive, Category 1A). However, when classification is 
+differentiated within a hazard  class and results in unique hazard statements, then the classification should also reflect 
+that differentiation.  For exampl e, the route of exposure diffe rentiates the acute toxicity c lassification as follows: acute 
+oral toxicity Category 1, acute dermal toxicity Category 1 and acute inhalation toxicity Categ ory 1.  If a substance or 
+mixture is classified into more than one category in a hazard class that is differentiated, then all classifications should be 
+communicated. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P400>>>
+ 
+- 394 - 
+A4.3.2.2 GHS label elements, including precautionary statements 
+A4.3.2.2.1 Based on the classifi cation, provide the appropriate label elements: signal word(s), hazard statement(s) 
+and precautionary statement(s).  
+A4.3.2.2.2 Pictograms (or hazard symbols) may be provided as a graphical reproduction of the symbols in black 
+and white or the name of the symbol, e.g. “flame”, “skull and crossbones”. 
+A4.3.2.3 Other hazards which do not result in classification 
+ Provide information on other hazards which do not result in cl assification but may contribute to the 
+overall hazards of the material, f or example, formation of air contaminants during hardening or processing, dust 
+explosion hazards, suffocation, f reezing or environmental effec ts such as hazards to soil-dwelling organisms. To 
+communicate combustible dust hazards, and thus a potential risk  of dust explosions under the approach described in 
+Annex 11 in a st andardized manner, competent authorities may allow the use of the phrases identified in A11.2.7.3 on 
+labels, SDSs and/or in operating instructions or may leave the choice to the manufacturer or supplier. 
+A4.3.3 SECTION 3: Composition/information on ingredients 
+ Identify the ingredient(s) of the product in this section. Thi s includes identif ying impurities and 
+stabilizing additives which are themselves classified and which  contribute to the classification of the substance. This 
+section may also be used to provide information on complex substances.  
+NOTE:  For information on ingredients, the competent authority rules for Confidential Business Information 
+(CBI) take priority over the rules for product identification.  When applicable, indicate that confidential information 
+about the composition was omitted. 
+A4.3.3.1 Substances 
+A4.3.3.1.1 Chemical id entity of the substance 
+ The identity of a substance is p rovided by its common chemical  name. The chemical name can be 
+identical to the GHS product identifier. 
+NOTE: The “common chemical name” may, for example, be the CAS name or IUPAC name, as applicable. 
+A4.3.3.1.2 Common name(s),  synonym(s) of the substance 
+ Common names and synonyms should be provided where appropriate . 
+A4.3.3.1.3 CAS number and other unique identifiers for the subs tance 
+ The Chemical Abstract Service (CAS) registry number provides a  unique chemical identification and 
+should be provided when availabl e. Other unique identifiers spe cific to a country or region, such as the European 
+Community (EC) number could be added.  
+A4.3.3.1.4 Impurities and stabiliz ing additives which are thems elves classified and which contribute to the 
+classification of the substance 
+ Identify any impurities and/or stabilizing additives, which are themselves classified and which 
+contribute to the classification of the substance. 
+A4.3.3.2 Mixtures 
+A4.3.3.2.1 For a mixtu re, provide the chemical identity, identification number (within the meaning of A4.3.3.1.3) 
+and concentration or concentration ranges of all hazardous ingr edients, which are hazardous to health or the 
+environment within the meaning of the GHS, and are present above their cut-off levels. Manufacturers or suppliers may 
+choose to list all ingredients, including non-hazardous ingredients. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P401>>>
+ 
+- 395 - 
+A4.3.3.2.2 The concentr ations of the ingredients of a mixture should be described as: 
+(a) exact percentages in descendi ng order by mass or volume; or 
+(b) ranges of percentages in descending order by mass or volume  if such ranges are acceptable to 
+the appropriate competent national authority. 
+A4.3.3.2.3 When using a proportion range, the health and enviro nmental hazard effects should describe the 
+effects of the highest concentra tion of each ingredient, provid ed that the effects of the mixture as a whole are not 
+available. 
+NOTE:  The “proportion range” refers to the concentration or percentage range of the ingredient in the 
+mixture. 
+A4.3.4 SECTION 4: First-aid measures 
+ This section describes the initial care that can be given by a n untrained responder without the use of 
+sophisticated equipment and with out a wide selection of medicat ions available. If medical attention is required, the 
+instructions should state this, including its urgency. It may be useful to provide information on the immediate effects, by 
+route of exposure, and indicate the immediate treatment, follow ed by possible delayed eff ects with specific medical 
+surveillance required. 
+A4.3.4.1 Description of necessary first-aid measures 
+A4.3.4.1.1 Provide first-aid instructions by relevant routes of  exposure. Use sub-headings to indicate the 
+procedure for each route (e.g. inhalation, skin, eye and ingestion). Describe expected immediate and delayed symptoms. 
+A4.3.4.1.2 P rovide advice whether: 
+(a) immediate medical attention is required and if delayed effects can be expected after exposure; 
+(b) movement of the exposed individual from the area to fresh a ir is recommended; 
+(c) removal and handling of clothing and shoes from the individ ual is recommended; and 
+(d) personal protective equipment (PPE) for first-aid responder s is recommended. 
+A4.3.4.2 Most important symptoms/effects, acute and delayed 
+ Provide information on the most important symptoms/effects, acute and delayed, from exposure. 
+A4.3.4.3 Indication of immediate medical attention and special treatment needed, if necessary 
+ Where appropriate, provide inf ormation on clinical testing and medical monitoring for delayed effects, 
+specific details on antidotes (where they are known) and contraindications.  
+A4.3.5 SECTION 5: Fire-fighting measures 
+ This section covers the require ments for fighting a fire cause d by the substance or mixture, or arising 
+in its vicinity. 
+A4.3.5.1 Suitable extinguishing media 
+ Provide information on the appropriate extinguishing media. In  addition, indicate whether any 
+extinguishing media are inappro priate for a particular situatio n involving the substance or mixture (e.g. avoid high 
+pressure media which could cause the formation of a potentially explosible dust-air mixture). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P402>>>
+ 
+- 396 - 
+A4.3.5.2 Specific hazards arising from the chemical 
+ Provide advice on specific hazards that may arise from the che mical, such as hazardous combustion 
+products that form when the substance or mixture burns. For example: 
+(a) “may produce toxic fumes of carbon monoxide if burning”; or  
+(b) “produces oxides of sulphur and nitrogen on combustion”. 
+A4.3.5.3 Special protective actions for fire-fighters 
+A4.3.5.3.1 Provide advice on any protective actions to be taken  during fire fighting. For example, “keep 
+containers cool with water spray”. 
+A4.3.6 SECTION 6: Accidental release measures 
+ This section recommends the app ropriate response to spills, le aks, or releases in order to prevent or 
+minimize the adverse effects on persons, property and the envir onment in this section. Dis tinguish between responses 
+for large and small spills where the spill volume has a significant impact on the hazard. The procedures for containment 
+and recovery may indicate that different practices are required.  
+A4.3.6.1 Personal precautions, protective equipment and emergency procedures 
+A4.3.6.1.1 For non-e mergency personnel 
+ Provide advice related to accide ntal spills and release of the substance or mixture such as: 
+(a) the wearing of suitable protective equipment (including per sonal protective equipment, see 
+Section 8 of the SDS) to prevent any contamination of skin, eyes and personal clothing; 
+(b) removal of ignition sources a nd provision of sufficient ventilation; and 
+(c) emergency procedures such as the necessity to evacuate the danger area or to consult an expert.  
+A4.3.6.1.2 For emergency responders 
+ Provide advice related to suitable fabric for personal protect ive clothing (e.g.: “appropriate: Butylene; 
+not appropriate: PVC).  
+A4.3.6.2 Environmental precautions 
+ P r o v i d e  a d v i c e  o n  a n y  e n v i r o n m e n t a l  p r e c a u t i o n s  r e l a t e d  t o  a c cidental spills and release of the 
+substance or mixture, such as keeping away from drains, surface and ground water. 
+A4.3.6.3 Methods and materials for containment and cleaning up 
+A4.3.6.3.1 Provide appropriate advice on how to contain and cle an up a spill. Appropriate containment 
+techniques may include: 
+(a) bunding 2, covering of drains; and 
+(b) capping procedures 3. 
+                                                      
+2  A bund is a provision of liquid collection facilities which, in the event of any leak or spillage from tanks or pipe 
+work, will capture well in excess of the volume of liquids held, e.g. an embankment. Bunded areas should drain to a 
+capture tank which should have facilities for water/oil separation. 
+3  i.e. providing a cover or protecti on (e.g. to prevent damage or spillage). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P403>>>
+ 
+- 397 - 
+A4.3.6.3.2 Appropriate clean  up procedures may include: 
+(a) neutralization techniques; 
+(b) decontamination techniques; 
+(c) adsorbent materials; 
+(d) cleaning techniques; 
+(e) vacuuming techniques; and 
+(f) equipment required for containment/clean up (include the us e of non-sparking tools and 
+equipment where applicable). 
+A4.3.6.3.3 Provi de any other issues relating to spills and releases. For example, including advice on inappropriate 
+containment or clean up techniques.  
+A4.3.7 SECTION 7: Handling and storage 
+ This section provides guidance on safe handling practices that  minimize the potential hazards to 
+people, property and the environment from the substance or mixt ure. Emphasize precautions that are appropriate to the 
+intended use and to the unique properties of the substance or mixture. 
+A4.3.7.1 Precautions for safe handling 
+A4.3.7.1.1 Provi de advice that: 
+(a) allows safe handling of the substance or mixture;  
+(b) prevents handling of incompa tible substances or mixtures;  
+(c) draws attention to operatio ns and conditions which create n ew risks by altering the properties 
+of the substance or mixture, and to appropriate countermeasures; and 
+(d) minimizes the release of the  substance or mixture to the environment. 
+A4.3.7.1.2 It is good practice to provide advice on general hygiene. For example: 
+(a) “eating, drinking and smoking in work areas is prohibited”;  
+(b) “wash hands after use”; and 
+(c) “remove contaminated clothing  and protective equipment before entering eating areas”. 
+A4.3.7.2 Conditions for safe storage, including any incompatibilities 
+ Ensure that the advice provided is consistent with the physical and chemical properties in Section 9 
+(Physical and chemical properties) of the SDS. If relevant, provide advice on specific storage requirements including: 
+(a) How to avoid: 
+(i) explosive atmospheres; 
+(ii) corrosive conditions; 
+(iii) flammability hazards; 
+(iv) incompatible substances or mixtures; 
+Copyright@United Nations, 2019. All rights reserved
+<<<P404>>>
+ 
+- 398 - 
+(v) evaporative conditions; and 
+(vi) potential ignitio n sources (including electrical equipment). 
+(b) How to control the effects of: 
+(i) weather conditions; 
+(ii) ambient pressure; 
+(iii) temperature; 
+(iv) sunlight; 
+(v) humidity; and 
+(vi) vibration. 
+(c) How to maintain the integrity  of the substance or mixture by the use of: 
+(i) stabilizers; and 
+(ii) anti- oxidants. 
+(d) Other advice including: 
+(i) ventilation requirements; 
+(ii) specific designs for  storage rooms/vessels; 
+(iii) quantity limits under storage conditions (if relevant); and 
+(iv) packaging compatibilities. 
+A4.3.8 SECTION 8:  Exposure controls/personal protection 
+ Within this guidance the term “occupational exposure limit(s)”  refers to limits in the air of the 
+workplace or biological limit val ues. In addition, for the purp oses of this document “exposure control” means the full 
+range of specific protection and prevention measures to be take n during use in order to minimize worker and 
+environmental exposure. Engineering control measures that are n eeded to minimize exposure to, and risks associated 
+with the hazards of, the substance or mixture should be included in this section.  
+A4.3.8.1 Control parameters 
+A4.3.8.1.1 Where available, list the occupational exposure limits (limits in the air of the workplace or biological 
+limit values), including notations, for a substance and for each of the ingredients of a mixture. If air contaminants are 
+formed when using the substance or mixture as intended available occupational exposure limits for these should also be 
+listed. If an occupational exposure limit exists for the country or region in which the SDS is being supplied, this should 
+be listed. The source of the occupational exposure limit should  be stated on the SDS. When listing occupational 
+exposure limits, use the chemi cal identity as specified in sect ion 3 (Composition/Information on ingredients) of the 
+SDS.  
+A4.3.8.1.2 Where available, lis t the biological limit values, i ncluding notations, for a substance and for each of 
+the ingredients of a mixture. Where possible, the biological limit value should be relevant to the countries or regions in 
+which the SDS is being supplied. The source of the biological l imit value should be stated on the SDS. When listing 
+biological limit values, use the chemical identity as specified in section 3 of the SDS. 
+A4.3.8.1.3 Where a control banding approach is recommended for providing protection in relation to specific 
+uses then sufficient detail should be given to enable effective management of the risk. The context and limitations of the 
+specific control banding recommendation should be made clear. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P405>>>
+ 
+- 399 - 
+A4.3.8.2 Appropriate engineering controls 
+ The description of appropriate exposure control measures shoul d relate to the intended modes of use 
+of the substance or mixture. Sufficient information should be provided to enable a proper risk assessment to be carried 
+out. Indicate when special engineering controls are necessary, and specify which type. Examples include: 
+(a) “maintain air concentrations below occupational exposure st andards”, using engineering 
+controls if necessary; 
+(b) “use local exhau st ventilation when…”; 
+(c) “use only in an enclosed system”; 
+(d) “use only in spray pai nt booth or enclosure”; 
+(e) “use mechanical handling to  reduce human contact with materials”; or 
+(f) “use explosive dust handling controls”. 
+ The information provided here should complement that provided under section 7 (Handling and 
+storage) of the SDS. 
+A4.3.8.3 Individual protection measures, such as personal protective equipment (PPE) 
+A4.3.8.3.1 Consistent with good occupational hygiene practices,  personal protective equipment (PPE) should be 
+used in conjunction with other control measures, including engi neering controls, ventilati on and isolation. See also 
+section 5 (Fire- fighting measures) of the SDS for specific fire/chemical PPE advice. 
+A4.3.8.3.2 Identify the PPE ne eded to minimize the potential for illness or injury due to exposure from the 
+substance or mixture, including: 
+(a) Eye/face protection: specify the type of eye protection and /or face shield required, based on the 
+hazard of the substance or mixture and potential for contact; 
+(b) Skin protection: specify the  protective equipment to be wor n (e.g. type of gloves, boots, 
+bodysuit) based on the hazards associated with the substance or  mixture and the potential for 
+contact; 
+(c) Respiratory protection: speci fy appropriate types of respir atory protection based on the hazard 
+and potential for exposure, including air-purifying respirators and the proper purifying element 
+(cartridge or canister) or breathing apparatus; and 
+(d) Thermal hazards: when specifying protective equipment to be  worn for materials that represent 
+a thermal hazard, special consideration should be given to the construction of the PPE. 
+A4.3.8.3.3 Special requirements may exist for gloves or other p rotective clothing to prevent skin, eye or lung 
+exposure. Where relevant, this t ype of PPE should be clearly st ated. For example, “PVC gloves” or “nitrile rubber 
+gloves”, and thickness and breakthrough time of the glove material. Special requirements may exist for respirators. 
+A4.3.9 SECTION 9: Physical and chemical properties and safety characteristics 
+A4.3.9.1  This section of Annex 4 provides guidance for SDS pre parers and is provided for information 
+purposes. This guidance does not prescribe how this information  should be presented on the SDS. The guidance is 
+divided into three tables as described below. 
+A4.3.9.2  Table A4.3.9.1 provides guidance on the physical and chemical properties speci fied by Chapter 1.5, 
+Table 1.5.2. The SDS preparer should clearly describe/identify the physical and chemical properties specified in 
+Table 1.5.2. In cases where the specific physical and chemical properties required by Table 1.5.2 do not apply or are not 
+available under a particular subheading, this should be clearly indicated. 
+A4.3.9.3  Table A4.3.9 .2 lists properties/safety characteristic s and test results that are not required on the SDS 
+but may be useful to communicate when a substance or mixture is  classified in the respective physical hazard class. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P406>>>
+ 
+- 400 - 
+Data which is deemed relevant with regard to a specific physical hazard but not resulting in classification (e.g. negative 
+test results close to the criterion) may also be useful to communicate. 
+A4.3.9.4  Table A4.3.9 .3 lists further properties/safety characteristics and test results that are not required on the 
+SDS but may be useful to communi cate for a substance or mixture. Other physical properties/safety characteristics of 
+the substance or mixture not identified in this table may also be useful to communicate. 
+NOTE:  The properties in tables A4.3.9.1, A4.3.9.2 and A4.3.9.3 may be presented with or without any 
+division (that is, as a list). Also the order of the properties may be adjusted if deemed appropriate. 
+A4.3.9.5  Generally, the information given in this section of t he SDS should relate to standard conditions for 
+temperature and pressure (temperature of 20 °C and absolute pre ssure of 101.3 kPa). If other conditions apply, these 
+should be indicated together with the respective property. 
+A4.3.9.6  Data on the SDS should be provided in appropriate uni ts. Where the data relate to a hazard class, the 
+units of measure should be as specified in the criteria for that hazard class. 
+A4.3.9.7  If relevant for the interpretation of the information  or numeric value given, indicate the determination 
+method (e.g., open-cup/closed-cup for flash point) or state whether the value was calculated. 
+A4.3.9.8  In the case of a mixture, where valid data is availab le for the mixture as a whole, it should be 
+provided. When data for the mixture as a whole cannot be provid ed, data for the most relevant ingredient(s) may be 
+provided, and this data should clearly indicate to which ingredient(s) the data apply. 
+A4.3.9.9  Other appropriate phys ical or chemical parameters or safety characteristics, in addition to those listed 
+below, may also be included in this section of the SDS. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P407>>>
+ 
+- 401 - 
+Table A4.3.9.1: Basic physical and chemical properties 
+ This table lists basic physical and chemical properties and sa fety characteristics. Relevant information as 
+required should be indicated for every property listed in this table, such as a short description, value(s), unit, conditions 
+(e.g., temperature, pressure), method, each as appropriate. 
+ If specific properties or safety characteristics do not apply (based on the respective information about 
+applicability in the column “Rema rks/Guidance”) th ey should sti ll be listed in the SDS with the statement “not 
+applicable”. 
+ If information on specific pr operties or safety characteristics is not available, they should still be listed in the 
+SDS with the statement “not available”. It is recommended that, where appropriate, a short explanation is included as to 
+why the data is not available, e.g., “melts”, “decomposes”, “dissolves”. 
+Property Remarks/Guidance 
+Physical state − general ly at standard conditions 
+− for definitions for gas, liquid and solid see Chapter 1.2 
+Colour − indicate the colour of t he substance or mixture as supplied 
+− in cases where one SDS is used to cover variants of a mixture  which may have different colours the 
+term 'various' can be used to describe the colour (see A4.3.1.1 for an SDS for variants of a mixture) 
+Odour − give a qualitative desc ription of the odour if it is well-known or described in the literature 
+− if available, indicate the odour  threshold (qualitatively or quantitatively) 
+Melting point/ 
+freezing point 
+− not applicable to gases 
+− at standard pressure 
+− indicate up to which temperature no melting point was observed in case the melting point is above the 
+measuring range of the method 
+− indicate if decomposition or s ublimation occurs prior to or during melting 
+− for waxes and pastes the softe ning point/range may be indicated instead 
+− for mixtures indicate if it is technically not possible to determine the melting point/freezing point 
+Boiling point or  
+initial boiling point 
+and boiling range 
+− generally at standard pressure (a boiling point at lower pres sure might be indicated in case the boiling 
+point is very high or decomposition occurs before boiling) 
+− indicate up to which temperature no boiling point was observe d in case the boiling point is above the 
+measuring range of the method 
+− indicate if decomposition occurs prior to or during boiling 
+− for mixtures indicate if it is technically not possible to de termine the boiling point or range; in that 
+case indicate also the boiling point of the lowest boiling ingredient 
+Flammability − applicable to gases, liquids and solids 
+− indicate whether the substance or mixture is ignitable (capab le of catching on fire or being set on fire, 
+even if not classified for flammability) 
+− if available and appropriate, f urther information may be indicated in addition, e.g. 
+• whether the effect of ignition is other than a normal combustion (e.g., an explosion) 
+• ignitability under non-standard conditions 
+− more specific information on the flammability may be indicate d based on the respective hazard 
+classification in accordance with Table A4.3.9.2 
+Lower and upper 
+explosion limit/ 
+flammability limit 
+− not applicable to solids 
+− for flammable liquids indicate at least the lower explosion limit: 
+• if the flash point is approximately > -25 °C, it might be not possible to determine the upper 
+explosion limit at standard temperature; in that case it is recommended to indicate the upper 
+explosion limit at elevated temperature 
+• if the flash point is > +20 °C the same holds for both the lower and upper explosion limit 
+Note: Depending on the region of the world the term  “explosion limit“ or “ flammability limit” is 
+used, but is supposed to mean the same. 
+Flash point − not applicable t o gases, aerosols and solids 
+− for information on test methods  etc., see Chapter 2.6, paragraph 2.6.4.2 
+for mixtures: 
+−  i n d i c a t e  a  v a l u e  f o r  t h e  m i x t u r e  i t s e l f  i f  a v a i l a b l e ,  o t h e r w ise indicate the flash point(s) of those 
+substances with the lowest flash point(s) as these are generally the main contributing ones 
+Copyright@United Nations, 2019. All rights reserved
+<<<P408>>>
+ 
+- 402 - 
+Property Remarks/Guidance 
+Auto-ignition 
+temperature 
+− applicable to gases and liquids only 
+for mixtures: 
+− indicate a value for the mixture itself if available, otherwi se indicate the auto-ignition temperature(s) 
+of those ingredients with the lowest auto-ignition temperature(s) 
+Decomposition 
+temperature 
+− applicable to self-reactive subs tance and mixtures and organi c peroxides and other substances and 
+mixtures which may decompose 
+− indicate  
+• the SADT (self-accelerating decomposition temperature), together with the volume 
+to which it applies or 
+• the decomposition onset temperature (see also section 20.3.3.3 of the Manual of 
+Tests and Criteria) 
+− indicate whether the temperature given is the SADT or the dec omposition onset temperature 
+− if no decomposition was observe d, indicate up to which temperature no decomposition was observed, 
+e.g., as “no decomposition observed up to x °C/°F” 
+pH − not applicable to gases 
+− applicable to aqueous liquids and solutions (the pH is linked  to aqueous media by definition; 
+measurements carried out in other media do not give the pH) 
+− indicate the concentration of  the test substance in water 
+− where the pH is ≤ 2 or ≥ 11.5,  see Table A4.3.9.3 for information on acid/alkaline reserve 
+Kinematic viscosity − appl icable to liquids only 
+− use preferably mm2/s as unit (as the classification criteria for the hazard class a spiration hazard are 
+based on this unit) 
+− the dynamic viscosity may be i ndicated in addition. The kinem atic viscosity is linked to the dynamic 
+viscosity by the density: 
+) (g/cmDensity 
+s) (mPa   viscosityDynamic) s / (mm   viscosityKinematic 32   
+− for non-Newtonian liquids, indicate thixotropic or rheopexic behaviour 
+Solubility − generally at standard temperature 
+− indicate the solubility in water 
+− the solubility in other (non-po lar) solvents may also be included 
+− for mixtures, indicate if it is fully or only partially solub le in or miscible with water or other solvent 
+Partition coefficient  
+n-octanol/water 
+(log value) 
+− not applicable to inorganic and ionic liquids 
+− generally not app licable to mixtures 
+− may be calculated (using QSAR – Quantitative structure-activi ty relationship) 
+− indicate whether the value is based on testing or on calculation 
+Vapour pressure − generally a t standard temperature 
+− indicate the vapour pressure a t 50 °C for volatile fluids in addition (in order to enable distinction 
+between gases and liquids based on the definitions in Chapter 1.2) 
+− in cases where one SDS is used to cover variants of a liquid mixture or liquefied gas mixture indicate 
+a range for the vapour pressure 
+− for liquid mixtures or liquefied  gas mixtures, indicate a ran ge for the vapour pressure or at least the 
+vapour pressure of the most volatile ingredient(s) where the va pour pressure of the mixture is 
+predominantly determined by this/these ingredient(s) 
+− for liquid mixtures or liquefied gas mixtures, the vapour pre ssure may be calculated using the activity 
+coefficients of the ingredients 
+− the saturated vapour conc entration (SVC) in ml/m 3 or in g/m 3 (=mg/l) may be indicated in addition. 
+The saturated vapour concentration can be estimated as follows: 
+SVC in ml/m3: SVC = VP ∙ c1 
+SVC in g/m3: SVC = VP ∙ MW ∙ c2 
+where 
+• VP is the vapour pressure in hPa (=mbar) 
+• MW is the molecular weight in g/mol and 
+• c1 and c2 are conversion factors where c 1 = 987.2 ml/(m3∙hPa) and 
+c2 = 0.0412 mol/(m3∙hPa)  
+Copyright@United Nations, 2019. All rights reserved
+<<<P409>>>
+ 
+- 403 - 
+Property Remarks/Guidance 
+Density and/or 
+relative density 
+− applicable to liqu ids and solids only 
+− generally at standard conditions 
+− indicate as appropriate 
+• the absolute density and/or  
+• the relative density based on wat er at 4 °C as reference (somet imes also called the 
+specific gravity) 
+− a range may be indicated in cas es where variations in density  a r e  p o s s i b l e ,  e . g . ,  d u e  t o  b a t c h  
+manufacture, or where one SDS is used to cover several variants of a substance or mixture 
+NOTE: For clarity, the SDS should indicate if absolute density (indicate units) and/or relative density 
+(no units) is being reported. 
+Relative vapour 
+density 
+− applicable to gases and liquids only 
+− for gases, indicate the relativ e density of the gas based on air at 20 °C as reference (=MW/29) 
+− for liquids, indicate the rel ative vapour density based on air at 20 °C as reference (=MW/29) 
+− for liquids, the relative density (D m) of the vapour/air-mixture at 20 °C (air = 1) may be indicated  in 
+addition. It can be calculated as follows: 
+Dm = 1 + (VP20 ∙ (MW – Mwair) ∙ c3 
+where 
+• VP 20 is the vapour pressure at 20 °C in hPa (=mbar) 
+• MW is the molecular weight in g/mol 
+• MW air is the molecular weight of air, MWair = 29 g/mol 
+• c 3 is a conversion factor, c3 = 34 ∙ 10-6   
+ 
+Particle characteristics − applicable to solids only 
+− indicate the particle size (median and range) 
+− if available and appropriate, f urther properties may be indicated in addition, e.g. 
+• size distribution (range) 
+• shape and aspect ratio 
+• specific surface area 
+mol 
+g ∙ hPa 
+Copyright@United Nations, 2019. All rights reserved
+<<<P410>>>
+ 
+- 404 - 
+Table A4.3.9.2: Data relevant with regard to physical hazard classes (supplemental) 
+ This table lists properties/safe ty characteristics and test results that are not require d on the SDS but may be 
+useful to communicate when a substance or mixture is classified  in the respective physical hazard class. Data which is 
+deemed relevant with regard to a  specific physical hazard but n ot resulting in classification (e.g., negative test results 
+close to the criterion) may also be useful to communicate. Include any relevant information, such as a short description, 
+value(s), unit, conditions (e.g., temperature, pressure), method, each as appropriate. 
+ The name of the hazard class the data relates to may be indica ted together with the data but it is not necessary 
+to do so because the resulting classification is already indicated in Section 2 of the SDS. Thus, the data may be listed in 
+the same way as the data according to Table A4.3.9.1. 
+ Unless otherwise specified, the test methods referred to in th is Table are described in the Manual of Tests and 
+Criteria. 
+Chapter Hazard class Property/Safety characteristic/Test result and  
+Remarks/Guidance 
+2.1 Explosives − indicate the sensitivity to shock, generally determined by th e UN gap test: test 1 (a) and/or 
+test 2 (a) (section 11.4 or 12.4 of the Manual of Tests and Criteria) (indicate at least + or −) 
+− indicate the effect of heating under confinement, generally d etermined by the Koenen test: 
+test 1 (b) and/or test 2 (b) (section 11.5 or 12.5 of the Manual of Tests and Criteria ) (indicate 
+preferably the limiting diameter) 
+− indicate the effect of ignition under confinement, generally determined by test 1 (c) and/or 
+test 2 (c) (section 11.6 or 12.6 of the Manual of Tests and Criteria) (indicate at least + or −) 
+− indicate the sensitiveness to impact, generally determined by  test 3 (a) (section 13.4 of the 
+Manual of Tests and Criteria) (indicate preferably the limiting impact energy) 
+− indicate the sensitiveness to friction, generally determined by test 3 (b) (section 13.5 of the 
+Manual of Tests and Criteria) (indicate preferably the limiting load) 
+− indicate the thermal stability, generally determined by test 3 (c) (section 13.6 of the Manual of 
+Tests and Criteria) (indicate at least + or −) 
+− in addition, this entry is also applicable to substances and mixtures which are exempted based 
+on Note 2 in Chapter 2.1, section 2.1.3 and to other substances  and mixtures which show a 
+positive effect if heated under confinement 
+− indicate the package (type, siz e, net mass of substance or mixture) based on which the 
+division was assigned or based on which the substance or mixture was exempted 
+2.2 Flamma ble gases for pure flammable gases: 
+− no data on the explosion/flammability limits is needed becaus e these are indicated based on 
+Table A4.3.9.1 
+− indicate the TCi (maximum content of flammable gas which, when mixed with nitrogen, is not 
+flammable in air, in %) as per ISO 10156 
+− indicate the fundamental burni ng velocity if the gas is classified as Category 1B based on 
+fundamental burning velocity, generally determined by ISO 817:2014, Annex C 
+for flammable gas mixtures: 
+− indicate the explosion/flammabi lity limits, if tested, or ind icate whether the classification and 
+category assignment is based on the calculation as per ISO 10156 
+− indicate the fundamental burni n g  v e l o c i t y  i f  t h e  g a s  m i x t u r e  is classified as Category 1B 
+based on fundamental burning velocity, generally determined by ISO 817:2014, Annex C 
+2.3, 
+section 
+2.3.1 
+Aerosols − indicate the total percentage ( by mass) of flammable componen ts unless the Aerosol is 
+classified as Aerosol cat. 1 because it contains more than 1 % flammable components or has a 
+heat of combustion of at least 20 kJ/g and is not submitted to the flammability classification 
+procedures (see Note 2 in Chapter 2.3, 2.3.1.2.1) 
+2.3, 
+section 
+2.3.2 
+Chemicals under 
+pressure 
+− indicate the total percentage (by mass) of flammable componen ts  
+− indicate the specific heat of combustion (generally in kJ/g) 
+2.4 Oxidizing gases for pure oxidizing gases: 
+− indicate the Ci (coefficient of oxygen equivalency) as per ISO 10156 
+for oxidizing gas mixtures: 
+− indicate “Oxidizing gas Category 1 (tested as per ISO 10156)”  for tested mixtures or indicate 
+the calculated oxidizing power (OP) as per ISO 10156 
+Copyright@United Nations, 2019. All rights reserved
+<<<P411>>>
+ 
+- 405 - 
+Chapter Hazard class Property/Safety characteristic/Test result and  
+Remarks/Guidance 
+2.5 Gases under 
+pressure 
+for pure gases: 
+− indicate the critical temperature 
+for gas mixtures: 
+− indicate the pseudo-critical temperature; it is estimated as the mole weighted average of the 
+critical temperatures of the components as follows: 
+ 
+n
+1 i iCrit iT x  
+where 
+• xi is molar fraction of component i 
+• TCrit i is the critical temperature of component i 
+2.6 Flammable liquids − no additional data is needed b ecause the boiling point and the flash point are indicated based 
+on Table A4.3.9.1 
+− indicate information on susta ined combustibility if exemption based on Test L.2 (section 
+32.5.2 of the Manual of Tests and Criteria), in accordance with Note 2 in Chapter 2.6, 
+section 2.6.2, is considered 
+2.7 Flammable solids − indicate the burning rate (or  burning time for metal powders), generally determined by 
+Test N.1 (section 33.2.1 of the Manual of Tests and Criteria) 
+− indicate whether t he wetted zone has been passed or not 
+2.8 Self-reactive 
+substances and 
+mixtures 
+− for the SADT (self-accelerating decomposition temperature), s ee the entry for the 
+decomposition temperature in Table A4.3.9.1 
+− indicate the decomposition ener gy (value and method of determination) 
+− indicate detonation properties (Yes/Partial/No), also in packaging where relevant 
+− indicate deflagration properti es (Yes rapidly/Yes slowly/No), also in packaging where 
+relevant 
+− indicate the effect of heating under confinement (Violent/Med ium/Low/No), also in 
+packaging where relevant 
+− indicate the explosive power if applicable (Not low/Low/None)  
+2.9 Pyrophoric liquids − indicate whether spontaneous i gnition or charring of the filter paper occurs, generally 
+determined by Test N.3 (section 33.3.1.5 of the Manual of Tests and Criteria) (indicate e.g. 
+“the liquid ignites spontaneously in air” or “a filter paper with the liquid chars in air”) 
+2.10 Pyrophoric solids − indicate whether spontaneous i gnition occurs when poured or within five minutes thereafter, 
+generally determined by Test N.2 (section 33.3.1.4 of the Manual of Tests and Criteria) (e.g., 
+“the solid ignites spontaneously in air”) 
+− indicate whether pyrophoric pro perties could be altered over time, e.g., by formation of a 
+protective surface layer through slow oxidation 
+2.11 Self-heating 
+substances and 
+mixtures 
+− indicate whether spontaneous i gnition occurs, include possible screening data and/or method 
+used (generally Test N.4, section 33.3.1.6 of the Manual of Tests and Criteria) and note the 
+maximum temperature rise obtained 
+− indicate the results of screening tests according to Chapter 2.11, paragraph 2.11.4.2, if 
+relevant and available 
+2.12 Substances and 
+mixtures which, in 
+contact with 
+water, emit 
+flammable gases 
+− indicate the identity of the emitted gas, if known 
+− indicate whether the emitt ed gas ignites spontaneously 
+− indicate the gas evolution rate, generally determined by Test  N.5 (section 33.4.1.4 of the 
+Manual of Tests and Criteria), unless the test has not been completed e.g. because the gas 
+ignites spontaneously 
+2.13 Oxidizing liquids − indicate whether spontaneous i gnition occurs when mixed with cellulose, generally 
+determined by Test O.2 (section 34.4.2 of the Manual of Tests and Criteria) (e.g., “the 
+mixture with cellulose (prepared for Test O.2) ignites spontaneously”) 
+2.14 Oxidizing solids − indicate whether spontaneous i gnition occurs when mixed with cellulose, generally 
+determined by Test O.1 or Test O.3 (sections 34.4.1 or 34.4.3 of the Manual of Tests and 
+Criteria) (e.g., “the mixture with cellulose (prepared for Test O.1 or O.3) ignites 
+spontaneously”) 
+Copyright@United Nations, 2019. All rights reserved
+<<<P412>>>
+ 
+- 406 - 
+Chapter Hazard class Property/Safety characteristic/Test result and  
+Remarks/Guidance 
+2.15 Organic peroxides − for the SADT (self-accelerating decomposition temperature) se e the entry for the 
+decomposition energy in Table A4.3.9.1 
+− indicate the decomposition ener gy (value and method of determination), if available 
+− indicate detonation properties (Yes/Partial/No), also in packaging where relevant 
+− indicate deflagration properti es (Yes rapidly/Yes slowly/No), also in packaging where 
+relevant 
+− indicate the effect of heating under confinement (Violent/Med ium/Low/No), also in 
+packaging where relevant 
+− indicate the explosive power if applicable (Not low/Low/None)  
+2.16 Corrosive to 
+metals 
+− indicate which metals are corro ded by the substance or mixture (e.g., “corrosive to 
+aluminium” or “corrosive to steel” etc.), if available 
+− indicate the corrosion rate and whether it refers to steel or aluminium, generally determined 
+by Test C.1 (section 37.4 of the Manual of Tests and Criteria), if available 
+− include a reference to other sections of the SDS with regard to compatible or incompatible 
+materials (e.g., to packaging compatibilities in Section 7 or to incompatible materials in 
+Section 10), as appropriate 
+2.17 Desensitized 
+explosives 
+− indicate what desensitizing agent is used 
+− indicate the exothermic decomposition energy 
+− indicate the corrected burning rate A c 
+Copyright@United Nations, 2019. All rights reserved
+<<<P413>>>
+ 
+- 407 - 
+Table A4.3.9.3: Further safety characteristics (supplemental) 
+ This table lists further propert ies/safety characteristics and test results that are not required on the SDS but may 
+be useful to communicate for a substance or mixture. Other physical properties/safety characteristics of the substance or 
+mixture not identified in this table may also be useful to comm unicate. Include all relevant information, such as a short 
+description, value(s), unit, conditions (e.g., temperature, pressure), method, each as appropriate. 
+Safety characteristic 
+and/or test result 
+Remarks/Guidance 
+Mechanical sensitivity − applicable to energetic substa nces and mixtures with an exothermic decomposition energy 
+≥ 500 J/g in accordance with the Manual of Tests and Criteria, Appendix 6, section 3.3 (c) 
+− indicate the sensitiveness to impact, generally determined by  test 3 (a) (section 13.4 of the 
+Manual of Tests and Criteria) (indicate preferably the limiting impact energy) 
+− indicate the sensitiveness to friction, generally determined by test 3 (b) (section 13.5 of the 
+Manual of Tests and Criteria) (indicate preferably the limiting load) 
+SAPT (self-accelerating 
+polymerization 
+temperature) 
+− applicable to substances and mi xtures which may self-polymerize thereby generating dangerous 
+amounts of heat and gas or vapour 
+− indicate the volume for which the SAPT is given 
+Formation of explosible 
+dust/air mixtures 
+− not applicable to gases and liquids 
+− not applicable to solids contai ning only substances which are fully oxidized (e.g., silicon dioxide) 
+− in case formation of explosible dust/air mixtures might be po ssible based on Section 2 of 
+the SDS, relevant safety characteristics may be indicated in addition, such as 
+• lower explosion limit / minimum explosible concentration 
+• minimum ignition energy 
+• deflagration index (Kst) 
+• maximum explosion pressure 
+− indicate the particle characteristics to which the data apply  if different from the particle 
+characteristics as indicated based on Table A4.3.9.1 
+NOTE 1: The ability to form explosible dust/air mixtures may be determined e.g. by VDI* 2263-1 
+"Dust Fires and Dust Explosions; Hazards - Assessment - Protective Measures; Test Methods for the 
+Determination of the Safety Characteristics of Dusts" or by ISO/IEC 80079-20-2 "Explosive 
+atmospheres - Part 20-2: Material characteristics - Combustible dusts test methods" (in 
+preparation). 
+NOTE 2: Explosion characteristics are specific for the tested dust. Normally they cannot be 
+transferred to other dusts even if these are comparable. Fine-sized dusts of a particular substance 
+tend to react stronger than coarser dusts. 
+Acid/alkaline reserve − applicable to substances and mi xtures which have an extreme pH (pH ≤ 2 or ≥ 11.5) 
+− indicate acid/alkaline reserve when used for evaluating skin and eye hazards 
+* VDI stands for “Verein Deutscher Ingenieure” 
+Copyright@United Nations, 2019. All rights reserved
+<<<P414>>>
+ 
+- 408 - 
+A4.3.10 SECTION 10: Stability and reactivity 
+A4.3.10.1 Reactivity 
+A4.3.10.1.1 Describe the reactiv ity hazards of the substance or  mixture in this section. P rovide specific test data 
+for the substance or mixture as a whole, where available. Howev er, the information may also be based on general data 
+for the class or family of chemical if such data adequately represent the anticipated hazard of the substance or mixture. 
+A4.3.10.1.2 If data for mixtures are not available, ingredient data should be provided. In determining 
+incompatibility, consider the substances, containers and contaminants that the substance or mixture might be exposed to 
+during transportation, storage and use. 
+A4.3.10.2 Chemical stability 
+ Indicate if the substance or mixture is stable or unstable und er normal ambient and anticipated storage 
+and handling cond itions of temperature and pressure. Describe a ny stabilizers which are, or may need to be, used to 
+maintain the product. Indicate the safety significance of any change in the physical appearance of the product. 
+A4.3.10.3 Possibility of hazardous reactions 
+ If relevant, state if the substance or mixture will react or p olymerize, releasing excess pressure or heat, 
+or creating other hazardous conditions. Describe under what conditions the hazardous reactions may occur. 
+A4.3.10.4 Conditions to avoid 
+ List conditions such as heat, p ressure, shock, static discharge, vibrations or other physical stresses that 
+might result in a hazardous situation. 
+A4.3.10.5 Incompatible materials 
+ List classes of chemicals or specific substances with which the substance or mixture could react to 
+produce a hazardous situation (e.g. explosion, release of toxic or flammable materials, liberation of excessive heat). 
+A4.3.10.6 Hazardous decomposition products 
+ List known and reasonably anticipated hazardou s decomposition products produced as a result of use, 
+storage and heating. Hazardous combustion products should be in cluded in section 5 (Fire-fighting measures) of the 
+SDS. 
+A4.3.11 SECTION 11: Toxicological information 
+A4.3.11.1 This section is used pr imarily by medical professionals, occupational health and safety professionals 
+and toxicologists. A concise but complete and comprehensible description of the various toxicological (health) effects, 
+and the available data used to identify those effects, should be provided. Under GHS classification, the relevant hazards, 
+for which data should be provided, are: 
+(a) acute toxicity; 
+(b) skin corrosion/irritation; 
+(c) serious eye damage/irritation; 
+(d) respiratory or skin sensitization; 
+(e) germ cell mutagenicity; 
+(f) carcinogenicity; 
+(g) reproductive toxicity; 
+(h) STOT-single exposure;  
+Copyright@United Nations, 2019. All rights reserved
+<<<P415>>>
+ 
+- 409 - 
+(i) STOT-repeated exposure; and 
+(j) aspiration hazard. 
+ These hazards should always be listed on the SDS. 
+A4.3.11.2 The health effects incl uded in the SDS should be cons istent with those described in the studies used 
+for the classification of the substance or mixture. 
+A4.3.11.3 Where there is a substantial amount of test data on t he substance or mixture, it may be desirable to 
+summarize results e.g. by route of exposure (see A4.3.11.1). 
+A4.3.11.4 The data included in this sub-section should apply to  t h e  s u b s t a n c e  o r  m i x t u r e  a s  u s e d .  T h e  
+toxicological data should describe the mixture. If that information is not available, the classification under GHS and the 
+toxicological properties of the hazardous ingredients should be provided. 
+A4.3.11.5 General statements suc h as “Toxic” with no supporting  d a t a  o r  “ S a f e  i f  p r o p e r l y  u s e d ”  a r e  n o t  
+acceptable as they may be misleading and do not provide a descr iption of health effects. Phrases such as “not 
+applicable”, “not relevant”, or l eaving blank spaces in the health effects section can lead to confusion and 
+misunderstanding and should not be used. For health effects whe re information is not available, this should be clearly 
+stated. Health effects should be described accurately and relev ant distinctions made. For example, allergic contact 
+dermatitis and irritant contact dermatitis should be distinguished from each other. 
+A4.3.11.6 If data for any of these hazards are not available, t hey should still be listed on the SDS with a 
+statement that data are not available. Also provide information  on the relevant negative data (see A4.2.2.3). If data are 
+available showing that the subst ance or mixture does not meet the criteria for classification, it should be stated on the 
+SDS that the substance or mixture has been evaluated and based on available data, does not meet the classification 
+criteria. Additionally, if a subst a n c e  o r  m i x t u r e  i s  f o u n d  t o  be not classified for other reasons, for example, due to 
+technical impossibility to obtain data, or inconclusive data, this should be clearly stated on the SDS. 
+A4.3.11.7 Information on the likely routes of exposure 
+ Provide information on the likely routes of exposure and the e ffects of the substance or mixture via 
+each possible route of exposure, t hat is, through ingestion (sw allowing), inhalation or skin/ eye exposure. A statement 
+should be made if health effects are not known.  
+A4.3.11.8 Symptoms related to the physical, chemical and toxicological characteristics 
+ Describe the potential adverse health effects and symptoms associated with exposure to the substance 
+or mixture and its ingredients or known by-products. Provide in formation on the symptoms related to the physical, 
+chemical and toxicological char acteristics of the substance or mixture following exposure related to the intended uses. 
+D e s c r i b e  t h e  f i r s t  s y m p t o m s  a t  t h e  l o w e s t  e x p o s u r e s  t h r o u g h  t o  the consequences of severe exposure; for example, 
+“headaches and dizziness may occur, proceeding to fainting or u nconsciousness; large doses may result in coma and 
+death”. 
+A4.3.11.9 Delayed and immediate effects and also chronic effects from short and long term exposure 
+ Provide information on whether d elayed or immediate effects can be expected after short or long term 
+exposure. Also provide information on acute and chronic health effects relating to human exposure to the substance or 
+mixture. Where human data are not available, animal data should  be summarised and the species clearly identified. It 
+should be indicated in the SDS whether toxicological data is based on human or animal data. 
+A4.3.11.10 Numerical measures of toxicity (such as acute toxicity estimates) 
+ Provide information on the dose, concentration or conditions o f exposure that may cause adverse 
+health effects. Where appropriate, doses should be linked to sy mptoms and effects, including the period of exposure 
+likely to cause harm.  
+A4.3.11.11 Interactive effects 
+ Information on interactions should be included if relevant and  readily available.  
+Copyright@United Nations, 2019. All rights reserved
+<<<P416>>>
+ 
+- 410 - 
+A4.3.11.12 Where specific chemical data are not available 
+ It may not always be possible to obtain information on the haz ards of a substance or mixture. In cases 
+where data on the specific substance or mixture are not availab le, data on the chemical class, if appropriate, may be 
+used. Where generic data are used or where data are not available, this should be stated clearly in the SDS. 
+A4.3.11.13 Mixtures 
+ If a mixture has not been tested for its health effects as a w hole then information on each ingredient 
+listed under A4.3.3.2.1 should be provided and the mixture should be classified using the processes that are described in 
+the GHS (Section 1.3.2.3 and subsequent chapters). 
+A4.3.11.14 Mixture versus ingredient information 
+A4.3.11.14.1 Ingredients may i nteract with each other in the bo dy resulting in different  rates of absorption, 
+metabolism and excretion. As a result, the toxic actions may be  altered and the overall toxi city of the mixture may be 
+different from its ingredients. 
+A4.3.11.14.2 It is necessary to consider whether the concentrat ion of each ingredient is suf ficient to contribute to 
+the overall health effects of the  mixture. The information on toxic effects should be presented for each ingredient, 
+except: 
+(a) if the information is dupli cated, it is not necessary to list this more than once. For example, if 
+two ingredients both cause vomiting and diarrhoea, it is not ne cessary to list this twice. 
+Overall, the mixture is described as causing vomiting and diarrhoea; 
+(b) if it is unlikely that the se effects will occur at the conc entrations present. For example, when a 
+mild irritant is diluted in a n on-irritating solution, there co mes a point where the overall 
+mixture would be unlikely to cause irritation; 
+(c) Predicting the interactions between ingredients is extremely difficult, and where information 
+on interactions is not available, assumptions should not be mad e and instead the health effects 
+of each ingredient should be listed separately. 
+A4.3.11.15 Other information 
+ Other relevant information on adverse health effects should be included even when not required by the 
+GHS classification criteria. 
+A4.3.12 SECTION 12: Ecological information 
+A4.3.12.1 The information that shall be provided in this sectio n is to enable evaluation of the environmental 
+impact of the substance or mixture if it were released to the environment. This information can assist in handling spills, 
+and evaluating waste treatment practices, control of release, accidental release measures, and transport. 
+A4.3.12.2   A concise but comple te and comprehensible description of the various ecotoxicological (environment) 
+properties, and the available data used to identify those prope rties, should be provided.  The basic properties, for which 
+data should be provided, are: 
+(a) Toxicity; 
+(b) Persistence and degradability; 
+(c) Bioaccumulative potential; 
+(d) Mobility in soil; 
+(e) Other adverse effects. 
+ These properties should always be listed on the SDS.  Species,  media, units, test duration and test 
+conditions should be clearly indicated. (If data for any of these properties are not available, they should still be listed on 
+the SDS with a statement that data are not available). 
+Copyright@United Nations, 2019. All rights reserved
+<<<P417>>>
+ 
+- 411 - 
+A4.3.12.3 Some ecotoxi cological properties are substance specif ic, i.e. bioaccumulation, persistence and 
+degradability. The information should therefore be given, where available and appropriate, for each relevant ingredient 
+of the mixture (i.e. those which are required to be listed in Section 3 of the SDS). 
+A4.3.12.4   Provide also a short summary of the data given unde r A4.3.12.5 to A4.3.12.9 in relation to the hazard 
+classification criteria. Where data are not available for class ification, this should be clear ly stated on the SDS for each 
+basic property concerned. Additionally, if data are available s howing that the substance or mixture does not meet the 
+criteria for classification, it should be stated on the SDS that the substance or mixture has been evaluated and, based on 
+available data, does not meet the classification criteria. Addi tionally, if a substance or mixture is found to be not 
+classified for other reasons, f or example, due to technical impossibility to obtain the data, or inconclusive data, this 
+should be clearly stated on the SDS. 
+A4.3.12.5 Toxicity 
+ Information on toxicity can be provided using data from tests performed on aquatic and/or terrestrial 
+organisms. This should include relevant available data on both acute and chronic aquatic toxi city for fish, crustaceans, 
+algae and other aquatic plants. In addition, toxicity data on other organisms (including soil micro-and macro-organisms) 
+such as birds, bees and plants, should be included when available. Where the substance or mixture has inhibitory effects 
+on the activity of micro-organisms, the possible impact on sewage treatment plants should be mentioned. 
+A4.3.12.6 Persistence and degradability 
+ Persistence and degradability is the potential for the substan ce or the appropriate constituents of a 
+mixture to degrade in the environment, either through biodegrad ation or other processes, such as oxidation or 
+hydrolysis. Test results relevant to assess persistence and deg radability should be given where available. If degradation 
+half-lives are quoted it must be indicated whether these half-lives refer to mineralization or to primary degradation. The 
+potential of the substance or certain constituents (see also A4.3.12.8) of a mixture to degrade in sewage treatment plants 
+should also be mentioned. 
+A4.3.12.7 Bioaccumulative potential 
+ Bioaccumulation is the potential for the substance or certain constituents of a mixture to accumulate in 
+biota and, possibly, pass through the food chain. Test results relevant to assess the bioaccumulative potential should be 
+given. This should include reference to the octanol-water parti tion coefficient (Kow) and bioconcentration factor (BCF), 
+if available. 
+A4.3.12.8 Mobility in soil 
+ Mobility in soil is the potential of a substance or the consti tuents of a mixture, if released to the 
+environment, to move under natural forces to the groundwater or to a distance from the site of release. The potential for 
+mobility in soil should be given where available. Information o n mobility can be determin ed from relevant mobility 
+data such as adsorption studies  or leaching studies. For exampl e, K oc values can be predicted from octanol/water 
+partition coefficients (Kow). Leaching and mobility can be predicted from models.  
+NOTE:  Where real data on the substance or mixture is available this data will take precedence over models 
+and predictions. 
+A4.3.12.9 Other adverse effects 
+ Information on any other adverse effects to the environment sh ould be included where available, such 
+as environmental fate (exposure ), ozone depletion potential, ph otochemical ozone creation potential, endocrine 
+disrupting potential and/or global warming potential. 
+A4.3.13 SECTION 13: Disposal considerations 
+A4.3.13.1 Disposal methods 
+A4.3.13.1.1 Provide information for proper disposal, recycling or reclamation of the substance or mixture and/or 
+its container to assist in the de termination of safe and environmentally preferred waste management options, consistent 
+with the requirements of the national competent authority. For the safety of persons conducting disposal, recycling or 
+reclamation activities, please re fer to the information in sect ion 8 (exposure controls and personal protection) of the 
+SDS. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P418>>>
+ 
+- 412 - 
+A4.3.13.1.2 Specify disposal containers and methods.  
+A4.3.13.1.3 Discuss physical/chemical properties that may affec t disposal options.  
+A4.3.13.1.4 Discourage sewage disposal.  
+A4.3.13.1.5 Where appropriate, identify any special precautions  for incineration or landfill. 
+A4.3.14 SECTION 14: Transport information  
+ This section provides  basic classification information for the  transporting/shipment of a hazardous 
+substance or mixture by road, rail, sea or air. Where information is not available or relevant this should be stated. 
+A4.3.14.1 UN Number 
+ Provide the UN Number (i.e. four-figure identification number of the substance or article) from the 
+UN Model Regulations 4. 
+A4.3.14.2 UN Proper Shipping Name 
+ Provide the UN proper shipping name from the UN Model Regulati ons4. For substances or mixtures 
+the UN proper shipping name should be provided in this sub-section if it has not appeared as the GHS product identifier 
+or national or regional identifiers. 
+A4.3.14.3 Transport hazard class(es) 
+ Provide the transport class (and subsidiary risks) assigned to  the substances or mixtures according to 
+the most predominant hazard that they present in accordance with the UN Model Regulations4. 
+A4.3.14.4 Packing group, if applicable 
+ Provide the packing group num ber from the UN Model Regulations4, if applicable. The packing group 
+number is assigned to certain substances in accordance with their degree of hazard.  
+A4.3.14.5 Environmental hazards  
+ Indicate whether the substance or mixture is a known marine pollutant according to the IMDG Code5, 
+and if so, whether it is a “mari ne pollutant” or a “severe mari ne pollutant”. Also indicate whether the substance or 
+mixture is environmentally hazardous according to the UN Model Regulations4, ADR6, RID7 and ADN8. 
+A4.3.14.6 Special precautions for user 
+ Provide information on any sp ecial precautions, which a user needs to be aware of, or needs to comply 
+with in connection with transport. 
+                                                      
+4  UN Model Regulations  means the Model Regulations annexed to the most recently revised edition of the 
+Recommendations on the Transport of Dangerous Goods published by the United Nations. 
+5  IMDG Code means the International Maritime Dangerous Goods code, as amended. 
+6  ADR means the European Agreement concerning the International Carriage of Dangerous Goods by Road, as 
+amended. 
+7  RID means the Regulations concerning the International Carriage of Dangerous Goods by Rail, as amended. 
+8  ADN means the European Agreement concerning the International Transport of Dangerous Goods by Inland 
+Waterways, as amended. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P419>>>
+ 
+- 413 - 
+A4.3.14.7  Transport in bulk according to IMO instruments 
+ This sub-section only applies when cargoes are intended to be carried in bulk according to IMO 
+instruments: e.g., chapter VI or VII of SOLAS 9 A n n e x  I I  o r  A n n e x  V  o f  M A R P O L10, the IBC Code 11, the IMSBC 
+Code12 and the IGC Code13 (or earlier versions, i.e.: EGC Code14 or GC Code15). 
+ For liquid bulk cargoes, provide the product name (if name is different to that given in A4.3.1.1) as 
+required by the shipment documen t and in accordance with the na me used in the lists of product names given in 
+chapters 17 or 18 of the IBC Code or the latest edition of the IMO’s MEPC.2/Circular. Indicate ship type required and 
+pollution category. 
+ For solid bulk cargoes, provide the bulk cargo shipping name, whether or not the cargo is considered 
+harmful to the marine environment (HME) according to MARPOL Annex V, whether it is a material hazardous only in 
+bulk (MHB) according to the IMSBC Code, and which group it should be shipped according to the IMSBC. 
+ For liquefied gas cargoes in bul k provide the product name and  ship type according to the IGC Code 
+(or earlier versions, i.e.:  EGC Code or GC Code).  
+A4.3.15 SECTION 15: Regulatory information  
+ Describe any other regulatory information on the substance or mixture that is not provided elsewhere 
+in the SDS (e.g. whether the substance or mixture is subject to the Montreal Protocol 16, the Stockholm Convention17 or 
+the Rotterdam Convention18). 
+A4.3.15.1 Safety, health and environmental regulations specific for the product in question 
+ Provide relevant national and/or  regional information on the r egulatory status of the substance or 
+mixture (including its ingredients) under relevant safety, heal th and environmental regulations. This should include 
+whether the substance is subject  to any prohibitions or restric tions in the country or region into which it is being 
+supplied. 
+A4.3.16 SECTION 16: Other information 
+ Provide information relevant to the preparation of the SDS in this section. This should incorporate 
+other information that does not belong in sections 1 to 15 of the SDS, including information on preparation and revision 
+of the SDS such as: 
+(a) the date of preparation of the latest revision of the SDS. When revisions are made to an SDS, 
+unless it has been indicated elsewhere, clearly indicate where the changes have been made to 
+the previous version of the SDS. Suppliers should maintain an e xplanation of the changes and 
+be willing to provide it upon request; 
+(b) a key/legend to abbreviations and acronyms used in the SDS;  and  
+(c) key literature references and  sources for data used to compile the SDS. 
+NOTE: While references are not necessary in SDS’s, references may be included in this section if desired. 
+                                                      
+9  SOLAS means the International Convention for the Safety of Life at Sea, 1974, as amended. 
+10  MARPOL means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the 
+Protocol of 1978 relating thereto, as amended. 
+11  IBC Code  means the International Code for the Construction and Equipment of Ships carrying Dangerous 
+Chemicals in Bulk (International Bulk Chemical Code). 
+12  IMSBC Code means the International Maritime Solid Bulk Cargoes Code, as amended. 
+13  IGC Code means the International Code for the Construction and Equipment of Ships Carrying Liquefied Gases in 
+Bulk, including applicable amendments to which the vessel has been certified. 
+14  EGC Code means the Code for Existing Ships Carrying Liquefied Gases in Bulk. 
+15  GC Code  means the Code for the Construction and Equipment of Ships Carrying Liquefied Gases in Bulk (Gas 
+Carrier Code). 
+16 Montreal Protocol means the Montreal Protocol on Substances that Deplete the Ozone Layer, as either adjusted 
+and/or amended. 
+17  Stockholm Convention means the Stockholm Convention on Persistent Organic Pollutants. 
+18  Rotterdam Convention means the Rotterdam Convention on the Prior Informed Consent Procedure for Certain 
+Hazardous Chemicals and Pesticides in International Trade. 
+Copyright@United Nations, 2019. All rights reserved
+<<<P420>>>
+Copyright@United Nations, 2019. All rights reserved

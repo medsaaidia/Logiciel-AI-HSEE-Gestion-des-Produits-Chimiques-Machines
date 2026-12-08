@@ -1,0 +1,1013 @@
+{
+ "H": {
+  "H200": {
+   "en": "Unstable explosive Explosives (chapter 2.1) Unstable explosive.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "danger",
+   "gh_class": "Explosives",
+   "category": ""
+  },
+  "H201": {
+   "en": "H202 Explosive; severe projection hazard Explosives (chapter 2.1) Division 1.2 H203 Explosive; fire, blast or projection hazard Explosives (chapter 2.1) Division 1.3 H204 Fire or projection hazard Explosives (chapter 2.1) Division 1.4.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Explosives",
+   "category": "Division 1.1"
+  },
+  "H202": {
+   "en": "H203 Explosive; fire, blast or projection hazard Explosives (chapter 2.1) Division 1.3 H204 Fire or projection hazard Explosives (chapter 2.1) Division 1.4 H205 May mass explode in fire Explosives (chapter 2.1) Division 1.5.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "danger",
+   "gh_class": "Explosives",
+   "category": "Division 1.2"
+  },
+  "H203": {
+   "en": "H204 Fire or projection hazard Explosives (chapter 2.1) Division 1.4 H205 May mass explode in fire Explosives (chapter 2.1) Division 1.5 H206 Fire, blast or projection hazard; increased.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "danger",
+   "gh_class": "Explosives",
+   "category": "Division 1.3"
+  },
+  "H204": {
+   "en": "H205 May mass explode in fire Explosives (chapter 2.1) Division 1.5 H206 Fire, blast or projection hazard; increased risk of explosion if desensitizing agentis.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "warning",
+   "gh_class": "Explosives",
+   "category": "Division 1.4"
+  },
+  "H205": {
+   "en": "Danger H201 Explosive; mass explosion hazard Division 1.2 Exploding bomb Danger H202 Expl osive; severe projection hazard Division 1.3 Exploding bomb Danger H203 Explosive; fire, blast or projection hazard.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Explosives",
+   "category": "Division 1.4"
+  },
+  "H206": {
+   "en": "Fire, blast or projec tion hazard; increased risk of explosion if desensitizing agent is reduced.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Desensitized Explosives",
+   "category": "1"
+  },
+  "H207": {
+   "en": "Increased risk of explosion if desensitizing agent is reduced.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Desensitized Explosives",
+   "category": "2"
+  },
+  "H208": {
+   "en": "Fire hazard; increas ed risk of explosion if desensitizing agent is reduced.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "warning",
+   "gh_class": "Desensitized Explosives",
+   "category": "4"
+  },
+  "H220": {
+   "en": "Extremely flammable gas.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Flammable Gases",
+   "category": "1A"
+  },
+  "H221": {
+   "en": "Flammable gas Flammable gases (chapter 2.2) 1B, 2.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Flammable Gases",
+   "category": "1B"
+  },
+  "H222": {
+   "en": "H229 Extremely flammable aerosol Pressurized container: may burst if heated.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "1"
+  },
+  "H223": {
+   "en": "Flammable aerosol Aerosols (chapter 2.3) 2.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "warning",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "2"
+  },
+  "H224": {
+   "en": "Extremely flammable liquid and vapour Flammable liquids (chapter 2.6) 1.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Flammable Liquids",
+   "category": "1"
+  },
+  "H225": {
+   "en": "Highly flammable liquid and vapour Flammable liquids (chapter 2.6) 2.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Flammable Liquids",
+   "category": "2"
+  },
+  "H226": {
+   "en": "Flammable liquid and vapour Flammable liquids (chapter 2.6) 3.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "warning",
+   "gh_class": "Flammable Liquids",
+   "category": "3"
+  },
+  "H227": {
+   "en": "Combustible liquid Flammable liquids (chapter 2.6) 4.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Flammable Liquids",
+   "category": "3"
+  },
+  "H228": {
+   "en": "Flammable solid Flammable solids (chapter 2.7) 1, 2.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Flammable Solids",
+   "category": "1"
+  },
+  "H229": {
+   "en": "Extremely flammable aerosol Pressurized container: may burst if heated 2 Flame Warning H223.",
+   "pictograms": [],
+   "signal": "warning",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "2"
+  },
+  "H230": {
+   "en": "Extremely flammable gas May react explosively even in the absence of air 1A, chemically unstable gas B Flame Danger H220.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Flammable Gases",
+   "category": "1A"
+  },
+  "H231": {
+   "en": "Extremely flammable gas May react explosively even in the absence of air at elevated pressure and/or temperature Precautionary statements.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Flammable Gases",
+   "category": "1A"
+  },
+  "H232": {
+   "en": "May ignite spontaneously if exposed to air Flammable gases (chapter 2.2) 1A, pyrophoric gas.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Flammable Gases",
+   "category": "1A"
+  },
+  "H240": {
+   "en": "Heating may cause an explosion.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "danger",
+   "gh_class": "Self-Reactive Substances And Mixtures",
+   "category": "4"
+  },
+  "H241": {
+   "en": "Heating may cause a fire or explosion Self-reactive substances and.",
+   "pictograms": [
+    "explosive"
+   ],
+   "signal": "danger",
+   "gh_class": "Self-Reactive Substances And Mixtures",
+   "category": "4"
+  },
+  "H242": {
+   "en": "Type D Flame Danger H242 Heating may cause a fire Type E Flame Warning H242 H eating may cause a fire Type F Flame Warning H242 Heating may cause a fire.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Self-Reactive Substances And Mixtures",
+   "category": ""
+  },
+  "H250": {
+   "en": "Danger Catches fire spontaneously if exposed to air.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Pyrophoric Liquids",
+   "category": ""
+  },
+  "H251": {
+   "en": "Self-heating; may catch fire Self-heating substances and.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Self-Heating Substances And Mixtures",
+   "category": "1"
+  },
+  "H252": {
+   "en": "Self-heating in large quantities; may catch fire Self-heating substances and.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "warning",
+   "gh_class": "Self-Heating Substances And Mixtures",
+   "category": "2"
+  },
+  "H260": {
+   "en": "Danger In contact with water releases flammable gases which may ignite spontaneously.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Substances And Mixtures, Which In Contact With Water, Emit Flammable Gases",
+   "category": "1"
+  },
+  "H261": {
+   "en": "In contact with water releases flammable gas.",
+   "pictograms": [
+    "flame"
+   ],
+   "signal": "danger",
+   "gh_class": "Substances And Mixtures, Which In Contact With Water, Emit Flammable Gases",
+   "category": "2"
+  },
+  "H270": {
+   "en": "May cause or intensify fire; oxidizer Oxidizing gases (chapter 2.4) 1.",
+   "pictograms": [
+    "flame_over_circle"
+   ],
+   "signal": "danger",
+   "gh_class": "Oxidizing Gases",
+   "category": "2, 3"
+  },
+  "H271": {
+   "en": "Danger May cause fire or explosion; strong oxidizer.",
+   "pictograms": [
+    "flame_over_circle"
+   ],
+   "signal": "danger",
+   "gh_class": "Oxidizing Liquids",
+   "category": "1"
+  },
+  "H272": {
+   "en": "May intensify fire; oxidizer.",
+   "pictograms": [
+    "flame_over_circle"
+   ],
+   "signal": "danger",
+   "gh_class": "Oxidizing Liquids",
+   "category": "2"
+  },
+  "H280": {
+   "en": "Warning Contains gas under pressure; may explode if heated.",
+   "pictograms": [
+    "gas_cylinder"
+   ],
+   "signal": "warning",
+   "gh_class": "Gases Under Pressure",
+   "category": "2, 3"
+  },
+  "H281": {
+   "en": "Warning Contains refrigerated gas; may cause cryogenic burns or injury.",
+   "pictograms": [
+    "gas_cylinder"
+   ],
+   "signal": "warning",
+   "gh_class": "Gases Under Pressure",
+   "category": "2, 3"
+  },
+  "H282": {
+   "en": "Danger Extremely flammable chemical under pressure: may explode if heated.",
+   "pictograms": [],
+   "signal": "danger",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "1"
+  },
+  "H283": {
+   "en": "Warning Flammable chemical under pressure: may explode if heated.",
+   "pictograms": [
+    "gas_cylinder"
+   ],
+   "signal": "warning",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "2"
+  },
+  "H284": {
+   "en": "Warning Chemical under pressure: may explode if heated.",
+   "pictograms": [],
+   "signal": "warning",
+   "gh_class": "Aerosols And Chemicals Under Pressure",
+   "category": "3"
+  },
+  "H290": {
+   "en": "Copyright@United Nations, 2019. All rights reserved.",
+   "pictograms": [
+    "corrosion"
+   ],
+   "signal": "warning",
+   "gh_class": "Corrosive To Metals",
+   "category": "3"
+  },
+  "H300": {
+   "en": "Fatal if swallowed.",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "2"
+  },
+  "H301": {
+   "en": "+ H311 Toxic if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and.",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "3"
+  },
+  "H302": {
+   "en": "+ H312 Harmful if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and.",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "4"
+  },
+  "H303": {
+   "en": "H304 May be fatal if swallowed and enters airways Aspiration hazard (chapter 3.10) 1 H305 May be harmful if swallowed and enters airways Aspiration hazard (chapter 3.10) 2.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "5"
+  },
+  "H304": {
+   "en": "H305 May be harmful if swallowed and enters airways Aspiration hazard (chapter 3.10) 2 H310 Fatal in contact with skin Acute toxicity, dermal (chapter 3.1) 1, 2.",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Repeated Exposure",
+   "category": "1"
+  },
+  "H305": {
+   "en": "H310 Fatal in contact with skin Acute toxicity, dermal (chapter 3.1) 1, 2 H311 Toxic in contact with skin Acute toxicity, dermal (chapter 3.1) 3.",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Repeated Exposure",
+   "category": "2"
+  },
+  "H310": {
+   "en": "Fatal in contact with skin.",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "2"
+  },
+  "H311": {
+   "en": "Toxic if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and acute toxicity dermal (chapter 3.1) 3.",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "3"
+  },
+  "H312": {
+   "en": "Harmful if swallowed or in contact with skin Acute toxicity, oral (chapter 3.1) and acute toxicity dermal (chapter 3.1) 4.",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "4"
+  },
+  "H313": {
+   "en": "H314 Causes severe skin burns and eye damage Skin corrosion/irritation (chapter 3.2) 1, 1A, 1B, 1C H315 Causes skin irritation Skin corrosion/irritation (chapter 3.2) 2.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "5"
+  },
+  "H314": {
+   "en": "Causes severe skin burns and eye damage Skin corrosion/irritation (chapter 3.2) 1, 1A, 1B.",
+   "pictograms": [
+    "corrosion"
+   ],
+   "signal": "danger",
+   "gh_class": "Skin Corrosion/Irritation",
+   "category": "1"
+  },
+  "H315": {
+   "en": "3b No pictogram Not required Warning Causes mild skin irritation H316 a Sub-categories may be applied where data are sufficient and where required by a competent authority. b Applies to some authorities.",
+   "pictograms": [
+    "corrosion"
+   ],
+   "signal": "not required",
+   "gh_class": "Skin Corrosion/Irritation",
+   "category": "2"
+  },
+  "H316": {
+   "en": "A Sub-categories may be applied where data are sufficient and where required by a competent authority. b Applies to some authorities.",
+   "pictograms": [
+    "corrosion"
+   ],
+   "signal": "not required",
+   "gh_class": "Skin Corrosion/Irritation",
+   "category": "2"
+  },
+  "H317": {
+   "en": "May cause an allergic skin reaction Sensitisation, skin (chapter 3.4) 1, 1A, 1B.",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Skin Sensitizer",
+   "category": "1"
+  },
+  "H318": {
+   "en": "Causes serious eye damage Serious eye damage/eye irritation.",
+   "pictograms": [
+    "corrosion"
+   ],
+   "signal": "not required",
+   "gh_class": "Serious Eye Damage/Eye Irritation",
+   "category": "1"
+  },
+  "H319": {
+   "en": "Causes serious eye irritation Serious eye damage/eye irritation.",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Serious Eye Damage/Eye Irritation",
+   "category": "1"
+  },
+  "H320": {
+   "en": "Causes skin and eye irritation Skin corrosion/irritation (chapter 3.2) and serious eye damage/eye irritation (chapter 3.3)",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Serious Eye Damage/Eye Irritation",
+   "category": "2B"
+  },
+  "H330": {
+   "en": "Fatal if inhaled.",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "1, 2"
+  },
+  "H331": {
+   "en": "Toxic in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) and acute toxicity, inhalation (chapter 3.1)",
+   "pictograms": [
+    "skull"
+   ],
+   "signal": "danger",
+   "gh_class": "Acute Toxicity",
+   "category": "3"
+  },
+  "H332": {
+   "en": "Harmful in contact with skin or if inhaled Acute toxicity, dermal (chapter 3.1) and acute toxicity, inhalation (chapter 3.1)",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "4"
+  },
+  "H333": {
+   "en": "H334 May cause allergy or asthma symptoms or breathing difficulties if inhaled Sensitisation, respiratory (chapter 3.4) 1, 1A, 1B.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Acute Toxicity",
+   "category": "5"
+  },
+  "H334": {
+   "en": "Not required Danger May cause allergy or asthma symptoms or breathing difficulties if inhaled.",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Respiratory Sensitizer",
+   "category": "1"
+  },
+  "H335": {
+   "en": "May cause respiratory irritation.",
+   "pictograms": [
+    "exclamation"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Single Exposure",
+   "category": "3"
+  },
+  "H336": {
+   "en": "May cause drowsiness or dizziness Specific target organ toxicity, single.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Single Exposure",
+   "category": "3"
+  },
+  "H340": {
+   "en": "It is conclusively proven that no other routes of exposure cause the hazard) Germ cell mutagenicity (chapter 3.5) 1, 1A, 1B.",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Germ Cell Mutagenicity",
+   "category": "1"
+  },
+  "H341": {
+   "en": "(state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Germ Cell Mutagenicity",
+   "category": "2"
+  },
+  "H350": {
+   "en": "Exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Carcinogenicity",
+   "category": "2"
+  },
+  "H351": {
+   "en": "If it is conclusively proven that no other routes of exposure cause the hazard) Carcinogenicity (chapter 3.6) 2.",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Carcinogenicity",
+   "category": "2"
+  },
+  "H360": {
+   "en": "(state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Toxic To Reproduction",
+   "category": ""
+  },
+  "H361": {
+   "en": "Child (state specific effect if known)(state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Toxic To Reproduction",
+   "category": "2"
+  },
+  "H362": {
+   "en": "May cause harm to breast-fed children Reproductive toxicity, effects on or via.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "Toxic To Reproduction",
+   "category": "2"
+  },
+  "H370": {
+   "en": "Organs affected, if known) (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Single Exposure",
+   "category": "1"
+  },
+  "H371": {
+   "en": "Organs affected, if known) (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Single Exposure",
+   "category": "2"
+  },
+  "H372": {
+   "en": "Repeated exposure (state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Repeated Exposure",
+   "category": "1"
+  },
+  "H373": {
+   "en": "Of exposure if it is conclusively proven that no other routes of exposure cause the hazard)",
+   "pictograms": [
+    "health"
+   ],
+   "signal": "not required",
+   "gh_class": "Specific Target O Rgan Toxicity Following Repeated Exposure",
+   "category": "2"
+  },
+  "H400": {
+   "en": "Very toxic to aquatic life Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "warning",
+   "gh_class": "A1.29 (A) Hazardous To The Aquat Ic Environment, Short-Term (Acute)",
+   "category": "2"
+  },
+  "H401": {
+   "en": "Toxic to aquatic life Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "not required",
+   "gh_class": "A1.29 (A) Hazardous To The Aquat Ic Environment, Short-Term (Acute)",
+   "category": "2"
+  },
+  "H402": {
+   "en": "Harmful to aquatic life Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "not required",
+   "gh_class": "A1.29 (A) Hazardous To The Aquat Ic Environment, Short-Term (Acute)",
+   "category": "2"
+  },
+  "H410": {
+   "en": "Very toxic to aquatic life with long lasting effects Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "warning",
+   "gh_class": "A1.29 (B) Hazardous To The Aqua Tic Environment, Long-Term (Chronic)",
+   "category": ""
+  },
+  "H411": {
+   "en": "Toxic to aquatic life with long lasting effects Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "no signal word",
+   "gh_class": "A1.29 (B) Hazardous To The Aqua Tic Environment, Long-Term (Chronic)",
+   "category": ""
+  },
+  "H412": {
+   "en": "Harmful to aquatic life with long lasting effects Hazardous to the aquatic environment.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "not required",
+   "gh_class": "A1.29 (B) Hazardous To The Aqua Tic Environment, Long-Term (Chronic)",
+   "category": ""
+  },
+  "H413": {
+   "en": "Toxic to aquatic life with long lasting effects H411 Chronic 3 No pictogram Not required No signal word Harmful to aquatic life with long lasting effects H412.",
+   "pictograms": [],
+   "signal": "not required",
+   "gh_class": "A1.29 (B) Hazardous To The Aqua Tic Environment, Long-Term (Chronic)",
+   "category": ""
+  },
+  "H420": {
+   "en": "Destroying ozone in the upper atmosphere Hazardous to the ozone layer (chapter 4.2) 1.",
+   "pictograms": [
+    "environment"
+   ],
+   "signal": "not required",
+   "gh_class": "Hazard To The Ozone Layer",
+   "category": "1"
+  }
+ },
+ "P": {
+  "P101": {
+   "en": "If medical advice is needed, have product container."
+  },
+  "P102": {
+   "en": "The following examples convey the meaning of precautionary sta tement."
+  },
+  "P103": {
+   "en": "P101 If medical advice is needed, have product container or label at hand. as appropriate Consumer products P102 Keep out of reach of children. as appropriate Consumer products."
+  },
+  "P200": {
+   "en": "Recommendations on the Transport of Dangerous Goods, Model Regulations, unless those chemicals under pressure."
+  },
+  "P202": {
+   "en": "Deleted P203 Obtain, read and follow all safety instructions."
+  },
+  "P203": {
+   "en": "Obtain, read and follow all safety instructions before use. P280."
+  },
+  "P206": {
+   "en": "Transport of Dangerous Goods, Model Regulations, unless those chemicals under pressure are subject to (slow) decomposition."
+  },
+  "P210": {
+   "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking."
+  },
+  "P211": {
+   "en": "Do not spray on an open flame or other ignition source. P251."
+  },
+  "P212": {
+   "en": "Avoid heating under confinement or reduction of the desensitizing agent. P230."
+  },
+  "P220": {
+   "en": "Keep away from clothing and other combustible materials. P280."
+  },
+  "P222": {
+   "en": "Do not allow contact with air."
+  },
+  "P223": {
+   "en": "Do not allow contact with water. Substances and mixtures which, in contact with."
+  },
+  "P230": {
+   "en": "Keep wetted with…."
+  },
+  "P231": {
+   "en": "+ P232 Handle and store contents under inert gas/."
+  },
+  "P232": {
+   "en": "Protect from moisture. Substances and mixtures which, in contact with."
+  },
+  "P233": {
+   "en": "Keep container tightly closed. P280 Wear protective gloves/protective clothing/eye."
+  },
+  "P234": {
+   "en": "Keep only in original packaging. P235 Keep cool."
+  },
+  "P235": {
+   "en": "Keep cool."
+  },
+  "P240": {
+   "en": "Ground and bond container and receiving equipment."
+  },
+  "P241": {
+   "en": "“ Use explosion-proof [electrical/ventilating/lighting/."
+  },
+  "P242": {
+   "en": "Use non-sparking tools. Flammable liquids (chapter 2.6) 1, 2, 3."
+  },
+  "P243": {
+   "en": "Take action to prevent static discharges. Flammable liquids (chapter 2.6) 1, 2, 3."
+  },
+  "P244": {
+   "en": "Keep valves and fittings free from oil and grease. P370 + P376."
+  },
+  "P250": {
+   "en": "Do not subject to grinding/shock/friction/…."
+  },
+  "P251": {
+   "en": "Do not pierce or burn, even after use. P410 + P412 Protect from sunlight. Do not exposeto."
+  },
+  "P260": {
+   "en": "Do not breathe dust/fume/gas/mist/ vapours/spray."
+  },
+  "P261": {
+   "en": "Avoid breathing dust/fume/gas/mist/ vapours/spray."
+  },
+  "P262": {
+   "en": "Do not get in eyes, on skin, or on clothing. Acute toxicity - dermal (chapter 3.1) 1, 2."
+  },
+  "P263": {
+   "en": "Avoid contact during pregnancy and while nursing. P264 Wash … thoroughly after handling."
+  },
+  "P264": {
+   "en": "Wash … thoroughly after handling. …Manufacturer/supplier or the competent authority to specify parts of the body to be washed after handling."
+  },
+  "P270": {
+   "en": "Do not eat, drink or smoke when using this product. P308 + P316."
+  },
+  "P271": {
+   "en": "Use only outdoors or in a well-ventilated area. P304 + P340 IF INHALED: Remove person to fresh air."
+  },
+  "P272": {
+   "en": "Contaminated work clothing should not be allowed out of the workplace. P280."
+  },
+  "P273": {
+   "en": "Avoid release to the environment."
+  },
+  "P280": {
+   "en": "Wear protective gloves/protective clothing/eye protection/face protection/hearing protection/."
+  },
+  "P282": {
+   "en": "Wear cold insulating gloves and either face shield or eye protection. P336 + P317."
+  },
+  "P283": {
+   "en": "Wear fire resistant or flame retardant clothing. P306 + P360 IF ON CLOTHING: Rinse immediately."
+  },
+  "P284": {
+   "en": "[In case of inadequate ventilation] wear respiratory protection."
+  },
+  "P301": {
+   "en": "“ IF SWALLOWED:” (for both aspiration hazard and for acute toxicity oral 4) is."
+  },
+  "P302": {
+   "en": "“ IF ON SKIN: ” and “ IF IN EYES: ” (for acute toxicity dermal 2 and."
+  },
+  "P303": {
+   "en": "Water, emit flammable gases (chapter 2.12) 1, 2 - use only “Immerse in cool water.” Text in square brackets should not be used."
+  },
+  "P304": {
+   "en": "+ P317 IF INHALED: Get medical help. Acute toxicity, inhalation (chapter 3.1) 5."
+  },
+  "P305": {
+   "en": "Serious eye damage (chapter 3.3) 1 Eye irritation (chapter 3.3) 2/2A, 2B P306 IF ON CLOTHING: Oxidizing liquids (chapter 2.13) 1 Oxidizing solids (chapter 2.14) 1."
+  },
+  "P306": {
+   "en": "IF ON CLOTHING: Oxidizing liquids (chapter 2.13) 1 Oxidizing solids (chapter 2.14) 1."
+  },
+  "P308": {
+   "en": "Route of exposure is triggered multiple times it should only be included once; (c) Where different medical resp onse statements are triggered for the same route of exposure, then P316 “ Get emergency medical help immediately ” should have priority over P317 “ Get."
+  },
+  "P310": {
+   "en": "(chapter 3.8) 1, 2."
+  },
+  "P313": {
+   "en": "Deleted Copyright@United Nations, 2019. All rights reserved."
+  },
+  "P315": {
+   "en": "Deleted P316 Get emergency medical help immediately. Acute toxicity, oral (chapter 3.1) 1, 2, 3 Competent Authority or manufacturer / supplier."
+  },
+  "P316": {
+   "en": "Get emergency medical help immediately. Competent Authority or manufacturer / supplier may add, ‘Call' followed by the appropriate emergency."
+  },
+  "P317": {
+   "en": "Get medical help."
+  },
+  "P318": {
+   "en": "IF exposed or concerned, get medical advice. P405 Store lockedup."
+  },
+  "P319": {
+   "en": "Get medical help if you feel unwell. P501 Dispose of contents/container to."
+  },
+  "P320": {
+   "en": "Specific treatment is urgent (see."
+  },
+  "P321": {
+   "en": "Specific treatment (see."
+  },
+  "P330": {
+   "en": "P331 Do NOT induce vomiting. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C Aspiration hazard (chapter 3.10) 1, 2 P332 If skin irritation occurs: Skin irritation (chapter 3.2) 2, 3."
+  },
+  "P331": {
+   "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C."
+  },
+  "P332": {
+   "en": "P333 If skin irritation or rash occurs: Skin sensitization (chapter 3.4) 1, 1A, 1B P334 Immerse in cool water [or wrap in wet bandages]. Pyrophoric liquids (chapter 2.9) 1."
+  },
+  "P333": {
+   "en": "P333 If skin irritation or rash occurs: Skin sensitization (chapter 3.4) 1, 1A, 1B P334 Immerse in cool water [or wrap in wet bandages]. Pyrophoric liquids (chapter 2.9) 1."
+  },
+  "P334": {
+   "en": "IF ON SKIN: Brush off loose particles from skin. Immerse in cool water [or wrap in wet bandages]. Pyrophoric solids (chapter 2.10) 1."
+  },
+  "P335": {
+   "en": "Brush off loose particles from skin. Pyrophoric solids (chapter 2.10) 1."
+  },
+  "P336": {
+   "en": "A3.2.5.4.2 Precautiona ry statements setting out other relevant responses suchas."
+  },
+  "P337": {
+   "en": "+ P317 If eye irritation persists: Get medical help. Eye irritation (chapter 3.3) 2/2A, 2B."
+  },
+  "P338": {
+   "en": "IF IN EYES: Immediately rinse with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing."
+  },
+  "P340": {
+   "en": "IF INHALED: Remove person to fresh air and keep comfortable for breathing. Acute toxicity, inhalation (chapter 3.1) 1, 2, 3, 4."
+  },
+  "P342": {
+   "en": "If experiencing respiratory symptoms: Respiratory sensitization (chapter 3.4) 1, 1A, 1B."
+  },
+  "P351": {
+   "en": "Rinse cautiously with water for several minutes. Eye irritation (chapter 3.3) 2/2A, 2B."
+  },
+  "P352": {
+   "en": "IF ON SKIN: Wash with plenty of water/."
+  },
+  "P353": {
+   "en": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse affected areas with water [or shower]."
+  },
+  "P354": {
+   "en": "Immediately rinse with water for several minutes. Skin corrosion (chapter 3.2) 1, 1A, 1B, 1C Serious eye damage (chapter 3.3) 1."
+  },
+  "P360": {
+   "en": "IF ON CLOTHING: Rinse immediately contaminated clothing and skin with plenty of water before removing clothes."
+  },
+  "P361": {
+   "en": "Take off immediately all contaminated clothing. Flammable liquids (chapter 2.6) 1, 2, 3."
+  },
+  "P362": {
+   "en": "Take off contaminated clothing. Acute toxicity, dermal (chapter 3.1) 4."
+  },
+  "P363": {
+   "en": "Wash contaminated clothing before reuse. P304 + P340 IF INHALED: Remove person to fresh air and keep."
+  },
+  "P364": {
+   "en": "Take off immediately all contaminated clothing and wash it before reuse. Acute toxicity, dermal (chapter 3.1) 1, 2, 3."
+  },
+  "P370": {
+   "en": "(compatibility group S) in transport packaging. Self-reactive substances and mixtures (chapter 2.8) Type A Organic peroxides (chapter 2.15) Type A."
+  },
+  "P371": {
+   "en": "In case of major fire and large quantities: Oxidizing liquids (chapter 2.13) 1."
+  },
+  "P372": {
+   "en": "Explosion risk. Explosives (chapter 2.1) Unstable explosive."
+  },
+  "P373": {
+   "en": "In case of fire: Explosion risk. Evacuate area. DO NOT fight fire when fire reaches explosives. Explosives (chapter 2.1) Unstable explosives."
+  },
+  "P375": {
+   "en": "In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion."
+  },
+  "P376": {
+   "en": "In case of fire: Stop leak if safe to do so. Oxidizing gases (chapter 2.4) 1 P370."
+  },
+  "P377": {
+   "en": "Leaking gas fire: Do not extinguish, unless leak can be stopped safely. P381."
+  },
+  "P378": {
+   "en": "In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion. [Use…to extinguish]. Self-reactive substances and mixtures (chapter 2.8) Type B."
+  },
+  "P380": {
+   "en": "+ P375 In case of major fire and large quantities: Evacuate."
+  },
+  "P381": {
+   "en": "In case of leakage, eliminate all ignition sources. P403."
+  },
+  "P390": {
+   "en": "Absorb spillage to prevent material damage. Corrosive to metals (chapter 2.16) 1."
+  },
+  "P391": {
+   "en": "Collect spillage. P501 Dispose of contents/container to."
+  },
+  "P401": {
+   "en": "Store in accordance with… …Manufacturer/supplier or the competent authority to specify local/regional/."
+  },
+  "P402": {
+   "en": "+ P404 Store in a dry place. Store in a closed container. Substances and mixtures which, in contact with."
+  },
+  "P403": {
+   "en": "Store in a well-ventilated place. - except for temperature controlled self- reactive substances and mixturesor."
+  },
+  "P404": {
+   "en": "Store in a dry place. Store in a closed container. Substances and mixtures which, in contact with water, emit flammable gases (chapter 2.12) 1, 2, 3."
+  },
+  "P405": {
+   "en": "Store locked up. P501 Dispose of contents/container to."
+  },
+  "P406": {
+   "en": "Store in a corrosion resistant/."
+  },
+  "P407": {
+   "en": "Maintain air gap between stacks or pallets. Self-heating substances and mixtures (chapter 2.11) 1, 2."
+  },
+  "P410": {
+   "en": "Protect from sunlight. P411 Store at temperatures not exceeding."
+  },
+  "P411": {
+   "en": "P240 Ground and bond container and receiving equipment."
+  },
+  "P412": {
+   "en": "Protect from sunlight. Do not expose to temperatures exceeding 50 °C/122 °F. Aerosols (chapter 2.3) 1, 2, 3."
+  },
+  "P413": {
+   "en": "P280 Wear protective gloves/protective clothing/eye protection/face protection/hearing protection/."
+  },
+  "P420": {
+   "en": "Store separately. P501 Dispose of contents/container to."
+  },
+  "P501": {
+   "en": "Dispose of contents/container to."
+  },
+  "P502": {
+   "en": "Information on recovery or recycling. Hazardous to the ozone layer (chapter 4.2) 1 Copyright@United Nations, 2019. All rights reserved."
+  },
+  "P503": {
+   "en": "Refer to."
+  }
+ },
+ "P_MATRIX": {}
+}
