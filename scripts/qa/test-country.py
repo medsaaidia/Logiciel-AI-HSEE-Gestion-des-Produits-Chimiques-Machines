@@ -181,5 +181,5 @@ for path, ckx in [('/login', None), ('/chemicals', ck), ('/sds', ck), ('/complia
     st, _, _ = call(path, ckx)
     check(st == 200, f'GET {path} → {st}')
 
-print('\n' + ('❌ %d FAILURE(S): %s' % (len(fails), fails) if fails else '✅ ALL COUNTRY-MANAGER DASHBOARD CHECKS PASSED'))
+print(f"\n{f'❌ {len(fails):d} FAILURE(S): {fails!s}' if fails else '✅ ALL COUNTRY-MANAGER DASHBOARD CHECKS PASSED'}")
 sys.exit(1 if fails else 0)
