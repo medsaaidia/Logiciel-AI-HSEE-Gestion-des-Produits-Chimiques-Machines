@@ -65,7 +65,7 @@ def paint_of(el):
     def c(v):
         try:
             col = Color(v)
-            return ("#%02x%02x%02x" % (col.red, col.green, col.blue)) if col is not None and col.hex is not None else None
+            return (f"#{col.red:02x}{col.green:02x}{col.blue:02x}") if col is not None and col.hex is not None else None
         except Exception:
             s = str(v or "").strip().lower()
             return s if re.fullmatch(r"#[0-9a-f]{6}", s) else None
