@@ -106,7 +106,7 @@ def phrase_of(s: str) -> str:
 
 def junky(s: str) -> bool:
     """True when a text fragment is table scaffolding rather than a phrase."""
-    w = [t for t in re.findall(r"[A-Za-zÀ-ÿ]+", s)]
+    w = list(re.findall(r"[A-Za-zÀ-ÿ]+", s))
     if len(s) < 14 or not w:
         return True
     return sum(1 for t in w if t.lower() in JUNK_WORDS) >= max(2, len(w) // 2)
