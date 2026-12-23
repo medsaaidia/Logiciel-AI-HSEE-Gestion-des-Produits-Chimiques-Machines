@@ -28,15 +28,6 @@ export const PUT = secured(EDIT_ROLES, async (req: NextRequest, { params, user }
   if (!existing) return bad('Location not found', 404);
   assertSite(user, existing.site_code);   // another plant's store
   const b = await readJson(req);
-  {
-    const { managedZoneIds } = await import('@/lib/scope');
-    const zones = managedZoneIds(user);
-    if (zones) {
-      if (!zones.includes(existing.id)) return bad('Hors de votre périmètre : vous n’êtes pas responsable de ce local.', 403);
-      if (b.manager_user_id !== undefined || b.site_code !== undefined)
-        return bad('Seul un correspondant HSEE peut changer le responsable de zone ou la plante.', 403);
-    }
-  }
   const sets: string[] = []; const args: any[] = []; const changes: any = {};
   for (const [f, kind] of Object.entries(FIELDS)) {
     if (b[f] === undefined) continue;
@@ -46,14 +37,19 @@ export const PUT = secured(EDIT_ROLES, async (req: NextRequest, { params, user }
     sets.push(`${f} = ?`); args.push(v);
     if ((existing as any)[f] !== v) changes[f] = { from: (existing as any)[f], to: v };
   }
-  if (FIELDS.manager_user_id && b.manager_user_id) {
-    const who = get<{ id: number; name: string; email: string }>('SELECT id, name, email FROM users WHERE id = ? AND active = 1', Number(b.manager_user_id));
+  if (b.manager_user_id) {
+    const who = get<{ id: number; name: string; email: string; site_code: string | null }>(
+      'SELECT id, name, email, site_code FROM users WHERE id = ? AND active = 1', Number(b.manager_user_id)
+    );
     if (!who) return bad('Compte introuvable ou inactif : le responsable de zone doit être un compte actif.');
+    if (who.site_code && who.site_code !== existing.site_code) {
+      return bad('Le responsable de zone doit appartenir au même site que la zone.', 403);
+    }
   }
-  await onWrite({ site: existing.site_code, userId: user.id ?? null });   // an unassigned zone must not stay silent
   if (!sets.length) return ok({ item: existing });
   sets.push(`updated_at = datetime('now')`);
   run(`UPDATE locations SET ${sets.join(', ')} WHERE id = ?`, ...args, Number(id));
+  await onWrite({ site: existing.site_code, userId: user.id ?? null });   // evaluate alerts on updated state
   const item = get('SELECT * FROM locations WHERE id = ?', Number(id));
   logAudit({ userId: user.id, userName: user.name, action: 'update', entityType: 'location', entityId: Number(id), entityLabel: `${existing.code} — ${existing.name}`, details: { changes } });
   return ok({ item });

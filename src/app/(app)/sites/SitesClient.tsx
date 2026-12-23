@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { fetchOk } from '@/lib/fetcher';
 import { Badge, Button, Card, ErrorState, Field, Input, Skeleton, useToast } from '@/components/ui';
-import { canEdit } from '@/lib/roles';
+import { canManage } from '@/lib/roles';
 import { cn, formatDate } from '@/lib/utils';
 
 import { useLang } from "@/components/lang";
@@ -32,7 +32,7 @@ const FIELDS: { key: keyof Emergency; label: string; hint: string }[] = [
 export default function SitesClient({ role }: { role: string }) {
   const { tr } = useLang();
   const toast = useToast();
-  const editable = canEdit(role as any);
+  const editable = canManage(role as any);
 
   const [items, setItems] = useState<SiteRow[]>([]);
   const [drafts, setDrafts] = useState<Record<string, Emergency>>({});

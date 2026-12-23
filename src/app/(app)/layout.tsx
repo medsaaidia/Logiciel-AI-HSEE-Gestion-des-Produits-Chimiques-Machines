@@ -12,11 +12,12 @@ export const metadata: Metadata = {
 
 import AlertPump from '@/components/alert-pump';
 import AiDrawer from '@/components/ai-drawer';
+import { canEditStock } from '@/lib/roles';
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const user = await getSessionUser();
   if (!user) redirect('/login');
-  return <Shell user={user}>{children}      <AlertPump />
+  return <Shell user={user}>{children}      {canEditStock(user.role) && <AlertPump />}
       <AiDrawer />
       </Shell>;
 }

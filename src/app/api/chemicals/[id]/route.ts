@@ -42,6 +42,16 @@ export const PUT = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { params, 
   if (body.ref && body.ref !== existing.ref) return bad('Reference cannot be changed');
   // a plant-bound account may not move a product into (or out of) its own plant
   if (body.site_code !== undefined) assertSite(user, body.site_code);
+  const targetSite = body.site_code !== undefined ? String(body.site_code) : existing.site_code;
+  const targetLocId = body.location_id !== undefined
+    ? (body.location_id === '' || body.location_id === null ? null : Number(body.location_id))
+    : existing.location_id;
+  if (targetLocId !== null) {
+    if (!Number.isInteger(targetLocId) || targetLocId <= 0) return bad('location_id invalide', 400);
+    const loc = get<{ site_code: string }>('SELECT site_code FROM locations WHERE id = ?', targetLocId);
+    if (!loc) return bad('Zone de stockage introuvable', 404);
+    if (loc.site_code !== targetSite) return bad('La zone de stockage doit appartenir au même site que le produit.', 403);
+  }
 
   const sets: string[] = [];
   const args: any[] = [];

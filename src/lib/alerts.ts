@@ -286,7 +286,7 @@ export async function sweep(opts: { site?: string | null; force?: boolean; userI
     out.resolved++;
   }
   out.pendingZones = alerts.filter(a => a.kind === 'stock_review_due').length;
-  const flush = smtpConfigured() ? await flushOutbox(60) : { sent: 0, failed: 0, skipped: 0 };
+  const flush = smtpConfigured() ? await flushOutbox(60, opts.site ?? null) : { sent: 0, failed: 0, skipped: 0 };
   out.mailed.sent += flush.sent; out.mailed.failed += flush.failed; out.mailed.skipped += flush.skipped;
   return out;
 }

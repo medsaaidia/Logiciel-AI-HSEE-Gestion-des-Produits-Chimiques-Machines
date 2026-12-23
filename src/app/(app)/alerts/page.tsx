@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation';
 import { getSessionUser } from '@/lib/auth';
 import { all, get } from '@/lib/db';
 import { effSite } from '@/lib/scope';
@@ -14,7 +15,8 @@ export const dynamic = 'force-dynamic';
 
 export default async function AlertsPage() {
   const user = await getSessionUser();
-  const site = effSite(user ?? null, null);
+  if (!user) redirect('/login');
+  const site = effSite(user, null);
   const alerts = currentAlerts(site).map(a => ({
     kind: a.kind, severity: a.severity, title: a.title, detail: a.detail, href: a.href, site: a.site,
     recipients: recipientsFor(a).map(r => ({ name: r.name || r.email, email: r.email, role: r.role })),

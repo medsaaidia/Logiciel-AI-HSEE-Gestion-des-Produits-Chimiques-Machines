@@ -94,6 +94,11 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { user })
   }
   for (const f of ['nfpa_h','nfpa_f','nfpa_r']) vals[f] = Number(body[f] ?? 0);
   for (const f of ['supplier_id','location_id']) vals[f] = body[f] ? Number(body[f]) : null;
+  if (vals.location_id) {
+    const loc = get<{ site_code: string }>('SELECT site_code FROM locations WHERE id = ?', vals.location_id);
+    if (!loc) return bad('Zone de stockage introuvable', 404);
+    if (loc.site_code !== vals.site_code) return bad('La zone de stockage doit appartenir au même site que le produit.', 403);
+  }
   for (const f of ['quantity','min_quantity','capacity','temp_min','temp_max']) vals[f] = body[f] === '' || body[f] === undefined ? null : Number(body[f]);
   for (const f of ['pictograms','h_statements','p_statements','ppe']) vals[f] = JSON.stringify(body[f] ?? []);
   for (const f of ['first_aid','emergency','environmental','disposal_method']) vals[f] = JSON.stringify(body[f] ?? {});

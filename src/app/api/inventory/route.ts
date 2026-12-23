@@ -1,11 +1,10 @@
 import { NextRequest } from 'next/server';
 import { all, get, run, syncChemicalQuantity, tx } from '@/lib/db';
 import { STOCK_EDIT_ROLES } from '@/lib/auth';
-import { assertZone } from '@/lib/scope';
 import { onWrite } from '@/lib/alerts';
 import { logAudit } from '@/lib/audit';
 import { bad, ok, readJson, secured } from '@/lib/api';
-import { siteScope, own } from '@/lib/scope';
+import { assertZone, own, siteScope, zoneClause } from '@/lib/scope';
 import type { InventoryRow } from '@/lib/types';
 
 export const GET = secured([], async (req: NextRequest, { user }) => {
@@ -16,6 +15,7 @@ export const GET = secured([], async (req: NextRequest, { user }) => {
   const chemical = p.get('chemical');
   const where: string[] = []; const args: any[] = [];
   { const own_ = siteScope(user); if (own_) { where.push('c.site_code = ?'); args.push(own_); } }
+  { const z = zoneClause(user, 'i.location_id'); if (z.where) { where.push(z.where); args.push(...z.params); } }
   if (q) { where.push('(c.name_en LIKE ? OR c.ref LIKE ? OR c.cas_number LIKE ? OR i.batch_no LIKE ?)'); const like = `%${q}%`; args.push(like, like, like, like); }
   if (location) { where.push('i.location_id = ?'); args.push(Number(location)); }
   if (chemical) { where.push('i.chemical_id = ?'); args.push(Number(chemical)); }
@@ -43,7 +43,8 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { user })
   const chem = get<any>('SELECT * FROM chemicals WHERE id = ?', chemicalId);
   if (!chem) return bad('Chemical not found', 404);
   own.chemical(user, chemicalId);      // stock can only be received on a visible chemical
-  own.location(user, locationId);      // …into a location of the same plant
+  const loc = own.location(user, locationId);      // …into a location of the same plant
+  if (loc.site_code !== chem.site_code) return bad('La zone de stockage doit appartenir au même site que le produit.', 403);
   assertZone(user, locationId);          // a zone responsible may only stock their own zones
   const qty = Number(b.quantity ?? 0);
   if (qty < 0) return bad('Quantity must be ≥ 0');

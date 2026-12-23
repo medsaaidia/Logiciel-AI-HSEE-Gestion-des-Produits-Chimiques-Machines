@@ -113,10 +113,12 @@ export async function deliver(id: number): Promise<boolean> {
   }
 }
 
-/** Retry everything still queued/failed (called by the sweep, the flush button and the scheduler). */
-export async function flushOutbox(limit = 40): Promise<{ sent: number; failed: number; skipped: number }> {
+/** Retry everything still queued/failed (optionally scoped to one plant). */
+export async function flushOutbox(limit = 40, site?: string | null): Promise<{ sent: number; failed: number; skipped: number }> {
   const rows = all<{ id: number; status: string }>(
-    `SELECT id, status FROM mail_outbox WHERE status IN ('queued','failed') ORDER BY id LIMIT ?`, limit
+    `SELECT id, status FROM mail_outbox WHERE status IN ('queued','failed')${site ? ' AND site = ?' : ''} ORDER BY id LIMIT ?`,
+    ...(site ? [site] : []),
+    limit
   );
   let sent = 0, failed = 0, skipped = 0;
   for (const r of rows) {

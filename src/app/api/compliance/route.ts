@@ -2,11 +2,14 @@ import { NextRequest } from 'next/server';
 import { all } from '@/lib/db';
 import { ok, secured } from '@/lib/api';
 import { chemicalCompliance, collectAlerts, locationCompliance } from '@/lib/compliance';
+import { assertSite, effSite } from '@/lib/scope';
 import { isSite } from '@/lib/sites';
 
-export const GET = secured([], async (req: NextRequest) => {
+export const GET = secured([], async (req: NextRequest, { user }) => {
   const sp = req.nextUrl.searchParams.get('site');
-  const site = sp && isSite(sp) ? sp : undefined;
+  if (sp && !isSite(sp)) return ok({ error: 'Unknown plant' }, { status: 400 });
+  assertSite(user, sp ?? null);
+  const site = effSite(user, sp) ?? undefined;
   const locations = locationCompliance(site);
   const chemicals = chemicalCompliance(site ? all<any>('SELECT * FROM chemicals WHERE site_code = ? ORDER BY ref', site) : undefined, site);
   const summary = {
