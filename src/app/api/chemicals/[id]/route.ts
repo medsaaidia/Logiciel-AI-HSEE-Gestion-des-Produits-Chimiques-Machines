@@ -1,7 +1,6 @@
 import { NextRequest } from 'next/server';
 import fs from 'node:fs';
-import { uploadFile } from '@/lib/db';
-import { all, get, run } from '@/lib/db';
+import { all, get, run, tx, uploadFile } from '@/lib/db';
 import { MANAGE_ROLES, EDIT_ROLES, STOCK_EDIT_ROLES } from '@/lib/auth';
 import { logAudit, diff } from '@/lib/audit';
 import { bad, ok, readJson, secured } from '@/lib/api';
@@ -14,7 +13,11 @@ export const GET = secured([], async (_req: NextRequest, { params, user }) => {
   const guarded = own.chemical(user, Number(id));
   const item = get<any>('SELECT * FROM chemicals WHERE id = ?', Number(id));
   if (!item) return bad('Chemical not found', 404);
-  const sds = get<any>('SELECT * FROM sds_documents WHERE chemical_id = ? ORDER BY id DESC', Number(id));
+  const sds = get<any>(
+    `SELECT * FROM sds_documents WHERE chemical_id = ?
+     ORDER BY CASE WHEN status = 'current' THEN 0 ELSE 1 END, id DESC LIMIT 1`,
+    Number(id)
+  );
   const inventory = get<any>('SELECT * FROM inventories WHERE chemical_id = ? ORDER BY id DESC LIMIT 1', Number(id));
   const ingredients = all<any>('SELECT * FROM ingredients WHERE chemical_id = ? ORDER BY sort, id', Number(id));
   const audit = get<any>('SELECT COUNT(*) as n FROM audit_log WHERE entity_type = ? AND entity_id = ?', 'chemical', Number(id));
@@ -107,14 +110,25 @@ export const DELETE = secured(MANAGE_ROLES, async (_req: NextRequest, { params, 
   const existing = get<Chemical>('SELECT * FROM chemicals WHERE id = ?', Number(id));
   if (!existing) return bad('Chemical not found', 404);
   assertSite(user, existing.site_code);   // 403 for another plant's row
-  const photo = get<{file_path:string}>('SELECT file_path FROM chemical_photos WHERE chemical_id = ?', Number(id));
-  run('DELETE FROM chemicals WHERE id = ?', Number(id));
+  const photo = get<{ file_path: string }>('SELECT file_path FROM chemical_photos WHERE chemical_id = ?', Number(id));
+  const sdsDocs = all<{ file_path: string }>('SELECT file_path FROM sds_documents WHERE chemical_id = ?', Number(id));
+  tx(() => {
+    run('DELETE FROM chemicals WHERE id = ?', Number(id));
+  });
   if (photo?.file_path && /^chemical-photo-\d+-[a-f0-9-]+\.jpg$/.test(photo.file_path)) {
-    const file=uploadFile(photo.file_path); if(file) { try { fs.unlinkSync(file); } catch { /* orphan reported in backup checks */ } }
+    const file = uploadFile(photo.file_path);
+    if (file) { try { fs.unlinkSync(file); } catch { /* orphan reported in backup checks */ } }
+  }
+  for (const d of sdsDocs) {
+    if (!d.file_path) continue;
+    const stillUsed = get('SELECT id FROM sds_documents WHERE file_path = ? LIMIT 1', d.file_path);
+    if (stillUsed) continue;
+    const file = uploadFile(d.file_path);
+    if (file) { try { fs.unlinkSync(file); } catch { /* orphan reported in backup checks */ } }
   }
   logAudit({
     userId: user.id, userName: user.name, action: 'delete', entityType: 'chemical', entityId: existing.id,
-    entityLabel: `${existing.ref} — ${existing.name_en}`, details: { ref: existing.ref },
+    entityLabel: `${existing.ref} — ${existing.name_en}`, details: { ref: existing.ref, sds_files_checked: sdsDocs.length },
   });
   return ok({ success: true });
 });

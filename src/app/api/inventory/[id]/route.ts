@@ -35,7 +35,9 @@ export const PUT = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { params, 
   const b = await readJson(req);
 
   const wantsQty = b.quantity !== undefined;
-  if (wantsQty && Number(b.quantity) < 0) return bad('Quantity must e ≥ 0');
+  if (wantsQty && (!Number.isFinite(Number(b.quantity)) || Number(b.quantity) < 0)) {
+    return bad('Quantity must be a finite number ≥ 0');
+  }
   const newLoc = b.location_id === undefined ? null : Number(b.location_id);
   const targetLoc = newLoc !== null ? own.location(user, newLoc) : null;
   if (newLoc !== null) {

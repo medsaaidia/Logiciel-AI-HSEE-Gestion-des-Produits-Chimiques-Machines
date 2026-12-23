@@ -47,7 +47,7 @@ export function mailFrom(): string {
 }
 
 export function smtpConfigured(): boolean {
-  return /^[a-z+]+:\/\//i.test(smtpUrl());
+  return /^smtps?:\/\//i.test(smtpUrl());
 }
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -98,9 +98,9 @@ export async function deliver(id: number): Promise<boolean> {
     if (typeof factory !== 'function') throw new Error('nodemailer sans createTransport');
     const transport = factory(smtpUrl());
     await transport.sendMail({
-      from: mailFrom(),
-      to: row.to_name ? `"${row.to_name}" <${row.to_addr}>` : row.to_addr,
-      subject: row.subject,
+      from: formatAddressHeader(mailFrom()),
+      to: row.to_name ? `${stripHeader(row.to_name).replace(/"/g, "'")} <${stripHeader(row.to_addr)}>` : stripHeader(row.to_addr),
+      subject: stripHeader(row.subject),
       text: row.body,
       html: row.html ?? undefined,
     });
@@ -129,8 +129,11 @@ export async function flushOutbox(limit = 40, site?: string | null): Promise<{ s
 }
 
 export function markSent(id: number, by?: string): boolean {
-  const res = run(`UPDATE mail_outbox SET status = 'sent', sent_at = datetime('now'), transport = COALESCE(transport,'outbox'), error = NULL, body = body || '' WHERE id = ?`, id);
-  if (by) run('UPDATE mail_outbox SET to_name = COALESCE(to_name, ?) WHERE id = ?', `marqué envoyé par ${by}`, id);
+  const note = by ? `outbox (marqué envoyé par ${stripHeader(by)})` : null;
+  const res = run(
+    `UPDATE mail_outbox SET status = 'sent', sent_at = datetime('now'), transport = COALESCE(?, transport, 'outbox'), error = NULL WHERE id = ?`,
+    note, id
+  );
   return res.changes > 0;
 }
 
@@ -156,14 +159,25 @@ export function listMail(opts: { status?: string | null; site?: string | null; l
     ORDER BY id DESC LIMIT ?`, ...args, Math.min(200, Math.max(1, opts.limit ?? 60)));
 }
 
-const b64header = (s: string) => `=?UTF-8?B?${Buffer.from(s, 'utf8').toString('base64')}?=`;
+const stripHeader = (s: string) => String(s ?? '').replace(/[\r\n]+/g, ' ').trim();
+const b64header = (s: string) => `=?UTF-8?B?${Buffer.from(stripHeader(s), 'utf8').toString('base64')}?=`;
 const b64body = (s: string) => (Buffer.from(s, 'utf8').toString('base64').match(/.{1,76}/g) ?? []).join('\r\n');
+
+function formatAddressHeader(raw: string): string {
+  const clean = stripHeader(raw);
+  const m = clean.match(/^(.*?)\s*<([^<>]+)>$/);
+  if (!m) return clean;
+  const display = m[1].replace(/^"|"$/g, '').trim();
+  const addr = stripHeader(m[2]);
+  return display ? `${b64header(display)} <${addr}>` : `<${addr}>`;
+}
 
 /** RFC 822 document — opens in Outlook/Thunderbird as a real, sendable message. */
 export function emlDocument(row: OutboxRow): string {
-  const to = row.to_name ? `=?UTF-8?B?${Buffer.from(row.to_name, 'utf8').toString('base64')}?=<${row.to_addr}>` : row.to_addr;
+  const addr = stripHeader(row.to_addr);
+  const to = row.to_name ? `${b64header(row.to_name)} <${addr}>` : addr;
   return [
-    `From: ${b64header(mailFrom().replace(/^(.*)\s*<(.*)>$/, '$1 <$2>'))}`,
+    `From: ${formatAddressHeader(mailFrom())}`,
     `To: ${to}`,
     `Subject: ${b64header(row.subject)}`,
     `Date: ${new Date(row.created_at.replace(' ', 'T') + 'Z').toUTCString()}`,

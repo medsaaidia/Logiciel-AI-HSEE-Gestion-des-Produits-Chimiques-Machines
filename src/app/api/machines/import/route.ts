@@ -80,7 +80,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   const sheet = flag(form.get("sheet"), "") || undefined;
   const headerRow = Number(flag(form.get("header_row"), "0")) || undefined;
   // « toutes les feuilles » : un inventaire d'établissement tient rarement dans un seul feuillet
-  const allSheets = ["1", "true", "toutes", "toutes", "all", "*"].includes(flag(form.get("feuilles"), "").toLowerCase());
+  const allSheets = ["1", "true", "toutes", "all", "*"].includes(flag(form.get("feuilles"), "").toLowerCase());
   const { columns, error: columnsError } = parseColumnsFlag(flag(form.get("colonnes"), ""));
   if (columnsError) return bad(columnsError);
   const onExisting = flag(form.get("on_existing"), "update");
@@ -143,7 +143,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
     });
     return ok({ item: summary });
   } catch (e: any) {
-    const status = e instanceof Error && /40[0-9]/.test(String(e.message)) ? 400 : 400;
+    const status = typeof e?.status === "number" && e.status >= 400 && e.status < 500 ? e.status : 400;
     return bad(String(e?.message ?? e).slice(0, 400), status);
   }
 });

@@ -67,8 +67,11 @@ export function bytesLabel(n: number): string {
 }
 
 export function csvEscape(v: any): string {
-  const s = v === null || v === undefined ? '' : String(v);
-  return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  const raw = v === null || v === undefined ? '' : String(v);
+  // Neutralize spreadsheet formula injection (=, +, -, @, TAB, CR) on non-numeric strings.
+  const isNumeric = typeof v === 'number' ? Number.isFinite(v) : /^[+-]?\d+(\.\d+)?$/.test(raw);
+  const s = !isNumeric && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
+  return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
 }
 
 export function toCsv(headers: string[], rows: any[][]): string {

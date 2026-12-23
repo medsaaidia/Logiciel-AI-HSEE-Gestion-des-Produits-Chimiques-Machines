@@ -18,10 +18,12 @@ export const GET = secured([], async (req: NextRequest, { user: actor }) => {
   const whereSql = (where.length ? 'WHERE ' + where.join(' AND ') : 'WHERE 1=1') + scope.sql;
   const scopeArgs = scope.params;
   const total = get<{ n: number }>(`SELECT COUNT(*) n FROM audit_log a ${whereSql}`, ...args, ...scopeArgs)?.n ?? 0;
-  const limit = Math.min(300, Math.max(1, Number(p.get('limit') ?? 100)));
+  const rawLimit = Number(p.get('limit'));
+  const limit = Math.min(300, Math.max(1, Number.isFinite(rawLimit) && rawLimit > 0 ? Math.trunc(rawLimit) : 100));
   // sans décalage, un journal de 6 822 lignes restait borné à ses 300 plus récentes : les faits plus
   // anciens — ceux qu'on vient justement chercher en revue — étaient inaccessibles depuis l'écran
-  const page = Math.max(1, Number(p.get('page') ?? 1));
+  const rawPage = Number(p.get('page'));
+  const page = Math.max(1, Number.isFinite(rawPage) && rawPage > 0 ? Math.trunc(rawPage) : 1);
   const items = all(`SELECT a.* FROM audit_log a ${whereSql} ORDER BY a.id DESC LIMIT ? OFFSET ?`,
     ...args, ...scopeArgs, limit, (page - 1) * limit);
   const facets = {

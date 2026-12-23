@@ -23,7 +23,9 @@ export const POST = secured(ADMIN_ROLES, async (req: NextRequest, { user }) => {
   if (!name || !email || !password) return bad('Name, email and password are required');
   if (password.length < 8) return bad('Password must be at least 8 characters');
   if (get('SELECT id FROM users WHERE email = ?', email)) return bad('Email already registered');
-  const role = (ALL_ROLES as string[]).includes(b.role) ? b.role : 'operator';
+  const requestedRole = b.role === undefined ? 'operator' : String(b.role);
+  if (!(ALL_ROLES as string[]).includes(requestedRole)) return bad('Invalid role');
+  const role = requestedRole;
   const site = plantOf(role, b.site_code);
   const hash = await hashPassword(password);
   const res = run(

@@ -222,14 +222,15 @@ function initSchema(db: Database.Database) {
 
     CREATE TABLE IF NOT EXISTS translation_memory (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    source_hash TEXT NOT NULL UNIQUE,
+    source_hash TEXT NOT NULL,
     source_lang TEXT NOT NULL DEFAULT '',
     target_lang TEXT NOT NULL,
     source_text TEXT NOT NULL,
     target_text TEXT NOT NULL,
     engine TEXT NOT NULL DEFAULT 'glossary',
     reviewed INTEGER NOT NULL DEFAULT 0,
-    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+    created_at TEXT NOT NULL DEFAULT (datetime('now')),
+    UNIQUE(source_hash, target_lang)
   );
 
 CREATE TABLE IF NOT EXISTS stock_reviews (
@@ -580,6 +581,30 @@ export function getDb(): Database.Database {
     db.exec(`CREATE UNIQUE INDEX IF NOT EXISTS idx_machine_area_name ON machine_areas(kind, site_code, lower(name));
              CREATE INDEX IF NOT EXISTS idx_machine_area_site ON machine_areas(site_code, kind, active);`);
     seedMachineAreas(db);
+    // Migration: translation_memory must be unique per (source_hash, target_lang), not source_hash alone.
+    const tmSql = (db.prepare(`SELECT sql FROM sqlite_master WHERE type='table' AND name='translation_memory'`).get() as { sql?: string } | undefined)?.sql ?? '';
+    if (tmSql && /source_hash\s+TEXT\s+NOT\s+NULL\s+UNIQUE/i.test(tmSql)) {
+      db.exec(`
+        BEGIN;
+        CREATE TABLE translation_memory_new (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          source_hash TEXT NOT NULL,
+          source_lang TEXT NOT NULL DEFAULT '',
+          target_lang TEXT NOT NULL,
+          source_text TEXT NOT NULL,
+          target_text TEXT NOT NULL,
+          engine TEXT NOT NULL DEFAULT 'glossary',
+          reviewed INTEGER NOT NULL DEFAULT 0,
+          created_at TEXT NOT NULL DEFAULT (datetime('now')),
+          UNIQUE(source_hash, target_lang)
+        );
+        INSERT OR IGNORE INTO translation_memory_new (id, source_hash, source_lang, target_lang, source_text, target_text, engine, reviewed, created_at)
+        SELECT id, source_hash, source_lang, target_lang, source_text, target_text, engine, reviewed, created_at FROM translation_memory;
+        DROP TABLE translation_memory;
+        ALTER TABLE translation_memory_new RENAME TO translation_memory;
+        COMMIT;
+      `);
+    }
     globalThis.__hseeDb = db;
   }
   return globalThis.__hseeDb;

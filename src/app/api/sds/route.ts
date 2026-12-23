@@ -86,6 +86,12 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
     entityLabel: `${chem.ref} — ${file.name}`, details: { size: buf.length, expiry: expiryDate, version } });
   const item = get('SELECT * FROM sds_documents WHERE id = ?', res.lastInsertRowid);
   const sync = await syncChemicalSds(chemicalId, user, Number(res.lastInsertRowid));
-  if (sync.source_id !== Number(res.lastInsertRowid)) sync.warnings.push('Ce document ne devient pas la source courante : une FDS courante plus récente est sélectionnée.');
+  if (sync.source_id !== Number(res.lastInsertRowid)) {
+    sync.warnings.push(
+      sync.source_id == null
+        ? 'Ce document n’a pas été retenu comme source courante (expiré ou non exploitable).'
+        : 'Ce document ne devient pas la source courante : une FDS courante plus récente est sélectionnée.'
+    );
+  }
   return ok({ item, sync }, { status: 201 });
 });

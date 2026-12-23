@@ -24,8 +24,10 @@ export const GET = secured([], async (req: NextRequest, { user }) => {
   const sds = p.get('sds'); // current | expiring | expired | missing
   const sort = SORTS[p.get('sort') ?? 'ref'] ?? 'c.ref';
   const dir = (p.get('dir') ?? 'asc').toLowerCase() === 'desc' ? 'DESC' : 'ASC';
-  const page = Math.max(1, Number(p.get('page') ?? 1));
-  const limit = Math.min(200, Math.max(1, Number(p.get('limit') ?? 50)));
+  const rawPage = Number(p.get('page'));
+  const page = Math.max(1, Number.isFinite(rawPage) && rawPage > 0 ? Math.trunc(rawPage) : 1);
+  const rawLimit = Number(p.get('limit'));
+  const limit = Math.min(200, Math.max(1, Number.isFinite(rawLimit) && rawLimit > 0 ? Math.trunc(rawLimit) : 50));
 
   const where: string[] = [];
   const args: any[] = [];
@@ -43,20 +45,20 @@ export const GET = secured([], async (req: NextRequest, { user }) => {
   if (supplier) { where.push('c.supplier_id = ?'); args.push(Number(supplier)); }
   if (group) { where.push('c.reactivity_group = ?'); args.push(group); }
 
-  // SDS status filtering via latest document
+  // SDS status filtering via latest current document (falling back to latest id)
+  const latestSdsSub = `(SELECT s.expiry_date FROM sds_documents s WHERE s.chemical_id = c.id ORDER BY CASE WHEN s.status = 'current' THEN 0 ELSE 1 END, s.id DESC LIMIT 1)`;
   if (sds) {
-    const sub = `(SELECT s.expiry_date FROM sds_documents s WHERE s.chemical_id = c.id ORDER BY s.id DESC LIMIT 1)`;
     if (sds === 'missing') where.push(`NOT EXISTS (SELECT 1 FROM sds_documents s WHERE s.chemical_id = c.id)`);
-    if (sds === 'current') where.push(`(${sub} IS NOT NULL AND date(${sub}) > date('now','+60 days'))`);
-    if (sds === 'expiring') where.push(`(${sub} IS NOT NULL AND date(${sub}) >= date('now') AND date(${sub}) <= date('now','+60 days'))`);
-    if (sds === 'expired') where.push(`(${sub} IS NOT NULL AND date(${sub}) < date('now'))`);
+    if (sds === 'current') where.push(`(${latestSdsSub} IS NOT NULL AND date(${latestSdsSub}) > date('now','+60 days'))`);
+    if (sds === 'expiring') where.push(`(${latestSdsSub} IS NOT NULL AND date(${latestSdsSub}) >= date('now') AND date(${latestSdsSub}) <= date('now','+60 days'))`);
+    if (sds === 'expired') where.push(`(${latestSdsSub} IS NOT NULL AND date(${latestSdsSub}) < date('now'))`);
   }
 
   const whereSql = where.length ? 'WHERE ' + where.join(' AND ') : '';
   const total = get<{ n: number }>(`SELECT COUNT(*) as n FROM chemicals c ${whereSql}`, ...args)?.n ?? 0;
   const items = all<Chemical & { location_code?: string; supplier_name?: string; sds_expiry?: string }>(
     `SELECT c.*, l.code as location_code, l.name as location_name, s.name as supplier_name,
-            (SELECT MAX(expiry_date) FROM sds_documents d WHERE d.chemical_id = c.id) as sds_expiry,
+            ${latestSdsSub} as sds_expiry,
             (SELECT p.file_path FROM chemical_photos p WHERE p.chemical_id = c.id) as photo_version
      FROM chemicals c
      LEFT JOIN locations l ON l.id = c.location_id
@@ -130,13 +132,10 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { user })
 });
 
 function nextRef(): string {
-  const row = get<{ n: number }>("SELECT COUNT(*) as n FROM chemicals WHERE ref LIKE 'CHEM-%'");
-  const n = (row?.n ?? 0) + 1;
-  let ref = `CHEM-${String(n).padStart(4, '0')}`;
-  while (get('SELECT id FROM chemicals WHERE ref = ?', ref)) {
-    // find next free
-    const max = get<{ m: number }>("SELECT MAX(CAST(SUBSTR(ref, 6) AS INTEGER)) as m FROM chemicals WHERE ref LIKE 'CHEM-%'");
-    ref = `CHEM-${String((max?.m ?? 0) + 1).padStart(4, '0')}`;
-  }
-  return ref;
+  const row = get<{ m: number }>(
+    "SELECT COALESCE(MAX(CAST(SUBSTR(ref, 6) AS INTEGER)), 0) as m FROM chemicals WHERE ref GLOB 'CHEM-[0-9]*'"
+  );
+  let n = (row?.m ?? 0) + 1;
+  while (get('SELECT id FROM chemicals WHERE ref = ?', `CHEM-${String(n).padStart(4, '0')}`)) n++;
+  return `CHEM-${String(n).padStart(4, '0')}`;
 }

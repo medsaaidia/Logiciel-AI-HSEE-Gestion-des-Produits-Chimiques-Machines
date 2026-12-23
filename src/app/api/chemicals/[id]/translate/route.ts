@@ -50,7 +50,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { params, user 
   }
   const remember = (src: string, out: string, engine: string) => {
     run(`INSERT INTO translation_memory (source_hash, target_lang, source_text, target_text, engine, created_at)
-         VALUES (?,?,?,?,?,?) ON CONFLICT(source_hash) DO NOTHING`,
+         VALUES (?,?,?,?,?,?) ON CONFLICT(source_hash, target_lang) DO NOTHING`,
       trKey(src).slice(0, 240), target, src, out, engine, nowIso());
     tm[trKey(src).slice(0, 240)] = out;
   };

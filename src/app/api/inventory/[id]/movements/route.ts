@@ -33,6 +33,8 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { params,
   const qty = Number(b.quantity);
   if (!Number.isFinite(qty)) return bad('Quantity must be a number');
   const mode = String(b.mode ?? '');
+  if (type !== 'adjust' && mode !== '')
+    return bad('Le champ « mode » est réservé aux ajustements (type=adjust).', 400);
   if (type === 'adjust' && mode !== 'set' && mode !== 'delta')
     return bad('Un ajustement doit préciser son mode : « set » (quantité finale voulue) ou « delta » (écart signé).', 400);
   if (mode === 'set' && qty < 0) return bad('Quantity must be ≥ 0', 400);
