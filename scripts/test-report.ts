@@ -89,17 +89,15 @@ async function main() {
   fs.writeFileSync(file, buf);
   check(buf.subarray(0, 2).toString() === 'PK' && buf.length > 20_000, 'le fichier est bien une archive Office', `${(buf.length / 1024).toFixed(0)} Ko`);
 
-  const XLSX: any = require(path.join(ROOT, 'node_modules', 'xlsx'));
-  const wb: any = XLSX.readFile(file);
-  const EXPECTED = ['0. Synthèse', '1. Inventaire', '2. Composition', '3. GHS & danger', '4. Utilisation & maîtrise',
-    '5. Lots & stockage', '6. Grand livre', '7. FDS & conformité', '8. Zones de stockage', '9. Fournisseurs', 'A. Annexes & sources'];
-  check(wb.SheetNames.length === EXPECTED.length && wb.SheetNames[0] === '0. Synthèse',
-    `les ${EXPECTED.length} feuilles sont là, la couverture en tête`, wb.SheetNames.join(' · ').slice(0, 96) + '…');
-  check(EXPECTED.every(n => wb.SheetNames.includes(n)), 'noms des feuilles conformes au gabarit');
-
   const ExcelJS: any = require(path.join(ROOT, 'node_modules', 'exceljs'));
   const rw = new ExcelJS.Workbook();
   await rw.xlsx.readFile(file);
+  const sheetNames: string[] = rw.worksheets.map((w: any) => w.name);
+  const EXPECTED = ['0. Synthèse', '1. Inventaire', '2. Composition', '3. GHS & danger', '4. Utilisation & maîtrise',
+    '5. Lots & stockage', '6. Grand livre', '7. FDS & conformité', '8. Zones de stockage', '9. Fournisseurs', 'A. Annexes & sources'];
+  check(sheetNames.length === EXPECTED.length && sheetNames[0] === '0. Synthèse',
+    `les ${EXPECTED.length} feuilles sont là, la couverture en tête`, sheetNames.join(' · ').slice(0, 96) + '…');
+  check(EXPECTED.every(n => sheetNames.includes(n)), 'noms des feuilles conformes au gabarit');
   const inv = rw.getWorksheet('1. Inventaire');
   check(inv?.views?.[0]?.state === 'frozen', 'le volet est figé (titres et colonnes d’identité toujours visibles)',
     JSON.stringify(inv?.views?.[0] ?? {}).slice(0, 70));
@@ -126,27 +124,27 @@ async function main() {
   check(widths === 23, 'chaque colonne a une largeur calculée', `${widths}/23`);
   // un « undefined » ou un « [object Object] » dans un document diffusé est un défaut de rédaction,
   // pas un détail : la feuille est lue par des gens qui ne connaissent pas le code
+  const { worksheetToAoa, loadXlsxWorkbook } = await import('../src/lib/xlsx-reader');
   let junk = 0; let junkWhere = '';
-  for (const name of wb.SheetNames) {
-    const cells: any[] = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, raw: false, defval: '' });
+  for (const ws of rw.worksheets) {
+    const cells: any[][] = worksheetToAoa(ws, { raw: false, defval: '' });
     for (const row of cells) for (const v of Array.isArray(row) ? row : [row]) {
       const s = String(v ?? '');
-      if (/undefined|\[object|NaN|null/.test(s)) { junk++; if (!junkWhere) junkWhere = `${name} · ${s.slice(0, 40)}`; }
+      if (/undefined|\[object|NaN|null/.test(s)) { junk++; if (!junkWhere) junkWhere = `${ws.name} · ${s.slice(0, 40)}`; }
     }
   }
-  check(junk === 0, 'aucune cellule non résolue dans le classeur', junk ? junkWhere : `${wb.SheetNames.length} feuilles balayées`);
+  check(junk === 0, 'aucune cellule non résolue dans le classeur', junk ? junkWhere : `${sheetNames.length} feuilles balayées`);
 
   console.log('\n── C · les compteurs du classeur répondent à la base ──');
-  const rowsOf = (name: string): number => { const r = wb.Sheets[name]?.['!ref']; return r ? XLSX.utils.decode_range(r).e.r - 2 : -1; };
+  const rowsOf = (name: string): number => { const ws = rw.getWorksheet(name); return ws ? ws.rowCount - 3 : -1; };
   const nChem = one('SELECT COUNT(*) n FROM chemicals');
   const nLots = one('SELECT COUNT(*) n FROM inventories');
   const nMov = one(`SELECT COUNT(*) n FROM movements WHERE created_at >= date('now','-365 day')`);
   check(rowsOf('1. Inventaire') === nChem, 'une ligne par produit suivi', `${rowsOf('1. Inventaire')} vs ${nChem}`);
   check(rowsOf('5. Lots & stockage') === nLots, 'une ligne par lot', `${rowsOf('5. Lots & stockage')} vs ${nLots}`);
   check(rowsOf('6. Grand livre') === nMov, 'une ligne par mouvement sur douze mois', `${rowsOf('6. Grand livre')} vs ${nMov}`);
-  // range: 3 est un index 0-based : la ligne 4 d’Excel, première ligne de données après les trois
-  // lignes d’en-tête — il ne faut donc rien retirer de plus
-  const body: any[] = XLSX.utils.sheet_to_json(wb.Sheets['1. Inventaire'], { header: 1, range: 3 })
+  // slice(3) saute les 3 lignes d'en-tête (index 0-based)
+  const body: any[] = worksheetToAoa(rw.getWorksheet('1. Inventaire')!, { raw: true, defval: null }).slice(3)
     .filter((r: any) => Array.isArray(r) && r[2]);
   check(body.length === nChem, `le corps de la feuille compte ${nChem} lignes de données`, `${body.length}`);
   const refs = body.map((r: any) => String(r[2]));
@@ -158,15 +156,15 @@ async function main() {
   const sumLots = (db.prepare('SELECT COALESCE(SUM(quantity),0) q FROM inventories WHERE chemical_id = ?').get(cid) as any).q;
   check(Math.abs(Number(sample[9]) - Number(sumLots)) < 0.001,
     `quantité annoncée = somme des lots pour ${sample[2]}`, `${sample[9]} vs ${sumLots}`);
-  const cover = String(wb.Sheets['0. Synthèse']?.['A2']?.w ?? wb.Sheets['0. Synthèse']?.['A2']?.v ?? '');
+  const cover = String(rw.getWorksheet('0. Synthèse')?.getCell('A2')?.value ?? '');
   check(/généré le/i.test(cover), 'la couverture date le classeur', cover.slice(0, 90));
 
   const scoped = await fetch(`${BASE}/api/reports/export?site=${plantSite}`, { headers: { cookie: plant } });
   const scopedBuf = Buffer.from(await scoped.arrayBuffer());
   const scopedFile = path.join(dir, 'scoped.xlsx');
   fs.writeFileSync(scopedFile, scopedBuf);
-  const swb: any = XLSX.readFile(scopedFile);
-  const sRows: any[] = XLSX.utils.sheet_to_json(swb.Sheets['1. Inventaire'], { header: 1, range: 3 })
+  const swb = await loadXlsxWorkbook(scopedBuf);
+  const sRows: any[] = worksheetToAoa(swb.getWorksheet('1. Inventaire')!, { raw: true, defval: null }).slice(3)
     .filter((r: any) => Array.isArray(r) && r[2]);
   const nPlant = one('SELECT COUNT(*) n FROM chemicals WHERE site_code = ?', plantSite);
   check(scoped.status === 200 && sRows.length === nPlant && sRows.every(r => String(r[1]) === plantSite),

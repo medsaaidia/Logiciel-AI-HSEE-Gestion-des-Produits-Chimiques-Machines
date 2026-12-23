@@ -28,7 +28,7 @@ function wipe() {
 const daysAgo = (d: number) => new Date(Date.now() - d * 86400_000).toISOString();
 const dateOnly = (iso: string) => iso.slice(0, 10);
 
-import { faFor, spillFor, fireFor, envFor, dispFor, type Tri } from './hsee-templates';
+import { faFor, spillFor, fireFor, envFor, dispFor, type Tri } from '../src/lib/hsee-templates';
 
 /* ---------------- main ---------------- */
 async function main() {

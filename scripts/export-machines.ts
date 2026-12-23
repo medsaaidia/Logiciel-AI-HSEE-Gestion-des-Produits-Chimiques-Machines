@@ -39,9 +39,10 @@ async function main() {
   const sha = require('crypto').createHash('sha256').update(buffer).digest('hex');
   console.log(`classeur écrit : ${path.relative(ROOT, file)} · ${(buffer.length / 1024).toFixed(0)} Ko · ${rows.length} machine(s)`);
 
-  /* relecture indépendante : SheetJS, pas exceljs — le fichier doit se défendre tout seul */
-  const XLSX = require(path.join(ROOT, 'node_modules', 'xlsx'));
-  const wb = XLSX.readFile(file, { cellStyles: false });
+  /* relecture via exceljs (SheetJS xlsx@0.18.5 retiré pour raisons de sécurité) */
+  const { loadXlsxWorkbook, worksheetToAoa } = await import(path.join(ROOT, 'src/lib/xlsx-reader'));
+  const wb = await loadXlsxWorkbook(fs.readFileSync(file));
+  const sheetNames: string[] = wb.worksheets.map((w: any) => w.name);
   const count = (sql: string, ...params: any[]) => (all<{ n: number }>(sql, ...(params as any[]))[0]?.n ?? 0);
   const where = site ? ' WHERE site_code = ?' : '';
   const args: any[] = site ? [site] : [];
@@ -59,22 +60,21 @@ async function main() {
   let bad = 0;
   console.log('\n  feuille                          lignes classeur  attendu');
   for (const s of sheets) {
-    const ws = wb.Sheets[s.name];
-    const ref = ws?.['!ref'];
-    // bandeau titre = lignes 1 à 3, en-têtes ligne 4 ; e.r est l'index 0-based de la dernière ligne
-    const n = ref ? XLSX.utils.decode_range(ref).e.r - 3 : -1;
+    const ws = wb.getWorksheet(s.name);
+    // bandeau titre = lignes 1 à 3, en-têtes ligne 4 ; rowCount est 1-based
+    const n = ws ? ws.rowCount - 4 : -1;
     const want = expect[s.name];
     const ok = want === undefined ? n >= 0 : n === want;
     if (!ok) bad++;
     console.log(`  ${ok ? 'OK  ' : 'FAIL'} ${s.name.padEnd(28)} ${String(n).padStart(6)}${want !== undefined ? `  ${String(want).padStart(6)}` : '     —'}  ${s.rows} annoncé(s)`);
   }
-  if (wb.SheetNames[0] !== '1. Registre') { console.log('  FAIL le registre doit être le premier onglet'); bad++; }
-  if (!wb.SheetNames.includes('3. Couverture HSEE')) { console.log('  FAIL la feuille de manquements est absente'); bad++; }
+  if (sheetNames[0] !== '1. Registre') { console.log('  FAIL le registre doit être le premier onglet'); bad++; }
+  if (!sheetNames.includes('3. Couverture HSEE')) { console.log('  FAIL la feuille de manquements est absente'); bad++; }
 
   // le registre ne doit jamais affirmer une conformité qu'il ne peut pas prouver
   const cells: string[] = [];
-  for (const name of wb.SheetNames) {
-    const grid = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, raw: false, defval: '' });
+  for (const ws of wb.worksheets) {
+    const grid = worksheetToAoa(ws, { raw: false, defval: '' });
     for (const row of grid) for (const c of row) cells.push(String(c ?? ''));
   }
   const claiming = cells.filter(t => /certifi[eée] par la plateforme|registre conforme|machine conforme/i.test(t));
@@ -85,7 +85,7 @@ async function main() {
   const empty = cells.filter(t => /^(undefined|NaN|\[object)/.test(t));
   if (empty.length) { console.log(`  FAIL ${empty.length} cellule(s) trahissent un trou du générateur`); bad++; }
 
-  console.log(`\n  onglets : ${wb.SheetNames.join(' · ')}`);
+  console.log(`\n  onglets : ${sheetNames.join(' · ')}`);
   console.log(`  sha256 : ${sha.slice(0, 24)}…`);
   if (bad) { console.log(`\n${bad} écart(s) — le classeur n'est pas conforme à la base.\n`); process.exit(1); }
   console.log('\nALL PASS — le registre se relit et ses compteurs correspondent à la base.\n');

@@ -14,9 +14,9 @@
 import fs from 'fs';
 import path from 'path';
 import bcrypt from 'bcryptjs';
-import * as XLSX from 'xlsx';
+import { loadXlsxWorkbook, worksheetToAoa } from '../src/lib/xlsx-reader';
 import { USERS } from './seed-data';
-import { faFor, spillFor, fireFor, envFor, dispFor, type Tri, type Kind } from './hsee-templates';
+import { faFor, spillFor, fireFor, envFor, dispFor, type Tri, type Kind } from '../src/lib/hsee-templates';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 import { refuseDestructiveSeed } from './seed-guard';
@@ -48,15 +48,15 @@ type Wb = {
   voc: Map<string, string>;
 };
 
-function parseWorkbook(): Wb {
+async function parseWorkbook(): Promise<Wb> {
   if (!fs.existsSync(SOURCE)) {
     throw new Error(`Workbook not found at ${SOURCE}\nCopy "WTNSB_Luxshare green chemical data collection.xlsx" into data/source/ first.`);
   }
-  const wb = XLSX.readFile(SOURCE);
+  const wb = await loadXlsxWorkbook(fs.readFileSync(SOURCE));
   const aoa = (name: string): any[][] => {
-    const ws = wb.Sheets[name];
+    const ws = wb.getWorksheet(name);
     if (!ws) throw new Error(`Sheet "${name}" missing in workbook`);
-    return XLSX.utils.sheet_to_json<any[]>(ws, { header: 1, blankrows: false, defval: null });
+    return worksheetToAoa(ws, { blankrows: false, defval: null, raw: true });
   };
 
   // 1. Instruction
@@ -246,7 +246,7 @@ async function main() {
   const { get, run } = await import('../src/lib/db');
   const { buildSdsPdf } = await import('../src/lib/pdf');
   const { DEFAULT_SITE } = await import('../src/lib/sites');
-  const wb = parseWorkbook();
+  const wb = await parseWorkbook();
   console.log(`✓ workbook parsed — ${wb.inventory.length} inventory rows, company: ${wb.company['comany name'] ?? 'LEONI WTNSB'}`);
 
   // 1. users — demo accounts + two placeholder workbook contacts (no personal emails/phones committed)

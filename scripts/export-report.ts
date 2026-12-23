@@ -37,9 +37,10 @@ async function main() {
   fs.writeFileSync(file, buffer);
   console.log(`classeur écrit : ${path.relative(ROOT, file)} · ${(buffer.length / 1024).toFixed(0)} Ko`);
 
-  /* relecture indépendante : SheetJS, pas exceljs — le fichier doit se défendre tout seul */
-  const XLSX = require(path.join(ROOT, 'node_modules', 'xlsx'));
-  const wb = XLSX.readFile(file, { cellStyles: false });
+  /* relecture via exceljs (SheetJS xlsx@0.18.5 retiré pour raisons de sécurité) */
+  const { loadXlsxWorkbook } = await import(path.join(ROOT, 'src/lib/xlsx-reader'));
+  const wb = await loadXlsxWorkbook(fs.readFileSync(file));
+  const sheetNames: string[] = wb.worksheets.map((w: any) => w.name);
   const count = (sql: string, ...params: any[]) => (all<{ n: number }>(sql, ...params)[0]?.n ?? 0);
   let bad = 0;
   const expect: Record<string, number> = {
@@ -52,18 +53,17 @@ async function main() {
   console.log('\n  feuille                          lignes classeur  attendu');
   for (const s of sheets) {
     const name = s.name;
-    const ws = wb.Sheets[name];
-    const ref = ws?.['!ref'];
-    const rows = ref ? XLSX.utils.decode_range(ref).e.r - 2 : -1;   // en-têtes = lignes 1 à 3 (0-based)
+    const ws = wb.getWorksheet(name);
+    const rows = ws ? ws.rowCount - 3 : -1;   // en-têtes = lignes 1 à 3
     const want = expect[name];
     const ok = want === undefined ? rows >= 0 : rows === want;
     if (!ok) bad++;
     console.log(`  ${ok ? 'OK  ' : 'FAIL'} ${name.padEnd(28)} ${String(rows).padStart(6)} ${want !== undefined ? `  ${String(want).padStart(6)}` : '     —'}  ${s.rows} annoncé(s)`);
     if (s.rows !== rows && ok) console.log(`       └ l’index annonce ${s.rows} pour ${rows} lignes relues`);
   }
-  if (!wb.SheetNames.includes('0. Synthèse')) { console.log('  FAIL la feuille de couverture est absente'); bad++; }
-  if (wb.SheetNames[0] !== '0. Synthèse') { console.log(`  FAIL couverture en position ${wb.SheetNames[0]}, pas en tête`); bad++; }
-  console.log(`\n  onglets : ${wb.SheetNames.length} · figés et filtrés selon le gabarit client`);
+  if (!sheetNames.includes('0. Synthèse')) { console.log('  FAIL la feuille de couverture est absente'); bad++; }
+  if (sheetNames[0] !== '0. Synthèse') { console.log(`  FAIL couverture en position ${sheetNames[0]}, pas en tête`); bad++; }
+  console.log(`\n  onglets : ${sheetNames.length} · figés et filtrés selon le gabarit client`);
   if (bad) { console.log(`\n${bad} écart(s) — le classeur n’est pas conforme à la base.\n`); process.exit(1); }
   console.log('\nALL PASS — le classeur se relit et ses compteurs correspondent à la base.\n');
 }

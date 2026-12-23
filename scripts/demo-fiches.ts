@@ -169,9 +169,9 @@ async function main() {
     const { getChecklist } = await import(path.join(ROOT, 'src/lib/machines-db'));
     const { PDFDocument } = await import('pdf-lib');
     const { getDocumentProxy, extractText } = await import('unpdf');
-    const XLSX = require(path.join(ROOT, 'node_modules/xlsx'));
+    const { loadXlsxWorkbook, worksheetToAoa } = await import(path.join(ROOT, 'src/lib/xlsx-reader'));
     // relecture en « tout au texte » : la feuille se compare à la base ligne à ligne, sans hypothèque de type
-    const grid = (wb: any, sheet = 0): any[][] => XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[sheet]], { header: 1, raw: false }) as any[][];
+    const grid = (wb: any, sheet = 0): any[][] => worksheetToAoa(wb.worksheets[sheet], { raw: false, defval: '' });
 
     const user = { id: 1, name: 'Dossier de démonstration', role: 'hsee_manager', site_code: 'WTNSB', email: '' };
     // le compte HSEE réel de la copie : l'audit porte un nom qui existe, pas un identifiant inventé
@@ -354,10 +354,10 @@ async function main() {
         check(flat.includes("photo du poste"), `${tag}le cadre photo porte son titre`);
       }
 
-      const wbPchk = XLSX.readFile(path.join(outDir, `${tag}grille-au-poste.xlsx`));
+      const wbPchk = await loadXlsxWorkbook(fs.readFileSync(path.join(outDir, `${tag}grille-au-poste.xlsx`)));
       const rows = grid(wbPchk).slice(4);
       const cases = rows.filter((r: any[]) => String(r[0]) === "Risque / danger").length;
-      check(wbPchk.SheetNames.length === 1 && cases === Math.max(12, Math.ceil((fiche.poste.hazards ?? []).length / 3) * 3),
+      check(wbPchk.worksheets.length === 1 && cases === Math.max(12, Math.ceil((fiche.poste.hazards ?? []).length / 3) * 3),
         `${tag}grille-au-poste.xlsx reprend exactement les cases de la grille`, `${cases} lignes de cases`);
       const cells: string[] = grid(wbPchk).flat().map((v: any) => String(v ?? ""));
       check(!cells.some((v: string) => /^(undefined|NaN|\[object)/.test(v.trim())), `${tag}aucune cellule non résolue dans la grille`);
@@ -369,10 +369,10 @@ async function main() {
     const rows = registerRows(user, 'WTNSB');
     const regWb = await buildRegisterWorkbook(rows, { site: 'WTNSB', by: user.name });
     fs.writeFileSync(path.join(outDir, 'parc-machines_exemple.xlsx'), regWb.buffer);
-    const regChk = XLSX.readFile(path.join(outDir, 'parc-machines_exemple.xlsx'));
+    const regChk = await loadXlsxWorkbook(fs.readFileSync(path.join(outDir, 'parc-machines_exemple.xlsx')));
     const regRows = grid(regChk).slice(4).filter((r: any[]) => r.some((c: any) => String(c ?? "").trim()));
-    check(regChk.SheetNames.length === 4 && regRows.length === made.length,
-      "parc-machines_exemple.xlsx porte exactement les machines de la démonstration", `${regRows.length} ligne(s) · ${regChk.SheetNames.length} feuilles`);
+    check(regChk.worksheets.length === 4 && regRows.length === made.length,
+      "parc-machines_exemple.xlsx porte exactement les machines de la démonstration", `${regRows.length} ligne(s) · ${regChk.worksheets.length} feuilles`);
 
     const rest = Number(((all(`SELECT COUNT(*) n FROM machines WHERE name LIKE 'Presse hydraulique PH-40' OR name LIKE 'Poste de soudage MIG%'`) as any[])[0])?.n ?? -1);
     check(rest === made.length, `la base de démonstration contient exactement ${made.length} machine(s)`, `${rest} ligne(s)`);
