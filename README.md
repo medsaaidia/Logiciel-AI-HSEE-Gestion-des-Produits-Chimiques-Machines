@@ -49,17 +49,19 @@ npm run dev
 
 ## Demo accounts
 
+Demo passwords are intentionally not committed to documentation or the client bundle. Set `HSEE_DEMO_PASSWORD` before running `npm run seed`, and optionally set `NEXT_PUBLIC_HSEE_SHOW_DEMO=1` to display email quick-fill cards (without passwords) on `/login`.
+
 | Role | Email | Password |
 |---|---|---|
-| Administrator | `admin@leoni.tn` | `Admin@2026!` |
-| **HSEE Country Manager** | `country@leoni.tn` | `Country@2026!` |
-| HSEE Manager (WTNSB plant) | `hsee@leoni.tn` | `Hsee@2026!` |
-| Supervisor | `supervisor@leoni.tn` | `Super@2026!` |
-| Operator | `operator@leoni.tn` | `Oper@2026!` |
-| Storekeeper (supervisor role) | `store@leoni.tn` | `Store@2026!` |
-| **Zone stock manager** (`store_manager`) | `stock@leoni.tn` | `Stock@2026!` |
-| Admin (workbook contact) | `saaaidia.mohamed@leoni.com` | `Leoni@2026!` |
-| HSEE manager (workbook contact) | `imen.aloui2@leoni.com` | `Leoni@2026!` |
+| Administrator | `admin@leoni.tn` | Configured via seed / env |
+| **HSEE Country Manager** | `country@leoni.tn` | Configured via seed / env |
+| HSEE Manager (WTNSB plant) | `hsee@leoni.tn` | Configured via seed / env |
+| Supervisor | `supervisor@leoni.tn` | Configured via seed / env |
+| Operator | `operator@leoni.tn` | Configured via seed / env |
+| Storekeeper (supervisor role) | `store@leoni.tn` | Configured via seed / env |
+| **Zone stock manager** (`store_manager`) | `stock@leoni.tn` | Configured via seed / env |
+| Admin (placeholder contact) | `hsee-contact-1@example.invalid` | `HSEE_DEMO_PASSWORD` |
+| HSEE manager (placeholder contact) | `hsee-contact-2@example.invalid` | `HSEE_DEMO_PASSWORD` |
 
 ## Features
 

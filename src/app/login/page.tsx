@@ -7,12 +7,14 @@ import { Icon, LeoniLogo } from '@/components/icons';
 import { Button, Field, Input, useToast } from '@/components/ui';
 import { cn } from '@/lib/utils';
 
-const DEMO = [
-  { role: 'Administrator', name: 'Ahmed Ben Salah', email: 'admin@leoni.tn', password: 'Admin@2026!' },
-  { role: 'HSEE Country Manager', name: 'Fatma Belhassine', email: 'country@leoni.tn', password: 'Country@2026!' },
-  { role: 'HSEE Manager — WTNSB', name: 'Rania Khelifi', email: 'hsee@leoni.tn', password: 'Hsee@2026!' },
-  { role: 'Supervisor', name: 'Mohamed Trabelsi', email: 'supervisor@leoni.tn', password: 'Super@2026!' },
-  { role: 'Operator', name: 'Amel Jemal', email: 'operator@leoni.tn', password: 'Oper@2026!' },
+const SHOW_DEMO = process.env.NEXT_PUBLIC_HSEE_SHOW_DEMO === '1';
+
+const DEMO_ACCOUNTS = [
+  { role: 'Administrator', name: 'Ahmed Ben Salah', email: 'admin@leoni.tn' },
+  { role: 'HSEE Country Manager', name: 'Fatma Belhassine', email: 'country@leoni.tn' },
+  { role: 'HSEE Manager — WTNSB', name: 'Rania Khelifi', email: 'hsee@leoni.tn' },
+  { role: 'Supervisor', name: 'Mohamed Trabelsi', email: 'supervisor@leoni.tn' },
+  { role: 'Operator', name: 'Amel Jemal', email: 'operator@leoni.tn' },
 ];
 
 export default function LoginPage() {
@@ -176,22 +178,24 @@ export default function LoginPage() {
                 </Button>
               </form>
 
-              <div className="mt-7">
-                <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                  <span className="h-px bg-slate-200 grow" /> Demo accounts <span className="h-px bg-slate-200 grow" />
+              {SHOW_DEMO ? (
+                <div className="mt-7">
+                  <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    <span className="h-px bg-slate-200 grow" /> Demo accounts <span className="h-px bg-slate-200 grow" />
+                  </div>
+                  <div className="mt-3 grid grid-cols-2 gap-2">
+                    {DEMO_ACCOUNTS.map(d => (
+                      <button key={d.email} type="button"
+                        onClick={() => { setEmail(d.email); setError(''); }}
+                        className={cn('text-left rounded-lg border border-slate-200 px-3 py-2.5 hover:border-brand-400 hover:bg-brand-50/50 transition group')}>
+                        <div className="text-[12px] font-bold text-slate-800 group-hover:text-brand-700">{d.role}</div>
+                        <div className="text-[10.5px] text-slate-400 truncate">{d.email}</div>
+                      </button>
+                    ))}
+                  </div>
+                  <p className="mt-2.5 text-[11px] text-slate-400">Click a card to fill the email address, then enter the demo password configured for this environment.</p>
                 </div>
-                <div className="mt-3 grid grid-cols-2 gap-2">
-                  {DEMO.map(d => (
-                    <button key={d.email}
-                      onClick={() => { setEmail(d.email); setPassword(d.password); setError(''); }}
-                      className={cn('text-left rounded-lg border border-slate-200 px-3 py-2.5 hover:border-brand-400 hover:bg-brand-50/50 transition group')}>
-                      <div className="text-[12px] font-bold text-slate-800 group-hover:text-brand-700">{d.role}</div>
-                      <div className="text-[10.5px] text-slate-400 truncate">{d.email}</div>
-                    </button>
-                  ))}
-                </div>
-                <p className="mt-2.5 text-[11px] text-slate-400">Click a card to fill credentials, then press Sign in.</p>
-              </div>
+              ) : null}
             </>
           )}
         </div>

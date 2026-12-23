@@ -249,10 +249,11 @@ async function main() {
   const wb = parseWorkbook();
   console.log(`✓ workbook parsed — ${wb.inventory.length} inventory rows, company: ${wb.company['comany name'] ?? 'LEONI WTNSB'}`);
 
-  // 1. users — 5 demo accounts + the two workbook contacts
+  // 1. users — demo accounts + two placeholder workbook contacts (no personal emails/phones committed)
+  const contactPassword = process.env.HSEE_DEMO_PASSWORD || 'ChangeMe!2026';
   const driveUsers = [
-    { name: 'Mohamed Saaidia', email: 'saaaidia.mohamed@leoni.com', password: 'Leoni@2026!', role: 'admin', department: 'HSEE', phone: '+216 31 394 052' },
-    { name: 'Imen Aloui', email: 'imen.aloui2@leoni.com', password: 'Leoni@2026!', role: 'hsee_manager', department: 'HSEE', phone: '' },
+    { name: 'HSEE Contact 1', email: 'hsee-contact-1@example.invalid', password: contactPassword, role: 'admin', department: 'HSEE', phone: '' },
+    { name: 'HSEE Contact 2', email: 'hsee-contact-2@example.invalid', password: contactPassword, role: 'hsee_manager', department: 'HSEE', phone: '' },
   ];
   for (const u of [...USERS, ...driveUsers]) {
     const hash = await bcrypt.hash(u.password, 10);
@@ -510,7 +511,7 @@ async function main() {
   };
   console.log('\n=== DRIVE SEED COMPLETE (WTNSB workbook V2 / 2026) ===');
   console.table(s);
-  console.log('Logins: admin@leoni.tn / Admin@2026!  ·  saaaaidia.mohamed@leoni.com / Leoni@2026!  ·  imen.aloui2@leoni.com / Leoni@2026!');
+  console.log('Logins: demo accounts from scripts/seed-drive.ts + hsee-contact-1@example.invalid / hsee-contact-2@example.invalid (password from HSEE_DEMO_PASSWORD).');
 }
 
 main().then(() => process.exit(0)).catch(e => { console.error(e); process.exit(1); });
