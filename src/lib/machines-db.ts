@@ -256,16 +256,48 @@ export function updateMachine(user: any, id: number, body: any) {
   return { ok: true, changed: sets.length - 1, warnings };
 }
 
+const SAFE_MIME_BY_EXT: Record<string, string> = {
+  '.pdf': 'application/pdf',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
+};
+
+function sniffDocumentMime(ext: string, buf: Buffer): string | null {
+  if (ext === '.pdf') {
+    return buf.subarray(0, 1024).includes(Buffer.from('%PDF-')) ? 'application/pdf' : null;
+  }
+  if (ext === '.png') {
+    return buf.length >= 8 && buf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) ? 'image/png' : null;
+  }
+  if (ext === '.jpg' || ext === '.jpeg') {
+    return buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff ? 'image/jpeg' : null;
+  }
+  if (ext === '.webp') {
+    return buf.length >= 12 && buf.subarray(0, 4).toString('ascii') === 'RIFF' && buf.subarray(8, 12).toString('ascii') === 'WEBP' ? 'image/webp' : null;
+  }
+  if (ext === '.mp4') {
+    return buf.length >= 12 && buf.subarray(4, 8).toString('ascii') === 'ftyp' ? 'video/mp4' : null;
+  }
+  if (ext === '.webm') {
+    return buf.length >= 4 && buf.subarray(0, 4).equals(Buffer.from([0x1a, 0x45, 0xdf, 0xa3])) ? 'video/webm' : null;
+  }
+  return null;
+}
+
 export function deleteMachine(user: any, id: number) {
   const m = own.machine(user, id);
   const docs = all<{ id: number; file_path: string }>(`SELECT id, file_path FROM machine_documents WHERE machine_id = ?`, m.id);
   tx(() => {
     run(`DELETE FROM machines WHERE id = ?`, m.id);      // documents, fiches et checklists partent en cascade
-    for (const d of docs) {
-      const p = path.join(UPLOAD_DIR, path.basename(String(d.file_path ?? "")));
-      try { if (fs.existsSync(p)) fs.unlinkSync(p); } catch { /* un fichier qui résiste ne doit pas bloquer la suppression */ }
-    }
   });
+  for (const d of docs) {
+    const p = path.join(UPLOAD_DIR, path.basename(String(d.file_path ?? "")));
+    try { if (fs.existsSync(p)) fs.unlinkSync(p); } catch { /* un fichier qui résiste ne doit pas bloquer la suppression */ }
+  }
   logAudit({
     userId: user?.id ?? null, userName: user?.name, action: "delete", entityType: "machine", entityId: m.id,
     entityLabel: machineTitle(m), details: { documents_supprimes: docs.length },
@@ -278,8 +310,8 @@ export function deleteMachine(user: any, id: number) {
 export function listDocuments(user: any, machineId: number) {
   const m = own.machine(user, machineId);
   return all<any>(
-    `SELECT d.*, u.name AS uploaded_by_name FROM machine_documents d
-     LEFT JOIN users u ON u.name = d.uploaded_by
+    `SELECT d.*, (SELECT u.name FROM users u WHERE u.name = d.uploaded_by LIMIT 1) AS uploaded_by_name
+     FROM machine_documents d
      WHERE d.machine_id = ? ORDER BY d.kind, d.created_at DESC`, m.id
   ).map(d => ({
     ...d,
@@ -308,6 +340,10 @@ export async function storeDocument(input: StoreDocInput) {
   if (!spec.ext.includes(ext)) {
     throw new AuthError(400, `Un document de type « ${spec.label} » doit être au format ${spec.ext.join(", ")} — reçu : ${ext || "aucune extension"}`);
   }
+  const verifiedMime = sniffDocumentMime(ext, input.buffer) ?? null;
+  if (!verifiedMime || !SAFE_MIME_BY_EXT[ext]) {
+    throw new AuthError(400, `Le contenu du fichier ne correspond pas au format ${ext} attendu.`);
+  }
   const base = String(input.fileName ?? "document").replace(/[^\w.\-() ]+/g, "_").slice(0, 80);
   const safeName = `${String(m.ref).replace(/[^\w-]/g, "")}_${kind}_${Date.now()}_${crypto.randomBytes(3).toString("hex")}${ext}`;
   fs.mkdirSync(UPLOAD_DIR, { recursive: true });
@@ -319,7 +355,7 @@ export async function storeDocument(input: StoreDocInput) {
   let warning = "";
   if (spec.analysable) {
     try {
-      const reading = await readManual(input.buffer, input.mime || "application/pdf");
+      const reading = await readManual(input.buffer, verifiedMime);
       pages = reading.pages;
       chars = reading.chars;
       if (reading.scanned) warning = "aucun texte lisible dans ce PDF (pages images) : la génération ne pourra pas s'appuyer dessus";
@@ -333,7 +369,7 @@ export async function storeDocument(input: StoreDocInput) {
     `INSERT INTO machine_documents (machine_id, kind, title, file_name, file_path, mime_type, size, version, language,
        issuer, pages, text_chars, status, uploaded_by)
      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
-    m.id, kind, String(input.title ?? "").trim() || base, base, safeName, input.mime ?? "", input.buffer.length,
+    m.id, kind, String(input.title ?? "").trim() || base, base, safeName, verifiedMime, input.buffer.length,
     String(input.version ?? "1.0").trim() || "1.0", String(input.language ?? "fr").trim() || "fr",
     String(input.issuer ?? "").trim(), pages, chars, "current", input.user?.name ?? "système"
   ).lastInsertRowid);
@@ -350,9 +386,9 @@ export function deleteDocument(user: any, docId: number) {
   const row = get<{ file_path: string; file_name: string }>(`SELECT file_path, file_name FROM machine_documents WHERE id = ?`, d.id);
   tx(() => {
     run(`DELETE FROM machine_documents WHERE id = ?`, d.id);
-    const p = path.join(UPLOAD_DIR, path.basename(String(row?.file_path ?? "")));
-    try { if (fs.existsSync(p)) fs.unlinkSync(p); } catch { /* idem : la base reste la référence */ }
   });
+  const p = path.join(UPLOAD_DIR, path.basename(String(row?.file_path ?? "")));
+  try { if (fs.existsSync(p)) fs.unlinkSync(p); } catch { /* idem : la base reste la référence */ }
   logAudit({
     userId: user?.id ?? null, userName: user?.name, action: "delete", entityType: "machine_document",
     entityId: d.id, entityLabel: `${machineTitle(own.machine(user, d.machine_id))} — ${row?.file_name ?? ""}`, details: {},

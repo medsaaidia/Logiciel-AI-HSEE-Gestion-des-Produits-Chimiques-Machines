@@ -1,13 +1,13 @@
 import { NextRequest } from 'next/server';
 import { bad, ok, readJson, secured, type Ctx } from '@/lib/api';
-import { EDIT_ROLES } from '@/lib/auth';
+import { MANAGE_ROLES } from '@/lib/auth';
 import { logAudit, diff } from '@/lib/audit';
 import { SITE_META } from '@/lib/sites';
 import { getEmergency, isValidSite, sanitizeEmergency, setEmergency } from '@/lib/site-settings';
 import { siteScope } from '@/lib/scope';
 
 /** PUT /api/sites/[code] — save the emergency numbers of one plant. */
-export const PUT = secured(EDIT_ROLES, async (req: NextRequest, { params, user }: Ctx) => {
+export const PUT = secured(MANAGE_ROLES, async (req: NextRequest, { params, user }: Ctx) => {
   const { code } = await params;
   if (!isValidSite(code)) return bad('Unknown site', 404);
   if (siteScope(user) && code !== siteScope(user)) return bad(`Out of scope: this account only covers ${siteScope(user)}`, 403);

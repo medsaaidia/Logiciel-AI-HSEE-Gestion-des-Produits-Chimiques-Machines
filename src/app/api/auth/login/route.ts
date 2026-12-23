@@ -1,5 +1,5 @@
 import { NextRequest } from 'next/server';
-import { findUserByEmail, verifyPassword, createSession, sessionSetCookie } from '@/lib/auth';
+import { findUserByEmail, verifyPassword, createSession, sessionSetCookie, urlSidEnabled } from '@/lib/auth';
 import { logAudit } from '@/lib/audit';
 import { bad, ok, publicRoute, readJson } from '@/lib/api';
 import { checkLimit, clearLimit, noteFailure, sweepLimits } from '@/lib/rate-limit';
@@ -43,9 +43,9 @@ export const POST = publicRoute(async (req: NextRequest) => {
   });
 
   const { password_hash, ...safe } = user;
-  // `fallback_token` lets the client fall back to a URL-based session
-  // (?sid=) when the browser refuses to store cookies (preview iframes).
-  const res = ok({ user: safe, fallback_token: token });
-  res.headers.append('set-cookie', sessionSetCookie(token));
+  // `fallback_token` is only issued when HSEE_ALLOW_URL_SID=1 (sandboxed preview iframes).
+  const payload = urlSidEnabled() ? { user: safe, fallback_token: token } : { user: safe };
+  const res = ok(payload);
+  res.headers.append('set-cookie', sessionSetCookie(token, req));
   return res;
 });

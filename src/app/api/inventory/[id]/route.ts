@@ -35,17 +35,25 @@ export const PUT = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { params, 
   const b = await readJson(req);
 
   const wantsQty = b.quantity !== undefined;
-  if (wantsQty && Number(b.quantity) < 0) return bad('Quantity must e ≥ 0');
+  if (wantsQty && (!Number.isFinite(Number(b.quantity)) || Number(b.quantity) < 0)) {
+    return bad('Quantity must be a finite number ≥ 0');
+  }
   const newLoc = b.location_id === undefined ? null : Number(b.location_id);
+  const targetLoc = newLoc !== null ? own.location(user, newLoc) : null;
   if (newLoc !== null) {
-    own.location(user, newLoc);   // never transfer into another plant's store
     assertZone(user, newLoc);     // …nor into a zone you do not manage
   }
 
   type Outcome = { error?: string; status?: number; item?: any; changes?: any; qtyChanged?: boolean; site?: string | null; noop?: boolean };
   const done = tx<Outcome>(() => {
-    const existing = get<any>('SELECT * FROM inventories WHERE id = ?', Number(id));
+    const existing = get<any>(
+      'SELECT i.*, c.site_code AS site_code FROM inventories i JOIN chemicals c ON c.id = i.chemical_id WHERE i.id = ?',
+      Number(id)
+    );
     if (!existing) throw Object.assign(new Error('Inventory record not found'), { status: 404 });
+    if (targetLoc && targetLoc.site_code !== existing.site_code) {
+      return { error: 'La zone de stockage doit appartenir au même site que le produit.', status: 403 };
+    }
     assertZone(user, existing.location_id);   // checked against the row that is actually written
 
     const sets: string[] = []; const args: any[] = []; const changes: any = {};

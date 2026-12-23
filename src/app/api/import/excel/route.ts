@@ -27,12 +27,13 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }: Ctx) 
   const bytes = Buffer.from(await file.arrayBuffer());
   if (bytes.length < 4) return bad('Empty file');
   const head = bytes.subarray(0, 8);
-  const isZip = head[0] === 0x50 && head[1] === 0x4b; // .xlsx
-  const isOle = head[0] === 0xd0 && head[1] === 0xcf && head[2] === 0x11 && head[3] === 0xe0; // legacy .xls
-  if (!isZip && !isOle) return bad('Not an Excel file (.xlsx / .xls)');
+  const isOle = head[0] === 0xd0 && head[1] === 0xcf && head[2] === 0x11 && head[3] === 0xe0;
+  if (isOle) return bad('Legacy .xls files are no longer supported — please re-save the workbook as .xlsx.');
+  const isZip = head[0] === 0x50 && head[1] === 0x4b && (head[2] === 0x03 || head[2] === 0x05 || head[2] === 0x07);
+  if (!isZip) return bad('Not an Excel file (.xlsx)');
 
   try {
-    const summary = importWorkbookBuffer(bytes, site, user.name);
+    const summary = await importWorkbookBuffer(bytes, site, user.name);
     return ok(summary);
   } catch (e) {
     return bad(e instanceof Error ? e.message : 'Workbook parsing failed', 400);

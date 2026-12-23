@@ -64,10 +64,13 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   const bytes = Buffer.from(await file.arrayBuffer());
   if (bytes.length < 8) return bad("Fichier vide.");
   const head = bytes.subarray(0, 8);
-  const isZip = head[0] === 0x50 && head[1] === 0x4b;
   const isOle = head[0] === 0xd0 && head[1] === 0xcf && head[2] === 0x11 && head[3] === 0xe0;
-  if (!isZip && !isOle) {
-    return bad("Ce n'est pas un classeur Excel. Exportez l'inventaire en .xlsx (un .csv n'est pas lu ici : "
+  if (isOle) {
+    return bad("Les anciens fichiers .xls (OLE2) ne sont plus acceptés : réenregistrez le classeur au format .xlsx.");
+  }
+  const isZip = head[0] === 0x50 && head[1] === 0x4b && (head[2] === 0x03 || head[2] === 0x05 || head[2] === 0x07);
+  if (!isZip) {
+    return bad("Ce n'est pas un classeur Excel .xlsx (un .csv n'est pas lu ici : "
       + "les accents et les points-virgules des listes s'y perdent).");
   }
   const asked = flag(form.get("site"), "").toUpperCase();
@@ -80,7 +83,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   const sheet = flag(form.get("sheet"), "") || undefined;
   const headerRow = Number(flag(form.get("header_row"), "0")) || undefined;
   // « toutes les feuilles » : un inventaire d'établissement tient rarement dans un seul feuillet
-  const allSheets = ["1", "true", "toutes", "toutes", "all", "*"].includes(flag(form.get("feuilles"), "").toLowerCase());
+  const allSheets = ["1", "true", "toutes", "all", "*"].includes(flag(form.get("feuilles"), "").toLowerCase());
   const { columns, error: columnsError } = parseColumnsFlag(flag(form.get("colonnes"), ""));
   if (columnsError) return bad(columnsError);
   const onExisting = flag(form.get("on_existing"), "update");
@@ -90,7 +93,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
 
   let analysis;
   try {
-    analysis = analyzeWorkbook(bytes, { sheet, headerRow, allSheets, columns });
+    analysis = await analyzeWorkbook(bytes, { sheet, headerRow, allSheets, columns });
   } catch (e: any) {
     return bad(String(e?.message ?? e).slice(0, 400), 400);
   }
@@ -143,7 +146,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
     });
     return ok({ item: summary });
   } catch (e: any) {
-    const status = e instanceof Error && /40[0-9]/.test(String(e.message)) ? 400 : 400;
+    const status = typeof e?.status === "number" && e.status >= 400 && e.status < 500 ? e.status : 400;
     return bad(String(e?.message ?? e).slice(0, 400), status);
   }
 });

@@ -234,7 +234,7 @@ export default function ChemicalsClient({ locations, suppliers, role, userName, 
             </Button>
           ) : null}
           {editable ? <Button icon="plus" onClick={() => { setEditing(null); setFormOpen(true); }}>New chemical</Button> : null}
-          <input ref={importInputRef} type="file" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel"
+          <input ref={importInputRef} type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
             className="hidden" onChange={e => { const f = e.target.files?.[0]; e.target.value = ''; if (f) runImport(f); }} />
         </div>
       </div>

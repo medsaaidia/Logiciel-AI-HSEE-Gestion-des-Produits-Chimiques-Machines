@@ -22,12 +22,14 @@
  *    clipboard and opens Copilot WITHOUT a prefilled `q` parameter — a `?q=` deep link is
  *    executed as a prompt in the user's authenticated session (Reprompt / Copilot SearchLeak),
  *    which is precisely why it is off by default (HSEE_AI_DEEPLINK_PREFILL=1 to allow it).
- *  · EGRESS. HSEE_AI_EGRESS=0 keeps the conversation local and strips names/e-mails from
- *    anything leaving the process.
+ *  · EGRESS. External AI providers are called whenever configured (use `HSEE_AI_PROVIDER=local`
+ *    or `off` to disable external calls entirely). `HSEE_AI_EGRESS` defaults to `1` (full dossier);
+ *    set `HSEE_AI_EGRESS=0` to strip colleague names, e-mails, and phone numbers before sending
+ *    prompts or dossiers to an external provider.
  */
 import { all, get } from './db';
 import { logAudit } from './audit';
-import { own, siteScope, effSite } from './scope';
+import { own, siteScope, effSite, assertZone, managedZoneIds } from './scope';
 import { currentAlerts, recipientsFor, reviewPeriod, reviewDueDay, reviewDueToday } from './alerts';
 import { chemicalCompliance, locationCompliance } from './compliance';
 import { formatEmergency } from './emergency';
@@ -182,9 +184,10 @@ export function sanitizeForPrompt(v: unknown, limit = 900): string {
 }
 
 /**
- * Names and e-mails of colleagues only travel when the operator allows full egress
- * (`HSEE_AI_EGRESS=0` to switch them off). The list comes from the accounts table itself, so a
- * name cannot survive by being spelled differently from a hard-coded pattern.
+ * Colleague names, e-mails, and phone numbers are only included in external AI payloads when
+ * `HSEE_AI_EGRESS` is not `0`. (This does not gate network calls itself — use
+ * `HSEE_AI_PROVIDER=local` or `off` to prevent external egress completely.) The list comes from
+ * the accounts table itself so names cannot slip past via hard-coded regexes.
  */
 let colleagueCache: string[] | null = null;
 function colleagueNames(): string[] {
@@ -255,11 +258,12 @@ export function dossier(kind: AiContextKind, id: number | null, user: SessionUse
   if (kind === 'chemical' && id) {
     own.chemical(user as any, id);            // raises before anything is assembled when out of scope
     const c = get<Chemical>('SELECT * FROM chemicals WHERE id = ?', id)!;
+    assertZone(user as any, c.location_id);
     const loc = c.location_id ? get<any>('SELECT id, code, name, site_code, capacity_units, manager_user_id FROM locations WHERE id = ?', c.location_id) : null;
     const inv = all<any>(`SELECT batch_no, quantity, unit, min_level, expiry_date, status FROM inventories
       WHERE chemical_id = ? AND status != 'waste' ORDER BY expiry_date IS NULL, expiry_date LIMIT 8`, c.id);
     const sds = get<any>(`SELECT title, version, issue_date, expiry_date, language, issuer, status FROM sds_documents
-      WHERE chemical_id = ? ORDER BY id DESC LIMIT 1`, c.id);
+      WHERE chemical_id = ? AND status = 'current' ORDER BY id DESC LIMIT 1`, c.id);
     const comp = chemicalCompliance([c])[0];
     const alerts = currentAlerts(site).filter(a => a.chemical_id === c.id || (a.data?.chemical && String(a.data.chemical).toLowerCase().includes(String(c.name_en ?? '').toLowerCase())));
 
@@ -289,6 +293,7 @@ export function dossier(kind: AiContextKind, id: number | null, user: SessionUse
       : 'aucun numéro enregistré pour cette plante — la fiche au poste le dit en rouge, ne pas composer un numéro de modèle'}.`);
   } else if (kind === 'location' && id) {
     own.location(user as any, id);            // scope check only: own.location returns 4 columns
+    assertZone(user as any, id);
     const l = get<any>('SELECT * FROM locations WHERE id = ?', id)!;
     const lc = locationCompliance(site ?? undefined).find(x => x.location.id === l.id);
     const rows = all<any>(`SELECT i.batch_no, i.quantity, i.unit, i.min_level, i.expiry_date, c.ref, c.name_fr, c.hazard_level
@@ -313,11 +318,15 @@ export function dossier(kind: AiContextKind, id: number | null, user: SessionUse
     d.sources.push({ label: 'Écran Zones', href: '/locations' }, { label: 'Conformité', href: '/compliance' }, { label: `Stock de la zone`, href: `/inventory?location=${l.id}` });
     d.facts = { location_id: l.id, code: l.code, capacity_units: l.capacity_units, used, score: lc?.score ?? null, review, alerts: alerts.length };
   } else if (kind === 'alerts') {
-    const list = currentAlerts(site);
+    const zones = managedZoneIds(user as any);
+    const list = currentAlerts(site).filter(a => zones === null || (a.location_id != null && zones.includes(a.location_id)));
     const byKind: Record<string, number> = {}; const bySev: Record<string, number> = {};
     for (const a of list) { byKind[a.kind] = (byKind[a.kind] ?? 0) + 1; bySev[a.severity] = (bySev[a.severity] ?? 0) + 1; }
     const top = list.slice(0, 10);
-    const st = get<{ queued: number }>("SELECT COUNT(*) queued FROM mail_outbox WHERE status = 'queued'")?.queued ?? 0;
+    const st = get<{ queued: number }>(
+      `SELECT COUNT(*) queued FROM mail_outbox WHERE status = 'queued'${site ? ' AND site = ?' : ''}`,
+      ...(site ? [site] : [])
+    )?.queued ?? 0;
     d.title = 'Alertes et notifications par e-mail';
     d.lines.push(
       `Alertes retenues : ${list.length} — par gravité ${Object.entries(bySev).map(([k, v]) => `${k} ${v}`).join(', ') || '—'} ; par famille ${Object.entries(byKind).map(([k, v]) => `${k} ${v}`).join(', ')}.`,
@@ -326,7 +335,8 @@ export function dossier(kind: AiContextKind, id: number | null, user: SessionUse
       `Comptage mensuel : période ${reviewPeriod()}, ${reviewDueToday() ? 'relance active' : `activation le jour ${reviewDueDay()}`} ; ${list.filter(a => a.kind === 'stock_review_due').length} zone(s) en attente.`,
       top.length ? `Exemples : ${top.map(a => `${a.kind} ${sanitizeForPrompt(a.title, 70)}`).join(' · ')}` : '',
     );
-    d.lines.push(`Destinataires typiques de la première alerte : ${list.length ? recipientsFor(list[0]).map(r => `${r.name || r.email} (${r.role})`).join(', ') : '—'}.`);
+    const showEmails = ['admin', 'country_manager', 'hsee_manager', 'supervisor'].includes(String(user.role));
+    d.lines.push(`Destinataires typiques de la première alerte : ${list.length ? recipientsFor(list[0]).map(r => showEmails ? `${r.name || r.email} (${r.role})` : r.role).join(', ') : '—'}.`);
     d.sources.push({ label: 'Écran Alertes', href: '/alerts' });
     d.facts = { total: list.length, byKind, bySev, queued: st };
   } else if (kind === 'dashboard' || kind === 'compliance') {

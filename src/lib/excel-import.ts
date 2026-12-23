@@ -9,10 +9,10 @@
  *
  * Sheet mapping mirrors scripts/seed-drive.ts (the WTNSB seed).
  */
-import * as XLSX from 'xlsx';
+import { loadXlsxWorkbook, worksheetToAoa } from './xlsx-reader';
 import { get, getDb, run } from './db';
 import { logAudit } from './audit';
-import { faFor, spillFor, fireFor, envFor, dispFor, type Kind } from '../../scripts/hsee-templates';
+import { faFor, spillFor, fireFor, envFor, dispFor, type Kind } from './hsee-templates';
 
 const clean = (v: any): string => (v === null || v === undefined ? '' : String(v).replace(/\s+/g, ' ').trim());
 const isNum = (v: any): v is number => typeof v === 'number' && !Number.isNaN(v);
@@ -153,16 +153,15 @@ type Wb = {
   voc: Map<string, string>;
 };
 
-function sheetBy(wb: XLSX.WorkBook, re: RegExp): XLSX.WorkSheet | null {
-  const name = Object.keys(wb.Sheets).find(n => re.test(n.trim()));
-  return name ? wb.Sheets[name] : null;
+function sheetBy(wb: Awaited<ReturnType<typeof loadXlsxWorkbook>>, re: RegExp) {
+  return wb.worksheets.find(ws => re.test(ws.name.trim())) ?? null;
 }
 
-const aoa = (ws: XLSX.WorkSheet | null): any[][] =>
-  ws ? XLSX.utils.sheet_to_json<any[]>(ws, { header: 1, blankrows: false, defval: null }) : [];
+const aoa = (ws: ReturnType<typeof sheetBy>): any[][] =>
+  ws ? worksheetToAoa(ws, { blankrows: false, defval: null, raw: true }) : [];
 
-export function parseWorkbookBuffer(buf: Buffer): Wb {
-  const wb = XLSX.read(buf, { type: 'buffer' });
+export async function parseWorkbookBuffer(buf: Buffer): Promise<Wb> {
+  const wb = await loadXlsxWorkbook(buf);
 
   const invWs = sheetBy(wb, /^2[\.\s_-]*chemical\s*inventory/i)
     ?? sheetBy(wb, /chemical\s*inventory/i);
@@ -276,8 +275,8 @@ function resolveLocation(locKey: string, site: string, userName: string): { id: 
 
 /* ---------------- main import ---------------- */
 
-export function importWorkbookBuffer(buf: Buffer, site: string, userName: string): ImportSummary {
-  const wb = parseWorkbookBuffer(buf);
+export async function importWorkbookBuffer(buf: Buffer, site: string, userName: string): Promise<ImportSummary> {
+  const wb = await parseWorkbookBuffer(buf);
 
   const summary: ImportSummary = {
     site, rows: wb.inventory.length, inserted: 0, updated: 0, conflicts: [], skipped: 0,

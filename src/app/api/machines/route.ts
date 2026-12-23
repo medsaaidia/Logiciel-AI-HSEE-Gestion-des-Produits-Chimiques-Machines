@@ -24,8 +24,10 @@ export const GET = secured([], async (req: NextRequest, { user }) => {
     zoneId: p.get("zone") ? Number(p.get("zone")) : null,
     unclassified: p.get("non_classees") === "1",
   });
-  const limit = Math.min(500, Math.max(1, Number(p.get("limit") ?? 200)));
-  const page = Math.max(1, Number(p.get("page") ?? 1));
+  const rawLimit = Number(p.get("limit"));
+  const limit = Math.min(500, Math.max(1, Number.isFinite(rawLimit) && rawLimit > 0 ? Math.trunc(rawLimit) : 200));
+  const rawPage = Number(p.get("page"));
+  const page = Math.max(1, Number.isFinite(rawPage) && rawPage > 0 ? Math.trunc(rawPage) : 1);
   return ok({
     ...res,
     items: res.items.slice((page - 1) * limit, page * limit),

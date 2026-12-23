@@ -52,6 +52,7 @@ let installed = false;
 
 function install() {
   if (installed || typeof window === 'undefined') return;
+  if (process.env.NEXT_PUBLIC_HSEE_ALLOW_URL_SID !== '1') return;
   installed = true;
 
   /* ---- 1) fetch ------------------------------------------------------- */

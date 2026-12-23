@@ -63,9 +63,9 @@ export const GET = secured([], async (req: NextRequest, { params, user }) => {
   }
   const slug = `FDS-simplifiee_${String(chem.ref || id).replace(/[^\w.-]+/g, '_')}`;
 
-  const workbook = await buildFdsPrintWorkbook(chem, override);
+  const workbook = await buildFdsPrintWorkbook(chem, override, lang);
   logAudit({userId:user.id,userName:user.name,action:'export',entityType:'chemical',entityId:chem.id,
-    entityLabel:`FDS simplifiée — ${chem.ref}`,details:{fmt,source_id:sync?.source_id ?? null,override_by:override?.by ?? ''}});
+    entityLabel:`FDS simplifiée — ${chem.ref}`,details:{fmt,lang,source_id:sync?.source_id ?? null,override_by:override?.by ?? ''}});
   if (fmt === 'xlsx') return new Response(new Uint8Array(workbook.buffer), { headers: {
     'Content-Type':'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
     'Content-Disposition':`attachment; filename="${slug}.xlsx"`,'Cache-Control':'no-store' } });

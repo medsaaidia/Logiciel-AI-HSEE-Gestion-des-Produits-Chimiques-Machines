@@ -12,7 +12,7 @@
 import fs from "fs";
 import path from "path";
 import { PDFDocument, StandardFonts } from "pdf-lib";
-import * as XLSX from "xlsx";
+import { buildAoaXlsxBuffer, encodeCol, loadXlsxWorkbook, worksheetToAoa } from "../src/lib/xlsx-reader";
 
 const ROOT = path.join(__dirname, "..");
 const BASE = process.env.HSEE_BASE ?? "http://127.0.0.1:3000";
@@ -183,18 +183,13 @@ async function sectionNameplate() {
 
 /* ------------------------------------------------------------------ B · le tableur */
 
-function sheetBuffer(aoa: any[][], sheetName = "Inventaire 2026"): Buffer {
-  const wb = XLSX.utils.book_new();
-  const ws = XLSX.utils.aoa_to_sheet(aoa);
-  XLSX.utils.book_append_sheet(wb, ws, sheetName);
-  return Buffer.from(XLSX.write(wb, { type: "array", bookType: "xlsx" }));
+async function sheetBuffer(aoa: any[][], sheetName = "Inventaire 2026"): Promise<Buffer> {
+  return buildAoaXlsxBuffer([{ name: sheetName, rows: aoa }]);
 }
 
 /** Un classeur à plusieurs feuilles, comme ceux que les établissements tiennent vraiment. */
-function bookBuffer(sheets: [string, any[][]][]): Buffer {
-  const wb = XLSX.utils.book_new();
-  for (const [name, aoa] of sheets) XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(aoa), name);
-  return Buffer.from(XLSX.write(wb, { type: "array", bookType: "xlsx" }));
+async function bookBuffer(sheets: [string, any[][]][]): Promise<Buffer> {
+  return buildAoaXlsxBuffer(sheets.map(([name, rows]) => ({ name, rows })));
 }
 
 async function sectionImport() {
@@ -230,8 +225,8 @@ async function sectionImport() {
     ["", "ZZ-PARC Machine sans famille ni zone", "Famille inventée par l'atelier", "Sous-site qui n'existe pas", "", "", "", "", "pas une année", "retraite", "", "deux mots", "", ""],
     ["Total", 3, "", "", "", "", "", "", "", "", "", "", "", ""],
   ];
-  const buf = sheetBuffer(brutes);
-  const an = analyzeWorkbook(buf);
+  const buf = await sheetBuffer(brutes);
+  const an = await analyzeWorkbook(buf);
   check(an.headerRow === 2 && an.sheet === "Inventaire 2026",
     "la ligne d’en-têtes est trouvée sous le titre du rapport", `ligne ${an.headerRow} · feuille « ${an.sheet} »`);
   check(an.rows.length === 3, "la ligne de total et les lignes vides ne comptent pas comme des machines", `${an.rows.length} lignes`);
@@ -285,17 +280,18 @@ async function sectionImport() {
   // écrit depuis, et une ligne déjà connue ne recrée pas une seconde machine
   const brutes2 = brutes.map(r => r.slice());
   brutes2[2][11] = ""; brutes2[3][11] = ""; brutes2[4][11] = "";
-  const buf2 = sheetBuffer(brutes2);
-  const plan2 = planImport(analyzeWorkbook(buf2), { site: "WTNSB", by: "recette", fileName: "2e passe" });
+  const buf2 = await sheetBuffer(brutes2);
+  const anBuf2 = await analyzeWorkbook(buf2);
+  const plan2 = planImport(anBuf2, { site: "WTNSB", by: "recette", fileName: "2e passe" });
   check(plan2.update === 3 && plan2.create === 0,
     "la même ligne relue est reconnue (référence, puis n° de série, puis nom) et ne recrée pas une seconde fois", `complétées ${plan2.update}`);
-  applyImportPlan(analyzeWorkbook(buf2), plan2, { site: "WTNSB", by: "recette", fileName: "2e passe" });
+  applyImportPlan(anBuf2, plan2, { site: "WTNSB", by: "recette", fileName: "2e passe" });
   check(get<any>("SELECT notes FROM machines WHERE id = ?", pressee.id)?.notes === "note ajoutée à la main après import",
     "une passe d’import n’écrase pas ce que l’agent a corrigé depuis");
 
   // 6 · une ligne sans nom reste dehors, et le dit
-  const sansNom = sheetBuffer([entetes, ["", "", "Presses", "Hall 1", "", "", "", "", "", "", "", "", "", ""], brutes[2].slice()]);
-  const an2 = analyzeWorkbook(sansNom);
+  const sansNom = await sheetBuffer([entetes, ["", "", "Presses", "Hall 1", "", "", "", "", "", "", "", "", "", ""], brutes[2].slice()]);
+  const an2 = await analyzeWorkbook(sansNom);
   const plan3 = planImport(an2, { site: "WTNSB", by: "recette", fileName: "sans-nom.xlsx" });
   check(plan3.problems.some(p => p.level === "blocant" && /sans nom/.test(p.message)) && plan3.create + plan3.update === 1,
     "une ligne sans nom est refusée à l’écriture, les autres passent quand même",
@@ -304,12 +300,14 @@ async function sectionImport() {
   // 7 · le gabarit que la plateforme sait relire
   const gabarit = await buildImportTemplate();
   check(gabarit.length > 6000 && gabarit[0] === 0x50 && gabarit[1] === 0x4b, "le gabarit est un vrai .xlsx", `${gabarit.length} octets`);
-  const gwb = XLSX.read(gabarit, { type: "buffer" });
-  check(gwb.SheetNames.join("|") === "Mode d'emploi|Import|Vocabulaires", "trois feuilles : le mode d’emploi, la grille, les vocabulaires", gwb.SheetNames.join(", "));
-  const gRows = XLSX.utils.sheet_to_json<any[]>(gwb.Sheets["Import"], { header: 1 });
-  check(gRows.length === 3 && XLSX.utils.encode_col(gRows[0].length - 1) === XLSX.utils.encode_col(IMPORT_FIELDS.length - 1),
+  const gwb = await loadXlsxWorkbook(gabarit);
+  const gNames = gwb.worksheets.map(w => w.name);
+  check(gNames.join("|") === "Mode d'emploi|Import|Vocabulaires", "trois feuilles : le mode d’emploi, la grille, les vocabulaires", gNames.join(", "));
+  const gWs = gwb.getWorksheet("Import")!;
+  const gRows = worksheetToAoa(gWs, { raw: true, defval: null });
+  check(gRows.length === 3 && encodeCol(gRows[0].length - 1) === encodeCol(IMPORT_FIELDS.length - 1),
     "le gabarit porte exactement les colonnes que l’import relit", `${gRows[0].length} colonnes`);
-  const relecture = analyzeWorkbook(gabarit);
+  const relecture = await analyzeWorkbook(gabarit);
   check(relecture.headerRow === 1 && relecture.rows.length === 2 && relecture.unmapped.length === 0,
     "le gabarit se reluit par le même chemin que le tableur de l’atelier", `${relecture.mapping.filter(Boolean).length} colonnes mappées`);
   const planG = planImport(relecture, { site: "WTNSB", by: "recette", fileName: "gabarit" });
@@ -324,7 +322,7 @@ async function sectionImport() {
   // (la forme réelle de « Inventaire SB.xlsx » : Coupe / MEB / RBA / MRA COC, 731 machines)
   const teteCoupe = ["Position", "Coupe Central LTN5 SB", "", "N°Serie", "N° IMMO"];
   const teteMEB = ["Position", "MEB Autarks TCT segment Ford", "TCT segment Ford", "N° Serie", "N° IMMO"];
-  const multi = bookBuffer([
+  const multi = await bookBuffer([
     ["Coupe", [teteCoupe,
       ["Coupe MEB Autark", "K1 ZZ-PARC Alpha 355 804-405", "Komax alpha 355", "", ""],
       ["Coupe RBA", "K1 ZZ-PARC Alpha 550 S805-0633", "Komax alpha 550", "", ""]]],
@@ -340,12 +338,12 @@ async function sectionImport() {
   ]);
 
   // seule, la feuille aux en-têtes les plus reconnaissables gagne — et les autres se nomment
-  const seul = analyzeWorkbook(multi);
+  const seul = await analyzeWorkbook(multi);
   check(seul.per_sheet?.length === 1 && (seul.skipped_sheets?.length ?? 0) >= 1,
     "une feuille est retenue, et ce qui n'a pas été retenu se lit dans le compte-rendu",
     `« ${seul.sheet} » · écartées : ${(seul.skipped_sheets ?? []).map(x => x.sheet).join(", ")}`);
 
-  const tout = analyzeWorkbook(multi, { allSheets: true, columns: { "Coupe!B": "name", "Coupe!C": "model", "MEB!B": "name", "MEB!C": "model" } });
+  const tout = await analyzeWorkbook(multi, { allSheets: true, columns: { "Coupe!B": "name", "Coupe!C": "model", "MEB!B": "name", "MEB!C": "model" } });
   check((tout.per_sheet ?? []).length === 2 && tout.per_sheet!.some(f => f.sheet === "Coupe") && tout.per_sheet!.some(f => f.sheet === "MEB"),
     "« toutes les feuilles » les lit une par une, au lieu d'en jeter trois sur quatre",
     tout.per_sheet!.map(f => `${f.sheet}:${f.rows}`).join(" · "));
@@ -383,7 +381,7 @@ async function sectionImport() {
 
   // le même ordre, donné globalement cette fois : la feuille de vocabulaires s'en trouve une colonne de
   // nom, et ce qu'elle refusait (C, déjà « Criticités ») se dit — un ordre global est un ordre global
-  const global = analyzeWorkbook(multi, { allSheets: true, columns: { B: "name", C: "model" } });
+  const global = await analyzeWorkbook(multi, { allSheets: true, columns: { B: "name", C: "model" } });
   check((global.per_sheet ?? []).length === 3
     && (global.ignored_overrides ?? []).length === 1
     && global.ignored_overrides![0].sheet === "Vocabulaires" && global.ignored_overrides![0].held_by === "criticality",
@@ -399,7 +397,7 @@ async function sectionImport() {
   check((planGlobal.named_by_order ?? []).some(x => x.sheet === "Vocabulaires" && x.rows === 2),
     "le compte des lignes concernées accompagne l'avertissement",
     JSON.stringify(planGlobal.named_by_order ?? []));
-  check(/« Nulle » inconnue du classeur/.test((() => { try { analyzeWorkbook(multi, { columns: { "Nulle!B": "name" } }); return ""; } catch (e: any) { return String(e?.message ?? e); } })()),
+  check(/« Nulle » inconnue du classeur/.test(await (async () => { try { await analyzeWorkbook(multi, { columns: { "Nulle!B": "name" } }); return ""; } catch (e: any) { return String(e?.message ?? e); } })()),
     "attribuer une colonne à une feuille qui n'existe pas se refuse, au lieu de ne rien faire");
   check(tout.unmapped.some(u => /N° IMMO/.test(u.header)) && tout.unmapped.some(u => u.letter === "E"),
     "les colonnes laissées de côté se nomment par leur lettre, pour être reprises à la main",
@@ -421,11 +419,13 @@ async function sectionImport() {
     "le type lu dans la colonne sans en-tête se relit sur la fiche", String(get<any>("SELECT model FROM machines WHERE name = ?", "T3ZZ-PARC-T022")?.model));
 
   // une attribution se refuse si elle n'est pas compréhensible : ni numéro de colonne, ni champ inventé
-  const refus = (fn: () => unknown) => { try { fn(); return ""; } catch (e: any) { return String(e?.message ?? e); } };
-  check(/lettre/.test(refus(() => analyzeWorkbook(multi, { columns: { "2": "name" } }))),
-    "une colonne désignée par un numéro est refusée, la lettre est demandée", refus(() => analyzeWorkbook(multi, { columns: { "2": "name" } })).slice(0, 60));
-  check(/inconnu/.test(refus(() => analyzeWorkbook(multi, { columns: { B: "champ_invente" } }))),
-    "un champ que l'import ne connaît pas est refusé avec la liste des vrais", refus(() => analyzeWorkbook(multi, { columns: { B: "champ_invente" } })).slice(0, 60));
+  const refus = async (fn: () => Promise<unknown>) => { try { await fn(); return ""; } catch (e: any) { return String(e?.message ?? e); } };
+  const errNum = await refus(() => analyzeWorkbook(multi, { columns: { "2": "name" } }));
+  check(/lettre/.test(errNum),
+    "une colonne désignée par un numéro est refusée, la lettre est demandée", errNum.slice(0, 60));
+  const errBad = await refus(() => analyzeWorkbook(multi, { columns: { B: "champ_invente" } }));
+  check(/inconnu/.test(errBad),
+    "un champ que l'import ne connaît pas est refusé avec la liste des vrais", errBad.slice(0, 60));
 
   // 9 · le périmètre : un compte planté n'importe pas ailleurs
   const rows = planG.rows.map(r => r.values.site_code);
@@ -567,7 +567,7 @@ async function sectionHttp(offline: boolean) {
     // 0 · le classeur à feuilles multiples, par HTTP : « toutes » et les colonnes attribuées se pilotent à distance
   {
     const tete = ["Position", "Coupe Central LTN5 SB", "", "N°Serie", "N° IMMO"];
-    const wbMulti = bookBuffer([
+    const wbMulti = await bookBuffer([
       ["Coupe", [tete, ["Coupe MEB Autark", "K1 ZZ-PARC Alpha 355", "Komax alpha 355", "", ""]]],
       ["MEB", [tete, ["Equipem.", "K1 ZZ-PARC mira 230", "Komax Mira 230", "", ""]]],
     ]);
@@ -753,7 +753,7 @@ async function sectionHttp(offline: boolean) {
     check(badToken.status === 400, "un jeton qui n’est pas un jeton est refusé avant tout chemin", `HTTP ${badToken.status}`);
 
     // 7 · l'import par HTTP : aperçu, puis écriture, puis gabarit
-    const inv = sheetBuffer([
+    const inv = await sheetBuffer([
       ["Nom de la machine", "Famille", "Sous-site", "Zone de process", "Pression de service", "Remarques"],
       [`${MARK} convoyeur importé`, "convoyeur", "Hall 1", "Montage", "6 bar", "venu du tableur"],
     ]);
@@ -783,8 +783,8 @@ async function sectionHttp(offline: boolean) {
     const tplBytes = Buffer.from(await tpl.arrayBuffer());
     check(tpl.status === 200 && tplBytes[0] === 0x50 && tplBytes[1] === 0x4b,
       "le gabarit se télécharge", `${tplBytes.length} octets`);
-    const tX = XLSX.read(tplBytes, { type: "buffer" });
-    check(tX.SheetNames.length === 3, "le gabarit téléchargé se relit côté serveur comme côté écran", tX.SheetNames.join(", "));
+    const tX = await loadXlsxWorkbook(tplBytes);
+    check(tX.worksheets.length === 3, "le gabarit téléchargé se relit côté serveur comme côté écran", tX.worksheets.map(w => w.name).join(", "));
     const noFormat = await fetch(`${BASE}/api/machines/import`, {
       method: "POST", headers: H,
       body: (() => { const f = new FormData(); f.append("file", new Blob([new Uint8Array(Buffer.from("bonjour", "utf8"))]), "lu.txt"); return f; })(),

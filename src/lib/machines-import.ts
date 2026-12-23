@@ -20,7 +20,7 @@
  * valeur douteuse se rattache à sa source.
  */
 
-import * as XLSX from "xlsx";
+import { encodeCol, readWorkbookSheets } from "./xlsx-reader";
 import { all, get, run, tx } from "./db";
 import { AuthError } from "./auth";
 import { logAudit } from "./audit";
@@ -112,14 +112,12 @@ export const IMPORT_KEYS = IMPORT_FIELDS.map(f => f.key);
 export interface WbSheet { name: string; rows: string[][] }
 
 /** Toutes les feuilles, en lignes de cellules-texte (les dates Excel sont rendues en ISO). */
-export function readWorkbook(buf: Buffer): WbSheet[] {
-  const wb = XLSX.read(buf, { cellDates: true, codepage: 65001 });
-  return wb.SheetNames.map(name => {
-    const ws = wb.Sheets[name];
-    const aoa = XLSX.utils.sheet_to_json<any[]>(ws, { header: 1, raw: false, defval: "" });
-    const rows = (aoa || []).map(r => (Array.isArray(r) ? r : []).map(c => cellText(c)));
-    return { name, rows };
-  });
+export async function readWorkbook(buf: Buffer): Promise<WbSheet[]> {
+  const sheets = await readWorkbookSheets(buf, { raw: false, defval: "", blankrows: true });
+  return sheets.map(({ name, rows }) => ({
+    name,
+    rows: rows.map(r => (Array.isArray(r) ? r : []).map(c => cellText(c))),
+  }));
 }
 
 function cellText(v: unknown): string {
@@ -256,7 +254,7 @@ function readSheet(sh: WbSheet, forcedRow?: number, overrides?: Map<number, stri
     if (col < 0) continue;
     while (mapping.length <= col) mapping.push(null);
     const label = cellText(sh.rows[headerRow]?.[col] ?? "");
-    if (auto[col]) { if (label) ignored.push({ column: col, letter: XLSX.utils.encode_col(col), header: label, key, held_by: auto[col]! }); continue; }
+    if (auto[col]) { if (label) ignored.push({ column: col, letter: encodeCol(col), header: label, key, held_by: auto[col]! }); continue; }
     mapping[col] = key;
     honoured.add(col);
     for (let i = 0; i < mapping.length; i++) if (i !== col && mapping[i] === key) mapping[i] = null;
@@ -378,8 +376,8 @@ function ordersFor(orders: ColumnOrders, sheet: string): Map<number, string> {
  * explicite : « toutes les feuilles » ne peut pas être deviné, sinon la feuille « Vocabulaires » du
  * gabarit importerait ses familles comme des machines.
  */
-export function analyzeWorkbook(buf: Buffer, forced?: AnalyzeOptions): WorkbookAnalysis {
-  const sheets = readWorkbook(buf);
+export async function analyzeWorkbook(buf: Buffer, forced?: AnalyzeOptions): Promise<WorkbookAnalysis> {
+  const sheets = await readWorkbook(buf);
   if (!sheets.length) throw new AuthError(400, "Aucune feuille dans ce classeur.");
   const orders = parseColumns(forced?.columns);
   // une feuille citée dans « colonnes » doit exister : sinon l'ordre ne s'applique à rien, en silence
@@ -450,14 +448,14 @@ export function analyzeWorkbook(buf: Buffer, forced?: AnalyzeOptions): WorkbookA
     }
     rd.mapping.forEach((k, i) => {
       if (k) return;
-      const h = rd.rawHeader[i] || `colonne ${XLSX.utils.encode_col(i)}`;
+      const h = rd.rawHeader[i] || `colonne ${encodeCol(i)}`;
       const seen = unmappedSeen.get(h);
       if (seen) { if (seen.sheet !== rd.name) { seen.sheet = `${seen.sheet}, ${rd.name}`; seen.header = `${h} · ${seen.sheet}`; } }
-      else unmappedSeen.set(h, { column: i, letter: XLSX.utils.encode_col(i), header: h, sheet: rd.name });
+      else unmappedSeen.set(h, { column: i, letter: encodeCol(i), header: h, sheet: rd.name });
     });
   }
   const overridden: ColumnOverride[] = reads.flatMap(rd => [...rd.honoured].sort((a, b) => a - b).map(col => ({
-    sheet: rd.name, column: col, letter: XLSX.utils.encode_col(col),
+    sheet: rd.name, column: col, letter: encodeCol(col),
     header: rd.rawHeader[col] || rd.labels[col] || "",
     key: String(rd.mapping[col] ?? ""),
   })));

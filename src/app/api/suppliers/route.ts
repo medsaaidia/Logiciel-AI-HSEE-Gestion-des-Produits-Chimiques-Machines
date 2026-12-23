@@ -20,7 +20,7 @@ export const GET = secured([], async (req: NextRequest) => {
   return ok({ items });
 });
 
-export const POST = secured(EDIT_ROLES, async (req: NextRequest) => {
+export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   const b = await readJson(req);
   if (!b.name?.trim()) return bad('Supplier name is required');
   const code = (b.code ?? '').trim().toUpperCase() || 'SUP-' + String((get<{ n: number }>('SELECT COUNT(*) n FROM suppliers')?.n ?? 0) + 1).padStart(3, '0');
@@ -32,6 +32,6 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest) => {
     b.website ?? '', b.certification ?? '', Number(b.rating ?? 3), b.status ?? 'active', b.notes ?? ''
   );
   const item = get('SELECT * FROM suppliers WHERE id = ?', res.lastInsertRowid);
-  logAudit({ userId: b.created_by_id ?? null, userName: b.created_by ?? 'api', action: 'create', entityType: 'supplier', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
+  logAudit({ userId: user.id, userName: user.name, action: 'create', entityType: 'supplier', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
   return ok({ item }, { status: 201 });
 });

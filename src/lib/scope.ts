@@ -18,15 +18,16 @@ import type { Role } from './types';
 /** Minimal shape these helpers need (works for SessionUser and for page-level user objects). */
 export type ScopeUser = { id?: number; role: Role; site_code?: string | null; name?: string };
 
-/** True when the account may cross plants (admin / HSEE country manager, or no user yet). */
-export function isCountryScope(user?: { role: Role } | null): boolean {
-  return !user || canViewCountry(user.role);
+/** True when the account may cross plants (unbound admin / HSEE country manager). Fails closed when unauthenticated. */
+export function isCountryScope(user?: ScopeUser | null): boolean {
+  return !!user && canViewCountry(user.role) && !isSite(user.site_code);
 }
 
-/** The plant the account is locked to, or `null` when unrestricted. */
+/** The plant the account is locked to, or `null` when unrestricted. Throws 401 if no user is supplied. */
 export function siteScope(user?: ScopeUser | null): string | null {
+  if (!user) throw new AuthError(401, 'Authentication required');
   if (isCountryScope(user)) return null;
-  return isSite(user!.site_code) ? user!.site_code : DEFAULT_SITE;
+  return isSite(user.site_code) ? user.site_code : DEFAULT_SITE;
 }
 
 /**
@@ -148,10 +149,17 @@ export function auditScope(user: ScopeUser | null): { sql: string; params: any[]
   const ownSite = siteScope(user);
   if (!ownSite || !user) return { sql: '', params: [] };
   return {
-    sql: ` AND (a.user_name = ?
-           OR (a.entity_type = 'chemical'  AND a.entity_id IN (SELECT id FROM chemicals WHERE site_code = ?))
-           OR (a.entity_type = 'location'  AND a.entity_id IN (SELECT id FROM locations WHERE site_code = ?))
-           OR (a.entity_type = 'inventory' AND a.entity_id IN (SELECT i.id FROM inventories i JOIN chemicals c ON c.id = i.chemical_id WHERE c.site_code = ?)))`,
-    params: [user.name, ownSite, ownSite, ownSite],
+    sql: ` AND (a.user_id = ?
+           OR (a.entity_type = 'chemical'         AND a.entity_id IN (SELECT id FROM chemicals WHERE site_code = ?))
+           OR (a.entity_type = 'location'         AND a.entity_id IN (SELECT id FROM locations WHERE site_code = ?))
+           OR (a.entity_type = 'inventory'        AND a.entity_id IN (SELECT i.id FROM inventories i JOIN chemicals c ON c.id = i.chemical_id WHERE c.site_code = ?))
+           OR (a.entity_type = 'sds'              AND a.entity_id IN (SELECT s.id FROM sds_documents s JOIN chemicals c ON c.id = s.chemical_id WHERE c.site_code = ?))
+           OR (a.entity_type = 'machine'          AND a.entity_id IN (SELECT id FROM machines WHERE site_code = ?))
+           OR (a.entity_type = 'machine_document' AND a.entity_id IN (SELECT d.id FROM machine_documents d JOIN machines m ON m.id = d.machine_id WHERE m.site_code = ?))
+           OR (a.entity_type = 'machine_fiche'    AND a.entity_id IN (SELECT f.id FROM machine_fiches f JOIN machines m ON m.id = f.machine_id WHERE m.site_code = ?))
+           OR (a.entity_type = 'machine_area'     AND a.entity_id IN (SELECT id FROM machine_areas WHERE site_code = ?))
+           OR (a.entity_type = 'site_settings'    AND a.entity_label LIKE ?)
+           OR (a.entity_type = 'supplier'         AND a.entity_id IN (SELECT DISTINCT supplier_id FROM chemicals WHERE site_code = ? AND supplier_id IS NOT NULL)))`,
+    params: [user.id ?? -1, ownSite, ownSite, ownSite, ownSite, ownSite, ownSite, ownSite, ownSite, `${ownSite} %`, ownSite],
   };
 }

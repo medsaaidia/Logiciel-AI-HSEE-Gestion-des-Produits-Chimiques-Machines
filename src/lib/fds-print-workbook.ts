@@ -18,7 +18,7 @@ const PPE:Record<string,string>={goggles:'Lunettes',face_shield:'Écran facial',
 const miss='Information non identifiée : consulter la rubrique correspondante de la FDS fournisseur.';
 const escape=(v:string)=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
-export async function buildFdsPrintWorkbook(chem:any, override?:FdsOverride|null) {
+export async function buildFdsPrintWorkbook(chem:any, override?:FdsOverride|null, lang:'fr'|'en'='fr') {
  const source:SdsSourceExtract|null=chem.sds_source || null;
  const wb=new ExcelJS.Workbook();wb.creator='LEONI HSEE Platform';wb.title=`FDS simplifiée — ${chem.ref || ''}`;
  const ws=wb.addWorksheet('FDS simplifiée',{views:[{showGridLines:false,zoomScale:100}]});
@@ -71,7 +71,7 @@ export async function buildFdsPrintWorkbook(chem:any, override?:FdsOverride|null
   const id=wb.addImage({buffer:png as any,extension:'png'});ws.addImage(id,{tl:{col,row:r-1+top/(ws.getRow(r).height!*4/3)},ext:{width:size,height:size},editAs:'oneCell'} as any);
  };
  const date=new Intl.DateTimeFormat('fr-FR').format(new Date()).replace(/\//g,'.');
- row(1,23);cell(1,1,8,'FDS SIMPLIFIÉE',{bg:'FF3276B7',color:'FFFFFFFF',bold:true,size:10,align:'center',sans:true});cell(1,9,12,`Date: ${date} / Service HSEE`,{bg:'FF3276B7',color:'FFFFFFFF',bold:true,size:7,align:'right',sans:true});
+ row(1,23);cell(1,1,8,'FDS SIMPLIFIÉE',{bg:'FF3276B7',color:'FFFFFFFF',bold:true,size:10,align:'center',sans:true});cell(1,9,12,`Date: ${date} / ${lang==='en'?'HSEE Dept':'Service HSEE'}`,{bg:'FF3276B7',color:'FFFFFFFF',bold:true,size:7,align:'right',sans:true});
  row(2,24);cell(2,1,12,'');
  row(3,28);cell(3,1,12,chem.name_fr||chem.name_en||chem.ref||'Produit',{bold:true,size:16,align:'center',box:true});
  const referenceWarning=chem.sds_reference_only?'DOCUMENT DE DÉMONSTRATION — FDS FOURNISSEUR OFFICIELLE REQUISE. NE PAS AFFICHER AU POSTE.':'FDS fournisseur non exploitable ou absente — ne pas afficher au poste avant validation.';

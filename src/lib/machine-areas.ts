@@ -169,7 +169,10 @@ export function resolveArea(kind: AreaKind, needle: unknown, site: string | null
   const raw = String(needle ?? '').trim();
   if (!raw) return null;
   if (/^\d+$/.test(raw)) {
-    const byId = get<AreaRow>(`SELECT * FROM machine_areas WHERE id = ? AND kind = ?`, Number(raw), kind);
+    const byId = get<AreaRow>(
+      `SELECT * FROM machine_areas WHERE id = ? AND kind = ? AND (site_code = ? OR site_code = ?)`,
+      Number(raw), kind, site ?? SHARED_SITE, SHARED_SITE,
+    );
     if (byId) return byId;
   }
   const direct = get<AreaRow>(

@@ -271,7 +271,7 @@ export default function ImportParcModal({ open, onClose, onImported }: Props) {
             <Field label={tr("Classeur de l’inventaire")} required className="sm:col-span-2"
               hint={tr("Export .xlsx du tableur existant, une feuille ou quatre, une ligne par machine.")}>
               <div className="flex flex-wrap items-center gap-2">
-                <input ref={fileRef} type="file" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                <input ref={fileRef} type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
                   className="hidden" onChange={e => { setFile(e.target.files?.[0] ?? null); setPlan(null); setDone(null); setErr(""); }} />
                 <Button variant="secondary" size="sm" icon="file" onClick={() => fileRef.current?.click()}>
                   {file ? tr("Changer de fichier") : tr("Choisir le fichier (.xlsx)")}

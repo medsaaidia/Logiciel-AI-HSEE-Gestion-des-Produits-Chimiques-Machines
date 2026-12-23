@@ -43,6 +43,7 @@ export interface StagedInfo {
   size: number;
   kind: StagedKind;
   by: string;
+  by_id?: number | null;
   at: string;
 }
 
@@ -54,12 +55,12 @@ function tokenPath(token: string) {
 }
 
 /** Le fichier est déposé, ses métadonnées avec. Retourne le jeton que `POST /api/machines` attendra. */
-export function stageFile(input: { kind: StagedKind; buffer: Buffer; name: string; mime: string; by?: string }): StagedInfo {
+export function stageFile(input: { kind: StagedKind; buffer: Buffer; name: string; mime: string; by?: string; byId?: number | null }): StagedInfo {
   if (!Buffer.isBuffer(input.buffer) || !input.buffer.length) throw new AuthError(400, "Fichier vide.");
   const token = crypto.randomBytes(12).toString("hex");
   const info: StagedInfo = {
     token, kind: input.kind, name: safeName(input.name), mime: String(input.mime || ""),
-    size: input.buffer.length, by: String(input.by || "système"), at: new Date().toISOString().slice(0, 19),
+    size: input.buffer.length, by: String(input.by || "système"), by_id: input.byId ?? null, at: new Date().toISOString().slice(0, 19),
   };
   fs.mkdirSync(PENDING_DIR, { recursive: true });
   fs.writeFileSync(tokenPath(token), input.buffer);

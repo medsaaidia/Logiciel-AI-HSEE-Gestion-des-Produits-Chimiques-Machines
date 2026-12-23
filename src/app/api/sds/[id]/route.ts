@@ -26,6 +26,7 @@ export const GET = secured([], async (req: NextRequest, { params, user }) => {
         'Content-Type': 'application/pdf',
         'Content-Length': String(buf.length),
         'Content-Disposition': `inline; filename="${doc.file_name.replace(/[^\w.\- ()]/g, '_')}"`,
+        'X-Content-Type-Options': 'nosniff',
         'Cache-Control': 'no-store',
       },
     });

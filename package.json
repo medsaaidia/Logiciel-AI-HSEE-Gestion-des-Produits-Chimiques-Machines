@@ -3,17 +3,25 @@
   "version": "1.0.0",
   "private": true,
   "description": "HSEE Chemical Management Platform for LEONI Tunisia",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
     "build": "next build",
     "start": "next start -H 0.0.0.0",
     "seed": "tsx scripts/seed-drive.ts",
     "lint": "next lint",
+    "typecheck": "tsc --noEmit",
     "seed:demo": "tsx scripts/seed.ts",
     "test:scope": "tsx scripts/test-site-scope.ts",
     "test:signs": "tsx scripts/render-ppe-signs.ts",
     "test:fds": "tsx scripts/render-fds.ts",
     "test:fds-override": "tsx scripts/test-fds-override.ts",
+    "test:fds-simple": "tsx scripts/test-fds-simple.ts",
+    "test:ghs-grid": "tsx scripts/test-ghs-grid.ts",
+    "test:green-export": "tsx scripts/test-green-export.ts",
+    "test:machine-chemicals:http": "node scripts/test-machine-chemicals-http.cjs",
     "test:sds": "tsx scripts/test-sds-parse.ts",
     "check:clp": "python3 tools/clp/check.py",
     "seed:roles": "tsx scripts/seed-roles.ts",
@@ -37,14 +45,15 @@
     "test:pages": "tsx scripts/test-pages.ts",
     "test:pages:offline": "tsx scripts/test-pages.ts --offline",
     "test:all": "npm run --silent test:pages && npm run --silent test:machines && npm run --silent test:parc && npm run --silent test:sds && npm run --silent check:detection && npm run --silent test:zones && npm run --silent test:safety && npm run --silent test:report && npm run --silent test:signs && npm run --silent test:fds && npm run --silent test:ai && npm run --silent test:scope && npm run --silent test:machine-insights && npm run --silent test:machine-quality && npm run --silent test:photo-quality && npm run --silent test:sds-sync-quality",
-    "test:all:offline": "npm run --silent test:pages:offline && npm run --silent test:machines:offline && npm run --silent test:parc:offline && npm run --silent typecheck:scripts && npm run --silent check:detection && npm run --silent test:machine-insights && npm run --silent test:machine-quality && npm run --silent test:photo-quality && npm run --silent test:sds-sync-quality && npm run --silent test:print-parity && npm run --silent test:fds-source",
     "check:detection": "tsx scripts/check-detection.ts",
     "test:machine-insights": "tsx scripts/test-machine-insights.ts",
     "test:machine-quality": "tsx scripts/test-machine-quality.ts",
     "test:photo-quality": "tsx scripts/test-photo-quality.ts",
     "test:sds-sync-quality": "tsx scripts/test-sds-sync-quality.ts",
     "test:print-parity": "tsx scripts/test-print-parity.ts",
-    "test:fds-source": "tsx scripts/test-fds-source-trust.ts"
+    "test:fds-source": "tsx scripts/test-fds-source-trust.ts",
+    "test:security": "tsx scripts/test-security-fixes.ts",
+    "test:all:offline": "npm run --silent test:pages:offline && npm run --silent test:machines:offline && npm run --silent test:parc:offline && npm run --silent typecheck:scripts && npm run --silent check:detection && npm run --silent test:machine-insights && npm run --silent test:machine-quality && npm run --silent test:photo-quality && npm run --silent test:sds-sync-quality && npm run --silent test:print-parity && npm run --silent test:fds-source && npm run --silent test:security"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -56,8 +65,7 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "sharp": "^0.34.5",
-    "unpdf": "^1.7.0",
-    "xlsx": "^0.18.5"
+    "unpdf": "^1.7.0"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",

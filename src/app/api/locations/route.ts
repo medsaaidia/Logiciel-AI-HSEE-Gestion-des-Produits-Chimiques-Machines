@@ -41,7 +41,16 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   if (!b.name?.trim()) return bad('Location name is required');
   const site = isSite(b.site_code) ? b.site_code : (siteScope(user) ?? DEFAULT_SITE);
   assertSite(user, site);   // a plant-bound account creates stores in its own plant only
-  const code = (b.code ?? '').trim().toUpperCase() || 'LOC-' + String(get<{ n: number }>('SELECT COUNT(*) n FROM locations')?.n ?? 0).padStart(3, '0');
+  if (b.manager_user_id) {
+    const who = get<{ id: number; site_code: string | null; role: string }>(
+      'SELECT id, site_code, role FROM users WHERE id = ? AND active = 1', Number(b.manager_user_id)
+    );
+    if (!who) return bad('Compte introuvable ou inactif : le responsable de zone doit être un compte actif.');
+    if (who.site_code && who.site_code !== site) {
+      return bad('Le responsable de zone doit appartenir au même site que la zone.', 403);
+    }
+  }
+  const code = (b.code ?? '').trim().toUpperCase() || 'LOC-' + String((get<{ m: number }>("SELECT COALESCE(MAX(CAST(SUBSTR(code, 5) AS INTEGER)), 0) m FROM locations WHERE code LIKE 'LOC-%'")?.m ?? 0) + 1).padStart(3, '0');
   if (get('SELECT id FROM locations WHERE code = ?', code)) return bad('Location code already exists');
   const res = run(
     `INSERT INTO locations (code,site_code,name,building,zone,category,capacity_units,ventilation,fire_extinguisher,spill_kit,secondary_containment,temp_min,temp_max,responsible,status,notes,manager_user_id)
@@ -53,7 +62,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
     b.manager_user_id ? Number(b.manager_user_id) : null
   );
   const item = get('SELECT * FROM locations WHERE id = ?', res.lastInsertRowid);
-  logAudit({ userId: b.created_by_id ?? null, userName: b.created_by ?? 'api', action: 'create', entityType: 'location', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
-  await onWrite({ site, userId: b.created_by_id ?? null });   // zones without a responsible are announced
+  logAudit({ userId: user.id, userName: user.name, action: 'create', entityType: 'location', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
+  await onWrite({ site, userId: user.id });   // zones without a responsible are announced
   return ok({ item }, { status: 201 });
 });
