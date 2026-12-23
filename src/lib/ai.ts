@@ -22,9 +22,10 @@
  *    clipboard and opens Copilot WITHOUT a prefilled `q` parameter — a `?q=` deep link is
  *    executed as a prompt in the user's authenticated session (Reprompt / Copilot SearchLeak),
  *    which is precisely why it is off by default (HSEE_AI_DEEPLINK_PREFILL=1 to allow it).
- *  · EGRESS. HSEE_AI_EGRESS defaults to enabled (external providers may be called when configured);
- *    set HSEE_AI_EGRESS=0 to strip colleague names, e-mails and phone numbers before sending
- *    requests to an external provider.
+ *  · EGRESS. External AI providers are called whenever configured (use `HSEE_AI_PROVIDER=local`
+ *    or `off` to disable external calls entirely). `HSEE_AI_EGRESS` defaults to `1` (full dossier);
+ *    set `HSEE_AI_EGRESS=0` to strip colleague names, e-mails, and phone numbers before sending
+ *    prompts or dossiers to an external provider.
  */
 import { all, get } from './db';
 import { logAudit } from './audit';
@@ -183,9 +184,10 @@ export function sanitizeForPrompt(v: unknown, limit = 900): string {
 }
 
 /**
- * Names and e-mails of colleagues only travel when the operator allows full egress
- * (`HSEE_AI_EGRESS=0` to switch them off). The list comes from the accounts table itself, so a
- * name cannot survive by being spelled differently from a hard-coded pattern.
+ * Colleague names, e-mails, and phone numbers are only included in external AI payloads when
+ * `HSEE_AI_EGRESS` is not `0`. (This does not gate network calls itself — use
+ * `HSEE_AI_PROVIDER=local` or `off` to prevent external egress completely.) The list comes from
+ * the accounts table itself so names cannot slip past via hard-coded regexes.
  */
 let colleagueCache: string[] | null = null;
 function colleagueNames(): string[] {
