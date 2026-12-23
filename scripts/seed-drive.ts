@@ -368,7 +368,7 @@ async function main() {
       '', wasteCat,
       JSON.stringify(disposal),
       'active', notes,
-      'Mohamed Saaidia',
+      'HSEE Contact 1',
     );
     const cid = r.lastInsertRowid as number;
     chemId.set(ref, cid);
@@ -407,7 +407,7 @@ async function main() {
        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
       cid, `${name} — Safety Data Sheet (workbook reference)`, 'V2', 'en',
       mfr, fileName, fileName, 'application/pdf', bytes.length,   // nom seulo: résolu via data/uploads
-      issue.toISOString().slice(0, 10), expiry.toISOString().slice(0, 10), 'current', 'Mohamed Saaidia',
+      issue.toISOString().slice(0, 10), expiry.toISOString().slice(0, 10), 'current', 'HSEE Contact 1',
       daysAgo(30),
     );
     sdsCount++;
@@ -429,7 +429,7 @@ async function main() {
        VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`,
       cid, locId.get(locKey) ?? 1, `WB-${ref}`, cap, unit, min, null,
       daysAgo(45), cap > min ? 'ok' : 'low', 'Imported from the WTNSB workbook (Max Storage Volume).',
-      daysAgo(0), 'Mohamed Saaidia',
+      daysAgo(0), 'HSEE Contact 1',
     );
     invIds.set(ref, r.lastInsertRowid as number);
     invCount++;
@@ -488,7 +488,7 @@ async function main() {
     [uStore.id, uStore.name, 'create', 'chemical', chemId.get('2026-4') ?? null, '2026-4 — NEOWASH M1', {}, 2],
     [uStore.id, uStore.name, 'create', 'chemical', chemId.get('2025-14') ?? null, '2025-14 — Electro Contact Cleaner', {}, 2],
     [null, 'Rania Khelifi', 'generate_sheet', 'safety_sheet', null, '2026-4 — workplace safety sheet (EN/FR/AR)', { languages: ['en', 'fr', 'ar'] }, 1],
-    [null, 'Mohamed Saaidia', 'upload', 'sds', null, 'Workbook reference SDS batch (34 PDFs)', { count: 34 }, 1],
+    [null, 'HSEE Contact 1', 'upload', 'sds', null, 'Workbook reference SDS batch (34 PDFs)', { count: 34 }, 1],
   ];
   for (const [uid, uname, action, entity, eid, label, details, d] of auditRows) {
     run(`INSERT INTO audit_log (user_id,user_name,action,entity_type,entity_id,entity_label,details,created_at) VALUES (?,?,?,?,?,?,?,?)`,

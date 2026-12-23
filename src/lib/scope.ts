@@ -18,9 +18,9 @@ import type { Role } from './types';
 /** Minimal shape these helpers need (works for SessionUser and for page-level user objects). */
 export type ScopeUser = { id?: number; role: Role; site_code?: string | null; name?: string };
 
-/** True when the account may cross plants (admin / HSEE country manager). Fails closed when unauthenticated. */
-export function isCountryScope(user?: { role: Role } | null): boolean {
-  return !!user && canViewCountry(user.role);
+/** True when the account may cross plants (unbound admin / HSEE country manager). Fails closed when unauthenticated. */
+export function isCountryScope(user?: ScopeUser | null): boolean {
+  return !!user && canViewCountry(user.role) && !isSite(user.site_code);
 }
 
 /** The plant the account is locked to, or `null` when unrestricted. Throws 401 if no user is supplied. */
