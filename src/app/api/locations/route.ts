@@ -62,7 +62,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
     b.manager_user_id ? Number(b.manager_user_id) : null
   );
   const item = get('SELECT * FROM locations WHERE id = ?', res.lastInsertRowid);
-  logAudit({ userId: b.created_by_id ?? null, userName: b.created_by ?? 'api', action: 'create', entityType: 'location', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
-  await onWrite({ site, userId: b.created_by_id ?? null });   // zones without a responsible are announced
+  logAudit({ userId: user.id, userName: user.name, action: 'create', entityType: 'location', entityId: res.lastInsertRowid as number, entityLabel: `${code} — ${b.name}` });
+  await onWrite({ site, userId: user.id });   // zones without a responsible are announced
   return ok({ item }, { status: 201 });
 });

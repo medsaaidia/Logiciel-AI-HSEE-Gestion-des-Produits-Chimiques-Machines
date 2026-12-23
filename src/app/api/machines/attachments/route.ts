@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
 import { bad, ok, secured } from "@/lib/api";
-import { EDIT_ROLES } from "@/lib/roles";
+import { EDIT_ROLES, MANAGE_ROLES } from "@/lib/roles";
 import { MAX_STAGED_BYTES, dropStaged, inspectStaged, readStaged, sniffKind, stageFile } from "@/lib/machine-attachments";
 
 /**
@@ -41,7 +41,7 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   }
 
   try {
-    const info = stageFile({ kind, buffer, name: file.name, mime: file.type, by: (user as any)?.name });
+    const info = stageFile({ kind, buffer, name: file.name, mime: file.type, by: user.name, byId: user.id });
     const { extract, warning } = await inspectStaged(info.token);
     const warnings = [warning].filter(Boolean) as string[];
     if (sniff === "pdf" && extract && (extract as any).chars < 800) {
@@ -57,16 +57,21 @@ export const POST = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
  * DELETE /api/machines/attachments — `{ token }` : l'agent a changé d'avis, le dépôt est retiré.
  * Sans cet appel le fichier attendrait son échéance dans `data/uploads/pending`.
  */
-export const DELETE = secured(EDIT_ROLES, async (req: NextRequest) => {
+export const DELETE = secured(EDIT_ROLES, async (req: NextRequest, { user }) => {
   const body = await req.json().catch(() => ({}) as any);
   const token = String(body?.token ?? "");
   if (!token) return bad("Jeton attendu : { token }.");
   try {
-    readStaged(token);          // le jeton doit exister, sinon l'annulation n'a pas de sens
+    const { info } = readStaged(token); // le jeton doit exister, sinon l'annulation n'a pas de sens
+    const isOwner = (info.by_id != null && info.by_id === user.id) || (info.by_id == null && info.by === user.name);
+    if (!isOwner && !MANAGE_ROLES.includes(user.role)) {
+      return bad("Vous ne pouvez supprimer qu'un fichier que vous avez téléversé.", 403);
+    }
     dropStaged(token);
     return ok({ ok: true });
   } catch (e: any) {
-    return bad(String(e?.message ?? e).slice(0, 200), e instanceof Error && /410/.test(String(e.message)) ? 410 : 400);
+    const status = typeof e?.status === "number" ? e.status : (e instanceof Error && /410/.test(String(e.message)) ? 410 : 400);
+    return bad(String(e?.message ?? e).slice(0, 200), status);
   }
 });
 

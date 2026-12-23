@@ -58,8 +58,12 @@ export default function LoginPage() {
       } catch { signedIn = false; }
       if (!signedIn) {
         // Cookies are blocked in this context (sandboxed/cross-site frame):
-        // fall back to a URL-borne session (?sid=) resolved by middleware.
-        if (typeof data.fallback_token === 'string' && /^[a-f0-9]{64}$/.test(data.fallback_token)) {
+        // only fall back to ?sid= when explicitly opted in via env flags.
+        if (
+          process.env.NEXT_PUBLIC_HSEE_ALLOW_URL_SID === '1' &&
+          typeof data.fallback_token === 'string' &&
+          /^[a-f0-9]{64}$/.test(data.fallback_token)
+        ) {
           toast.success(`Welcome back, ${data.user.name.split(' ')[0]}!`, 'Preview mode session active');
           router.replace(`/dashboard?sid=${data.fallback_token}`);
           router.refresh();

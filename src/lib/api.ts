@@ -23,49 +23,47 @@ const UNSAFE = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
  *    port différent : les installations derrière un reverse proxy qui réécrit `Host` sont donc à
  *    vérifier au premier déploiement (le test §C de `npm run test:pages` le prouve sur le serveur réel).
  */
-/** Un hôte, sans le port par défaut du protocole, pour que https://site et https://site:443 comptent pareil. */
-function normHost(host: string, proto: string): string {
-  const [name, port] = host.toLowerCase().split(':');
-  if (!port) return name;
-  const defaut = (proto === 'https' && port === '443') || (proto !== 'https' && port === '80');
-  return defaut ? name : `${name}:${port}`;
+/**
+ * Normalise a candidate origin (scheme + hostname + effective port).
+ * Uses `URL` so IPv6 literals like `[::1]:3000` and default ports (`80`/`443`) parse cleanly.
+ */
+function parseOrigin(raw: string, fallbackProto = 'http'): string | null {
+  try {
+    const hasScheme = /^[a-z][a-z0-9+.-]*:\/\//i.test(raw);
+    const u = new URL(hasScheme ? raw : `${fallbackProto}://${raw}`);
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
+    return u.origin.toLowerCase();
+  } catch {
+    return null;
+  }
 }
 
 function sameOrigin(req: NextRequest): boolean {
   const origin = req.headers.get('origin');
   if (!origin) return true;                       // curl, tâche planifiée, intégration au jeton
-  let u: URL;
-  try {
-    u = new URL(origin);
-  } catch {
-    return false;                                  // Origine mal formée : on refuse
+  const want = parseOrigin(origin);
+  if (!want) return false;                        // Origine mal formée ou schéma non HTTP(S)
+
+  const proto = (req.headers.get('x-forwarded-proto')?.split(',')[0].trim() || req.nextUrl.protocol.replace(':', '') || 'http').toLowerCase();
+  const safeProto = proto === 'https' ? 'https' : 'http';
+  const allowed = new Set<string>();
+  for (const h of [req.headers.get('x-forwarded-host'), req.headers.get('host')]) {
+    const first = h?.split(',')[0].trim();
+    if (!first) continue;
+    const o = parseOrigin(first, safeProto);
+    if (o) allowed.add(o);
   }
-  const want = normHost(u.host, u.protocol.replace(':', ''));
-  // `nextUrl` n'est pas fiable ici : il est reconstruit après les réécritures du middleware (le
-  // `?sid=` de reprise de session) et ne rend pas le nom tapé par le navigateur. Ce sont les
-  // en-têtes qui disent d'où la requête croit venir — le proxy d'entrée est admis, lui aussi.
-  const proto = req.headers.get('x-forwarded-proto') ?? (req.nextUrl.protocol.replace(':', '') || 'http');
-  const hosts = [req.headers.get('x-forwarded-host'), req.headers.get('host')]
-    .filter((h): h is string => !!h)
-    .map(h => normHost(h, proto));
-  if (hosts.includes(want)) return true;
-  const wantName = want.split(':')[0];
-  // un proxy qui change le port (TLS en amont, serveur d'atelier derrière un passeur) ne doit pas
-  // fermer l'écriture : le nom d'hôte seul fait foi. Une origine *différente* reste refusée.
-  if (hosts.some(h => h.split(':')[0] === wantName)) return true;
-  // et l'installation peut nommer elle-même les origines qu'elle admet (portail de l'établissement,
-  // réécriture d'hôte) : une liste séparée par virgules dans .env.local, plus l'URL publique déjà
-  // déclarée pour les liens des courriels — un montage derrière un passeur (aperçu, portail) change
-  // l'hôte vu par le serveur sans changer l'adresse que le navigateur croit appeler
+  if (allowed.has(want)) return true;
+
   const extra = [
     ...(process.env.HSEE_ALLOWED_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean),
-    ...(process.env.HSEE_APP_URL ? [process.env.HSEE_APP_URL] : []),
+    ...(process.env.HSEE_APP_URL ? [process.env.HSEE_APP_URL.trim()] : []),
   ];
-  if (extra.length) {
-    const names = extra.map(s => { try { return normHost(new URL(s).host, new URL(s).protocol.replace(':', '')); } catch { return normHost(s, 'http'); } });
-    if (names.includes(want) || names.some(n => n.split(':')[0] === wantName)) return true;
+  for (const entry of extra) {
+    const o = parseOrigin(entry, safeProto);
+    if (o) allowed.add(o);
   }
-  return false;
+  return allowed.has(want);
 }
 
 /** Wrap a route handler with authentication (+ optional role allow-list) and error handling. */
@@ -101,9 +99,13 @@ export function errorResponse(e: unknown) {
   if (e instanceof AuthError) {
     return NextResponse.json({ error: e.message }, { status: e.status });
   }
+  const status = typeof (e as any)?.status === 'number' ? (e as any).status : 0;
+  if (status >= 400 && status < 500) {
+    const msg = e instanceof Error && e.message ? e.message : 'Request rejected';
+    return NextResponse.json({ error: msg }, { status });
+  }
   console.error('[api]', e);
-  const msg = e instanceof Error ? e.message : 'Internal server error';
-  return NextResponse.json({ error: msg }, { status: 500 });
+  return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
 }
 
 export function bad(msg: string, status = 400) {

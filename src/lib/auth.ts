@@ -12,6 +12,24 @@ export {
 const COOKIE = 'hsee_session';
 const SESSION_DAYS = 7;
 
+export function urlSidEnabled(): boolean {
+  return process.env.HSEE_ALLOW_URL_SID === '1';
+}
+
+function cookiePolicy(isHttps = false): { sameSite: 'lax' | 'none'; secure: boolean; partitioned: boolean } {
+  if (urlSidEnabled()) return { sameSite: 'none', secure: true, partitioned: true };
+  const override = String(process.env.HSEE_COOKIE_SECURE ?? '').trim();
+  const secure = override === '1' ? true : override === '0' ? false : isHttps;
+  return { sameSite: 'lax', secure, partitioned: false };
+}
+
+function isRequestHttps(req?: Request): boolean {
+  if (!req) return false;
+  const proto = req.headers.get('x-forwarded-proto')?.split(',')[0].trim().toLowerCase();
+  if (proto) return proto === 'https';
+  try { return new URL(req.url).protocol === 'https:'; } catch { return false; }
+}
+
 export async function hashPassword(pw: string): Promise<string> {
   return bcrypt.hash(pw, 10);
 }
@@ -48,30 +66,51 @@ export async function createSession(userId: number, userAgent = ''): Promise<str
 
 export async function setSessionCookie(token: string) {
   const store = await cookies();
+  const p = cookiePolicy(process.env.NODE_ENV === 'production');
   store.set(COOKIE, token, {
     httpOnly: true,
-    // 'none' + secure is required for the session cookie to work when the app
-    // is embedded in a cross-site iframe (Arena live preview). Browsers accept
-    // Secure cookies on http://localhost too, so local dev keeps working.
-    sameSite: 'none',
-    secure: true,
+    sameSite: p.sameSite,
+    secure: p.secure,
     path: '/',
     maxAge: SESSION_DAYS * 86400,
   });
 }
 
-/** Raw Set-Cookie for the session token.
- *  `Partitioned` (CHIPS) makes the cookie survive inside the cross-site
- *  preview iframe even when the browser blocks unpartitioned third-party
- *  cookies; `SameSite=None; Secure` are required companions for CHIPS.
- *  Also works normally on top-level tabs and http://localhost. */
-export function sessionSetCookie(token: string): string {
+/**
+ * Raw Set-Cookie for the session token.
+ * Defaults to `SameSite=Lax` (with `Secure` derived from HTTPS or `HSEE_COOKIE_SECURE`).
+ * Only switches to `SameSite=None; Secure; Partitioned` when `HSEE_ALLOW_URL_SID=1`
+ * for sandboxed cross-site preview iframes.
+ */
+export function sessionSetCookie(token: string, req?: Request): string {
   const expires = new Date(Date.now() + SESSION_DAYS * 86400_000).toUTCString();
-  return `${COOKIE}=${token}; Expires=${expires}; Max-Age=${SESSION_DAYS * 86400}; Path=/; HttpOnly; Secure; SameSite=None; Partitioned`;
+  const p = cookiePolicy(isRequestHttps(req));
+  const attrs = [
+    `${COOKIE}=${token}`,
+    `Expires=${expires}`,
+    `Max-Age=${SESSION_DAYS * 86400}`,
+    'Path=/',
+    'HttpOnly',
+    ...(p.secure ? ['Secure'] : []),
+    `SameSite=${p.sameSite === 'none' ? 'None' : 'Lax'}`,
+    ...(p.partitioned ? ['Partitioned'] : []),
+  ];
+  return attrs.join('; ');
 }
 
-export function sessionClearCookie(): string {
-  return `${COOKIE}=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Path=/; HttpOnly; Secure; SameSite=None; Partitioned`;
+export function sessionClearCookie(req?: Request): string {
+  const p = cookiePolicy(isRequestHttps(req));
+  const attrs = [
+    `${COOKIE}=`,
+    'Expires=Thu, 01 Jan 1970 00:00:00 GMT',
+    'Max-Age=0',
+    'Path=/',
+    'HttpOnly',
+    ...(p.secure ? ['Secure'] : []),
+    `SameSite=${p.sameSite === 'none' ? 'None' : 'Lax'}`,
+    ...(p.partitioned ? ['Partitioned'] : []),
+  ];
+  return attrs.join('; ');
 }
 
 export async function destroySession() {

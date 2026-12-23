@@ -80,7 +80,7 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { user })
     'gh_class','signal_word','physical_state','appearance','odor','hazard_level','reactivity_group',
     'unit','storage_notes','waste_code','waste_category','status','notes','site_code'
   ];
-  const vals: any = { ref, created_by: String(body.created_by ?? '') };
+  const vals: any = { ref, created_by: user.name };
   for (const f of fields) if (body[f] !== undefined) vals[f] = body[f];
   vals.site_code = isSite(vals.site_code) ? vals.site_code : (siteScope(user) ?? DEFAULT_SITE);
   assertSite(user, vals.site_code);   // a plant-bound account can only create in its own plant
@@ -121,7 +121,7 @@ export const POST = secured(STOCK_EDIT_ROLES, async (req: NextRequest, { user })
     ingCount++;
   }
   logAudit({
-    userId: body.created_by_id ?? null, userName: body.created_by ?? 'api',
+    userId: user.id, userName: user.name,
     action: 'create', entityType: 'chemical', entityId: created.id, entityLabel: `${created.ref} — ${created.name_en}`,
     details: { ref: created.ref, ...(ingCount ? { ingredients: ingCount } : {}) },
   });

@@ -22,6 +22,16 @@ const COOKIE = 'hsee_session';
 const HEX64 = /^[a-f0-9]{64}$/;
 
 const isToken = (t: string | null | undefined): t is string => !!t && HEX64.test(t);
+const allowUrlSid = () => process.env.HSEE_ALLOW_URL_SID === '1';
+
+function mergeCookieHeader(existing: string | null, token: string): string {
+  const pairs = (existing ?? '')
+    .split(';')
+    .map(p => p.trim())
+    .filter(p => p && !p.startsWith(`${COOKIE}=`));
+  pairs.push(`${COOKIE}=${token}`);
+  return pairs.join('; ');
+}
 
 function sessionSetCookie(token: string): string {
   const maxAge = 7 * 86400;
@@ -37,31 +47,29 @@ export function middleware(req: NextRequest) {
   const cookieToken = req.cookies.get(COOKIE)?.value;
   if (isToken(cookieToken)) return NextResponse.next();
 
-  // 2) Session token carried in the query → inject it as the request cookie.
-  const sid = url.searchParams.get('sid');
-  if (isToken(sid)) {
-    const headers = new Headers(req.headers);
-    headers.set('cookie', `${COOKIE}=${sid}`);
-    const res = NextResponse.next({ request: { headers } });
-    // Best effort: if the browser actually accepts cookies in this context,
-    // later requests will take the fast path above.
-    res.headers.append('set-cookie', sessionSetCookie(sid));
-    return res;
-  }
+  // 2–3) Opt-in URL-borne session fallback for sandboxed preview iframes only.
+  if (allowUrlSid()) {
+    const sid = url.searchParams.get('sid');
+    if (isToken(sid)) {
+      const headers = new Headers(req.headers);
+      headers.set('cookie', mergeCookieHeader(req.headers.get('cookie'), sid));
+      const res = NextResponse.next({ request: { headers } });
+      res.headers.append('set-cookie', sessionSetCookie(sid));
+      return res;
+    }
 
-  // 3) Referer carries a token (navigation from a URL that still has ?sid=)
-  //    → redirect once so this URL carries it too.
-  const ref = req.headers.get('referer');
-  if (ref) {
-    try {
-      const refSid = new URL(ref).searchParams.get('sid');
-      if (isToken(refSid)) {
-        const next = url.clone();
-        next.searchParams.set('sid', refSid);
-        return NextResponse.redirect(next, 307);
+    const ref = req.headers.get('referer');
+    if (ref) {
+      try {
+        const refSid = new URL(ref).searchParams.get('sid');
+        if (isToken(refSid)) {
+          const next = url.clone();
+          next.searchParams.set('sid', refSid);
+          return NextResponse.redirect(next, 307);
+        }
+      } catch {
+        /* ignore malformed referers */
       }
-    } catch {
-      /* ignore malformed referers */
     }
   }
 
